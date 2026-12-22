@@ -1,35 +1,59 @@
 # Android build tools
 
-Reusable GitHub Actions workflow for native Android Gradle projects. Builds, runs unit tests, optionally signs APKs, verifies signatures, generates SHA-256 checksums and publishes tagged releases.
+One reusable GitHub Actions workflow for Android apps. It builds, tests, signs, checks the APK on an emulator and publishes a GitHub Release with the APK as a direct download.
 
-## Caller setup
+## What it does, in order
 
-Add `.github/workflows/apk.yml` to each Android repository:
+1. Optional Node setup and a `pre-build` command (for apps that bundle a web or React Native part).
+2. Gradle test tasks, then the build tasks, with Gradle caching. `VERSION_CODE` is set to the run number so each build can install over the last.
+3. Collects the release APKs, signs them with the `KEYSTORE_*` secrets when present, verifies each with `apksigner`, records the signing certificate and writes `SHA256SUMS.txt`.
+4. Update check: downloads the newest earlier release and refuses to continue if the signing certificate changed, because users would have to uninstall and lose their data.
+5. Emulator (Android 15, API 35, x86_64, by default) with hardware acceleration, 4 cores and 4 GB of memory. Before testing it waits for boot to finish, runs the post-boot compile job and waits for the load to drop, which prevents "System UI isn't responding" dialogs on a busy runner.
+6. Installs the previous release, updates it with the new APK, launches, and fails on a crash or an ANR of the app. System ANR dialogs are dismissed with Wait and recorded.
+7. Runs every Maestro flow in `maestro-flows` (default `.maestro`) against the signed APK.
+8. Runs the app's own `device-script`, if given, for checks that need the app's knowledge, such as instrumentation tests or data surviving an update.
+9. Uploads screenshots, screen layouts, logcat and Maestro reports as `emulator-diagnostics`, also on failure.
+10. Publishes the release only when everything passed, attaches the APKs and checksums, and downloads them again to confirm the files are intact.
+
+## Caller
 
 ```yaml
 name: APK
 on:
-  workflow_dispatch:
   push:
-    tags: ['v*']
+    branches: [main]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
   apk:
-    uses: Slavs109/android-build-tools/.github/workflows/android-apk.yml@main
+    uses: Slavs109/android-build-tools/.github/workflows/android-apk.yml@<commit sha>
     with:
-      release: true
+      release: ${{ github.event_name == 'push' }}
+      tag: v1.0.${{ github.run_number }}
     secrets: inherit
 ```
 
-For an unsigned release build, configure these Actions secrets in the calling repository: KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD. Use the original app signing key to preserve update compatibility. Never commit keys. Without secrets, the workflow requires Gradle to produce an already signed APK.
+Pin to a reviewed commit SHA. With `tag` empty, releases are published only for pushed `v*` tags.
 
-Manual runs produce downloadable workflow artifacts. Tag pushes produce direct release assets. Set gradle-task to assembleDebug and apk-glob to '**/build/outputs/apk/debug/*.apk' for debug builds; debug signing is not recommended for production.
+| Input | Default | Use |
+| --- | --- | --- |
+| `java-version` | 17 | |
+| `node-version` | empty | Installs Node when set |
+| `pre-build` | empty | Shell command before Gradle |
+| `test-task` | test | Space-separated; empty disables |
+| `gradle-task` | assembleRelease | Space-separated; may also build debug and test APKs for `device-script` |
+| `apk-glob` | release APKs | What is signed, tested and published |
+| `emulator-api`, `emulator-target` | 35, google_apis | |
+| `maestro-flows` | .maestro | Skipped if the folder is missing |
+| `device-script` | empty | Runs on the emulator after the generic checks; `dist/`, `previous/` and `GH_TOKEN` are available, and so is the shell function `anr` |
+| `check-update` | true | Previous release install and certificate comparison |
+| `release`, `tag` | false, empty | Publish a release |
 
-Inputs: java-version (17), gradle-task (assembleRelease), apk-glob, test-task (test; empty disables tests), release (false). Configure versionCode and versionName in each app before tagging. For a universal APK, configure the app's ABI splits accordingly.
+## Signing
 
-For production callers, pin the reusable workflow to a reviewed commit SHA. This initial workflow has not yet been validated against a caller repository. The workflow now also runs a mandatory emulator smoke test before publishing.
+Store the original app signing key as the secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD` in each app repository. Never commit keys. Without the secrets, Gradle has to produce a signed APK itself. A different key from the one already released makes updates fail, and the update check stops the build before that can reach users.
 
-## Emulator testing
+## Writing Maestro flows
 
-The default emulator is Android 15 (API 35), x86_64, Google APIs. Override `emulator-api` when needed. Every collected APK must be independently installable on that emulator. The workflow installs each APK, launches its launcher activity, waits 15 seconds, checks the process and scans logcat for crash/ANR indicators. Screenshots and logs are uploaded as emulator-diagnostics, including on failure where available. This is a startup smoke test, not exhaustive UI testing. App-specific Maestro flows and ARM-only APK testing require additional configuration.
+Put one flow per feature in `.maestro/`, each starting with `launchApp` (with `clearState: true` unless it tests persistence). Match on visible text or accessibility labels; for WebView apps the HTML `aria-label` becomes the accessibility label. Use `takeScreenshot` at the important screens; the images land in the diagnostics. Flows in subfolders are not run automatically, so a `device-script` can run them at the right moment, for example after an update or with airplane mode on.

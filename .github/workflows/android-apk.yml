@@ -5,7 +5,16 @@ on:
       java-version:
         type: string
         default: '17'
+      node-version:
+        description: Set to install Node, for apps with a web or React Native part.
+        type: string
+        default: ''
+      pre-build:
+        description: Shell command run before Gradle, for example building bundled web assets.
+        type: string
+        default: ''
       gradle-task:
+        description: Space-separated Gradle tasks. Extra tasks (debug and test APKs) may be listed.
         type: string
         default: assembleRelease
       apk-glob:
@@ -14,12 +23,32 @@ on:
       release:
         type: boolean
         default: false
+      tag:
+        description: Release tag to create on this commit when release is true. Leave empty to publish only on tag pushes.
+        type: string
+        default: ''
       test-task:
+        description: Space-separated Gradle test tasks. Empty disables them.
         type: string
         default: test
       emulator-api:
         type: number
         default: 35
+      emulator-target:
+        type: string
+        default: google_apis
+      maestro-flows:
+        description: Folder of Maestro flows run against the signed APK. Skipped when the folder does not exist.
+        type: string
+        default: .maestro
+      device-script:
+        description: App-specific script run on the emulator after the generic checks, for example instrumentation tests.
+        type: string
+        default: ''
+      check-update:
+        description: Install the newest earlier release first and update over it, checking the signing certificate matches.
+        type: boolean
+        default: true
     secrets:
       KEYSTORE_BASE64:
         required: false
@@ -34,23 +63,37 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
+    env:
+      # Apps can read these in Gradle so every run has a higher versionCode than the last.
+      VERSION_CODE: ${{ github.run_number }}
+      RELEASE_TAG: ${{ inputs.tag }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: ${{ inputs.java-version }}
+      - uses: actions/setup-node@v4
+        if: inputs.node-version != ''
+        with:
+          node-version: ${{ inputs.node-version }}
       - uses: gradle/actions/setup-gradle@v4
+      - name: Prepare
+        if: inputs.pre-build != ''
+        env:
+          PRE_BUILD: ${{ inputs.pre-build }}
+        run: bash -euo pipefail -c "$PRE_BUILD"
       - name: Build and test
         env:
           BUILD_TASK: ${{ inputs.gradle-task }}
           TEST_TASK: ${{ inputs.test-task }}
         run: |
           chmod +x gradlew
-          if [[ -n "$TEST_TASK" ]]; then ./gradlew "$TEST_TASK" --stacktrace; fi
-          ./gradlew "$BUILD_TASK" --stacktrace
-      - name: Collect and verify APKs
+          # Word splitting is wanted: each input may name several tasks.
+          if [[ -n "$TEST_TASK" ]]; then ./gradlew $TEST_TASK --stacktrace; fi
+          ./gradlew $BUILD_TASK --stacktrace
+      - name: Collect, sign and verify APKs
         env:
           APK_GLOB: ${{ inputs.apk-glob }}
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
@@ -77,50 +120,124 @@ jobs:
               cp "$apk" "dist/$name"
             fi
             "$tools" verify --verbose "dist/$name"
+            "$tools" verify --print-certs "dist/$name" | grep -m1 'SHA-256 digest' | tee "dist/$name.cert"
           done < <(python3 -c 'import glob,os,sys; [sys.stdout.buffer.write(os.fsencode(p)+bytes([0])) for p in glob.glob(os.environ["APK_GLOB"],recursive=True) if os.path.isfile(p)]')
           test -n "$(find dist -name '*.apk' -print -quit)"
-          (cd dist && sha256sum *.apk > SHA256SUMS.txt)
-      - name: Prepare emulator smoke test
+          (cd dist && sha256sum *.apk > SHA256SUMS.txt && ls -l *.apk)
+      - name: Get the newest earlier release
+        if: inputs.check-update
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          cat > "$RUNNER_TEMP/apk-smoke.sh" <<'SMOKE'
           set -euo pipefail
-          mkdir -p emulator-diagnostics
+          mkdir -p previous
+          last="$(gh release list -R "$GITHUB_REPOSITORY" --exclude-drafts --exclude-pre-releases -L 30 --json tagName -q "[.[].tagName | select(. != \"$RELEASE_TAG\")][0]" || true)"
+          if [[ -n "$last" ]] && gh release download "$last" -R "$GITHUB_REPOSITORY" -p '*.apk' -D previous; then
+            echo "Update check against $last"
+            tools="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
+            for apk in previous/*.apk; do
+              old="$("$tools" verify --print-certs "$apk" | grep -m1 'SHA-256 digest')"
+              for new in dist/*.apk.cert; do
+                # A different signing key means users would have to uninstall and lose their data.
+                [[ "$(cat "$new")" == "$old" ]] || { echo "Signing certificate changed since $last. Updates would fail to install."; exit 1; }
+              done
+            done
+          else
+            echo "No earlier release to update from."
+          fi
+      - name: Write emulator checks
+        env:
+          DEVICE_SCRIPT: ${{ inputs.device-script }}
+          MAESTRO_FLOWS: ${{ inputs.maestro-flows }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$MAESTRO_FLOWS" && -d "$MAESTRO_FLOWS" ]]; then
+            curl -fsSL "https://get.maestro.mobile.dev" | bash
+            echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+          fi
+          cat > "$RUNNER_TEMP/emulator.sh" <<'CHECKS'
+          set -uo pipefail
+          out=emulator-diagnostics; mkdir -p "$out"; bad=0
           aapt="$(find "$ANDROID_HOME/build-tools" -name aapt | sort -V | tail -1)"
-          test -x "$aapt"
+          note() { echo "FAILED: $*"; bad=1; }
+          grab() { adb exec-out screencap -p > "$out/$1.png" 2>/dev/null; adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml"; adb logcat -d > "$out/$1-logcat.txt"; }
+
+          # A freshly booted emulator compiles apps and can freeze System UI, so wait until it is quiet.
+          for _ in $(seq 1 120); do [[ "$(adb shell getprop sys.boot_completed | tr -d '\r')" == 1 ]] && break; sleep 2; done
+          timeout 300 adb shell cmd package bg-dexopt-job >/dev/null 2>&1 || true
+          for _ in $(seq 1 60); do l="$(adb shell cat /proc/loadavg | cut -d' ' -f1)"; awk -v l="$l" 'BEGIN{exit !(l < 3.0)}' && break; sleep 3; done
+          echo "Emulator load: $(adb shell cat /proc/loadavg | cut -d' ' -f1-3)"
+          # Dismisses "isn't responding" dialogs from the system; one for the app under test is a failure.
+          anr() {
+            for _ in 1 2 3; do
+              f="$(adb shell dumpsys window | grep -m1 mCurrentFocus | tr -d '\r')"
+              [[ "$f" == *"Not Responding"* ]] || return 0
+              echo "ANR dialog: $f"; grab "anr-$RANDOM"
+              [[ -n "${pkg:-}" && "$f" == *"$pkg"* ]] && note "$pkg stopped responding"
+              b="$(adb shell uiautomator dump /dev/tty 2>/dev/null | tr '>' '\n' | grep -m1 'text="Wait"' | grep -o 'bounds="[^"]*"' | grep -o '[0-9]*' | tr '\n' ' ')"
+              set -- $b; if [[ $# -eq 4 ]]; then adb shell input tap $((($1 + $3) / 2)) $((($2 + $4) / 2)); else adb shell input keyevent 4; fi
+              sleep 5
+            done
+          }
+          export -f anr grab note 2>/dev/null || true
+
           for apk in dist/*.apk; do
             name="$(basename "$apk" .apk)"
             badging="$("$aapt" dump badging "$apk")"
             pkg="$(sed -n "s/^package: name='\([^']*\)'.*/\1/p" <<< "$badging")"
             activity="$(sed -n "s/^launchable-activity: name='\([^']*\)'.*/\1/p" <<< "$badging")"
-            test -n "$pkg" && test -n "$activity"
-            adb uninstall "$pkg" >/dev/null 2>&1 || true
+            [[ -n "$pkg" && -n "$activity" ]] || { note "$name has no launcher activity"; continue; }
+            adb uninstall "$pkg" >/dev/null 2>&1
+            # Update over the last release, the way users get it.
+            prev="$(ls previous/*.apk 2>/dev/null | head -1)"
+            if [[ -n "$prev" ]]; then
+              adb install "$prev" >/dev/null && adb shell am start -W -n "$pkg/$activity" >/dev/null; sleep 8; anr
+              adb shell input keyevent 3; sleep 3
+              adb install -r "$apk" | tee "$out/$name-update.txt"; grep -q '^Success' "$out/$name-update.txt" && echo "Installs over $(basename "$prev")." || note "$name does not install over $(basename "$prev")"
+            else
+              adb install "$apk" | tee "$out/$name-install.txt"; grep -q '^Success' "$out/$name-install.txt" || note "$name did not install"
+            fi
             adb logcat -c
-            trap 'adb logcat -d > "emulator-diagnostics/$name-logcat.txt" || true; adb exec-out screencap -p > "emulator-diagnostics/$name.png" || true' EXIT
-            adb install "$apk" | tee "emulator-diagnostics/$name-install.txt"
-            grep -q '^Success' "emulator-diagnostics/$name-install.txt"
-            adb shell am start -W -n "$pkg/$activity" | tee "emulator-diagnostics/$name-launch.txt"
-            grep -q 'Status: ok' "emulator-diagnostics/$name-launch.txt"
-            sleep 15
-            adb shell pidof "$pkg"
-            adb logcat -d > "emulator-diagnostics/$name-logcat.txt"
-            adb exec-out screencap -p > "emulator-diagnostics/$name.png"
-            if grep -F "Process: $pkg," "emulator-diagnostics/$name-logcat.txt" || grep -F "ANR in $pkg" "emulator-diagnostics/$name-logcat.txt"; then exit 1; fi
-            trap - EXIT
+            adb shell am start -W -n "$pkg/$activity" | tee "$out/$name-launch.txt"; grep -q 'Status: ok' "$out/$name-launch.txt" || note "$name did not launch"
+            sleep 15; anr
+            adb shell pidof "$pkg" >/dev/null || note "$name is not running 15 s after launch"
+            grab "$name-started"
+            if grep -F "Process: $pkg," "$out/$name-started-logcat.txt" || grep -F "ANR in $pkg" "$out/$name-started-logcat.txt"; then note "$name crashed or froze"; fi
+            if [[ -d "${MAESTRO_FLOWS:-}" ]]; then
+              anr
+              maestro test "$MAESTRO_FLOWS" --format junit --output "$out/maestro-$name.xml" --test-output-dir "$out/maestro-$name" || { note "Maestro flows failed for $name"; grab "$name-maestro-failed"; }
+              anr
+            fi
           done
-          SMOKE
+          if [[ -n "${DEVICE_SCRIPT:-}" ]]; then bash "$DEVICE_SCRIPT" || { note "$DEVICE_SCRIPT failed"; grab device-script-failed; }; fi
+          [[ -d results ]] && cp -r results "$out/" 2>/dev/null
+          exit $bad
+          CHECKS
       - name: Enable emulator hardware acceleration
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
-      - name: Test signed APK on Android emulator
+      - name: Test the signed APK on an emulator
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          DEVICE_SCRIPT: ${{ inputs.device-script }}
+          MAESTRO_FLOWS: ${{ inputs.maestro-flows }}
+          GH_TOKEN: ${{ github.token }}
         with:
           api-level: ${{ inputs.emulator-api }}
           arch: x86_64
-          target: google_apis
+          target: ${{ inputs.emulator-target }}
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          heap-size: 512M
+          disk-size: 6G
+          emulator-boot-timeout: 900
           disable-animations: true
-          script: bash "$RUNNER_TEMP/apk-smoke.sh"
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          # The runner starts each line in its own shell, so everything lives in one script.
+          script: bash "$RUNNER_TEMP/emulator.sh"
       - name: Upload emulator diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -134,13 +251,28 @@ jobs:
           path: dist/
           if-no-files-found: error
       - name: Publish release
-        if: inputs.release && startsWith(github.ref, 'refs/tags/')
+        if: inputs.release && (inputs.tag != '' || startsWith(github.ref, 'refs/tags/'))
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ inputs.tag != '' && inputs.tag || github.ref_name }}
         run: |
+          set -euo pipefail
+          {
+            echo "Open the .apk file on your Android phone to install it. It installs over earlier versions and keeps your data."
+            echo
+            echo "Tested on an Android ${{ inputs.emulator-api }} emulator before publishing."
+            echo
+            echo '```'; cat dist/SHA256SUMS.txt; cat dist/*.cert; echo '```'
+          } > "$RUNNER_TEMP/notes.md"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" dist/* --clobber
+            gh release upload "$TAG" dist/*.apk dist/SHA256SUMS.txt --clobber
+          elif [[ "${GITHUB_REF}" == refs/tags/* ]]; then
+            gh release create "$TAG" dist/*.apk dist/SHA256SUMS.txt --verify-tag --notes-file "$RUNNER_TEMP/notes.md"
           else
-            gh release create "$TAG" dist/* --verify-tag --generate-notes
+            gh release create "$TAG" dist/*.apk dist/SHA256SUMS.txt --target "$GITHUB_SHA" --title "$TAG" --notes-file "$RUNNER_TEMP/notes.md"
           fi
+          # The asset has to download intact, not only exist. gh works for private repositories too.
+          mkdir -p "$RUNNER_TEMP/check"
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p '*.apk' -D "$RUNNER_TEMP/check" --clobber
+          (cd "$RUNNER_TEMP/check" && sha256sum -c "$GITHUB_WORKSPACE/dist/SHA256SUMS.txt")
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[] | "\(.name) \(.size) bytes \(.url)"'
