@@ -5,7 +5,7 @@ One reusable GitHub Actions workflow for Android apps. It builds, tests, signs, 
 ## What it does, in order
 
 1. Optional Node setup and a `pre-build` command (for apps that bundle a web or React Native part).
-2. Gradle test tasks, then the build tasks, with Gradle caching. `VERSION_CODE` is set to the run number so each build can install over the last.
+2. Gradle test tasks, then the build tasks, with Gradle caching. `VERSION_CODE` is set to the run number plus `version-code-offset` so each build can install over the last.
 3. Collects the release APKs, signs them with the `KEYSTORE_*` secrets when present, verifies each with `apksigner`, records the signing certificate and writes `SHA256SUMS.txt`.
 4. Update check: downloads the newest earlier release and refuses to continue if the signing certificate changed, because users would have to uninstall and lose their data.
 5. Emulator (Android 15, API 35, x86_64, by default) with hardware acceleration, 4 cores and 4 GB of memory. Before testing it waits for boot to finish, runs the post-boot compile job and waits for the load to drop, which prevents "System UI isn't responding" dialogs on a busy runner.
@@ -30,7 +30,7 @@ jobs:
     uses: Slavs109/android-build-tools/.github/workflows/android-apk.yml@<commit sha>
     with:
       release: ${{ github.event_name == 'push' }}
-      tag: v1.0.${{ github.run_number }}
+      tag: v1.0.{code}
     secrets: inherit
 ```
 
@@ -48,7 +48,8 @@ Pin to a reviewed commit SHA. With `tag` empty, releases are published only for 
 | `maestro-flows` | .maestro | Skipped if the folder is missing |
 | `device-script` | empty | Runs on the emulator after the generic checks; `dist/`, `previous/` and `GH_TOKEN` are available, and so is the shell function `anr` |
 | `check-update` | true | Previous release install and certificate comparison |
-| `release`, `tag` | false, empty | Publish a release |
+| `version-code-offset` | 0 | Added to the run number for `VERSION_CODE`, to stay above releases made by an older workflow |
+| `release`, `tag` | false, empty | Publish a release; `{code}` in the tag becomes the version code, as in `v1.2.{code}` |
 
 ## Signing
 

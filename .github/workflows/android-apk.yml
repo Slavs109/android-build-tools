@@ -45,6 +45,10 @@ on:
         description: App-specific script run on the emulator after the generic checks, for example instrumentation tests.
         type: string
         default: ''
+      version-code-offset:
+        description: Added to the run number to make versionCode, so a new workflow can continue above earlier releases.
+        type: number
+        default: 0
       check-update:
         description: Install the newest earlier release first and update over it, checking the signing certificate matches.
         type: boolean
@@ -64,12 +68,18 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    env:
-      # Apps can read these in Gradle so every run has a higher versionCode than the last.
-      VERSION_CODE: ${{ github.run_number }}
-      RELEASE_TAG: ${{ inputs.tag }}
     steps:
       - uses: actions/checkout@v4
+      - name: Version
+        env:
+          OFFSET: ${{ inputs.version-code-offset }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          # Apps read VERSION_CODE in Gradle, so every run installs over the last. "{code}" in the tag becomes it.
+          code=$((GITHUB_RUN_NUMBER + OFFSET))
+          echo "VERSION_CODE=$code" >> "$GITHUB_ENV"
+          echo "RELEASE_TAG=${TAG//\{code\}/$code}" >> "$GITHUB_ENV"
+          echo "versionCode $code, tag ${TAG//\{code\}/$code}"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -254,9 +264,9 @@ jobs:
         if: inputs.release && (inputs.tag != '' || startsWith(github.ref, 'refs/tags/'))
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.tag != '' && inputs.tag || github.ref_name }}
         run: |
           set -euo pipefail
+          TAG="${RELEASE_TAG:-$GITHUB_REF_NAME}"
           {
             echo "Open the .apk file on your Android phone to install it. It installs over earlier versions and keeps your data."
             echo
