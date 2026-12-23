@@ -410,6 +410,526 @@
           "status": "candidate"
         }
       ]
+    },
+    {
+      "category": "Native Android capabilities",
+      "resources": [
+        {
+          "name": "WorkManager",
+          "url": "https://developer.android.com/topic/libraries/architecture/workmanager",
+          "status": "candidate"
+        },
+        {
+          "name": "DataStore",
+          "url": "https://developer.android.com/topic/libraries/architecture/datastore",
+          "status": "candidate"
+        },
+        {
+          "name": "AppSearch",
+          "url": "https://developer.android.com/develop/ui/views/search/appsearch",
+          "status": "candidate"
+        },
+        {
+          "name": "CameraX",
+          "url": "https://developer.android.com/media/camera/camerax",
+          "status": "candidate"
+        },
+        {
+          "name": "Media3",
+          "url": "https://developer.android.com/media/media3",
+          "status": "candidate"
+        },
+        {
+          "name": "Paging",
+          "url": "https://developer.android.com/topic/libraries/architecture/paging/v3-overview",
+          "status": "candidate"
+        },
+        {
+          "name": "Navigation",
+          "url": "https://developer.android.com/guide/navigation",
+          "status": "candidate"
+        },
+        {
+          "name": "Bluetooth APIs",
+          "url": "https://developer.android.com/develop/connectivity/bluetooth",
+          "status": "candidate"
+        },
+        {
+          "name": "Android architecture samples",
+          "url": "https://github.com/android/architecture-samples",
+          "status": "candidate"
+        },
+        {
+          "name": "Android Game Development Kit",
+          "url": "https://developer.android.com/games/agdk",
+          "status": "candidate"
+        },
+        {
+          "name": "Android NDK",
+          "url": "https://developer.android.com/ndk",
+          "status": "candidate"
+        },
+        {
+          "name": "Kotlin serialization",
+          "url": "https://github.com/Kotlin/kotlinx.serialization",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Game algorithms and systems",
+      "resources": [
+        {
+          "name": "Red Blob Games",
+          "url": "https://www.redblobgames.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "libtcod",
+          "url": "https://github.com/libtcod/libtcod",
+          "status": "candidate"
+        },
+        {
+          "name": "Wave Function Collapse",
+          "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+          "status": "candidate"
+        },
+        {
+          "name": "Dungeon Architect examples alternative: BSP dungeon algorithms",
+          "url": "https://www.roguebasin.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Tiled examples",
+          "url": "https://github.com/mapeditor/tiled",
+          "status": "candidate"
+        },
+        {
+          "name": "Godot terrain Terrain3D",
+          "url": "https://github.com/TokisanGames/Terrain3D",
+          "status": "candidate"
+        },
+        {
+          "name": "Godot voxel tools",
+          "url": "https://github.com/Zylann/godot_voxel",
+          "status": "candidate"
+        },
+        {
+          "name": "Ink narrative",
+          "url": "https://github.com/inkle/ink",
+          "status": "candidate"
+        },
+        {
+          "name": "Yarn Spinner",
+          "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenSimplex",
+          "url": "https://github.com/lmas/opensimplex",
+          "status": "candidate"
+        },
+        {
+          "name": "Rapier physics",
+          "url": "https://rapier.rs/",
+          "status": "candidate"
+        },
+        {
+          "name": "Aseprite file specification",
+          "url": "https://github.com/aseprite/aseprite/blob/main/docs/ase-file-specs.md",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Art audio and animation",
+      "resources": [
+        {
+          "name": "OpenToonz",
+          "url": "https://opentoonz.github.io/e/",
+          "status": "candidate"
+        },
+        {
+          "name": "Synfig",
+          "url": "https://www.synfig.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Pencil2D",
+          "url": "https://www.pencil2d.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Wings 3D",
+          "url": "https://www.wings3d.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "ArmorPaint source",
+          "url": "https://github.com/armory3d/armorpaint",
+          "status": "candidate"
+        },
+        {
+          "name": "MakeHuman",
+          "url": "https://www.makehumancommunity.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenGameArt LPC",
+          "url": "https://opengameart.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Furnace tracker",
+          "url": "https://github.com/tildearrow/furnace",
+          "status": "candidate"
+        },
+        {
+          "name": "MuseScore Studio",
+          "url": "https://musescore.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "FluidSynth",
+          "url": "https://www.fluidsynth.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenAL Soft",
+          "url": "https://github.com/kcat/openal-soft",
+          "status": "candidate"
+        },
+        {
+          "name": "SoLoud",
+          "url": "https://github.com/jarikomppa/soloud",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Offline intelligence and algorithms",
+      "resources": [
+        {
+          "name": "OpenCV",
+          "url": "https://opencv.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Tesseract",
+          "url": "https://github.com/tesseract-ocr/tesseract",
+          "status": "candidate"
+        },
+        {
+          "name": "PaddleOCR",
+          "url": "https://github.com/PaddlePaddle/PaddleOCR",
+          "status": "candidate"
+        },
+        {
+          "name": "sherpa-onnx",
+          "url": "https://github.com/k2-fsa/sherpa-onnx",
+          "status": "candidate"
+        },
+        {
+          "name": "FAISS",
+          "url": "https://github.com/facebookresearch/faiss",
+          "status": "candidate"
+        },
+        {
+          "name": "hnswlib",
+          "url": "https://github.com/nmslib/hnswlib",
+          "status": "candidate"
+        },
+        {
+          "name": "OR-Tools",
+          "url": "https://developers.google.com/optimization",
+          "status": "candidate"
+        },
+        {
+          "name": "Z3",
+          "url": "https://github.com/Z3Prover/z3",
+          "status": "candidate"
+        },
+        {
+          "name": "Choco Solver",
+          "url": "https://choco-solver.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Apache Commons Math",
+          "url": "https://commons.apache.org/proper/commons-math/",
+          "status": "candidate"
+        },
+        {
+          "name": "EJML",
+          "url": "https://ejml.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "SymPy",
+          "url": "https://www.sympy.org/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Geometry and engineering",
+      "resources": [
+        {
+          "name": "JTS",
+          "url": "https://github.com/locationtech/jts",
+          "status": "candidate"
+        },
+        {
+          "name": "GEOS",
+          "url": "https://libgeos.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Clipper2",
+          "url": "https://github.com/AngusJohnson/Clipper2",
+          "status": "candidate"
+        },
+        {
+          "name": "CGAL",
+          "url": "https://www.cgal.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Manifold",
+          "url": "https://github.com/elalish/manifold",
+          "status": "candidate"
+        },
+        {
+          "name": "Assimp",
+          "url": "https://github.com/assimp/assimp",
+          "status": "candidate"
+        },
+        {
+          "name": "glTF",
+          "url": "https://github.com/KhronosGroup/glTF",
+          "status": "candidate"
+        },
+        {
+          "name": "ezdxf",
+          "url": "https://github.com/mozman/ezdxf",
+          "status": "candidate"
+        },
+        {
+          "name": "IfcOpenShell",
+          "url": "https://ifcopenshell.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "GeoTools",
+          "url": "https://geotools.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "QGIS",
+          "url": "https://qgis.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenTopography",
+          "url": "https://opentopography.org/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Public data and integrations",
+      "resources": [
+        {
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+          "status": "candidate"
+        },
+        {
+          "name": "FRED",
+          "url": "https://fred.stlouisfed.org/docs/api/fred/",
+          "status": "candidate"
+        },
+        {
+          "name": "US Census API",
+          "url": "https://www.census.gov/data/developers.html",
+          "status": "candidate"
+        },
+        {
+          "name": "USGS National Map",
+          "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map",
+          "status": "candidate"
+        },
+        {
+          "name": "NOAA",
+          "url": "https://www.noaa.gov/",
+          "status": "candidate"
+        },
+        {
+          "name": "Open-Meteo",
+          "url": "https://open-meteo.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Wikidata",
+          "url": "https://www.wikidata.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Open Food Facts",
+          "url": "https://world.openfoodfacts.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "PokeAPI",
+          "url": "https://pokeapi.co/",
+          "status": "candidate"
+        },
+        {
+          "name": "Open Library",
+          "url": "https://openlibrary.org/developers/api",
+          "status": "candidate"
+        },
+        {
+          "name": "Public APIs directory",
+          "url": "https://github.com/public-apis/public-apis",
+          "status": "candidate"
+        },
+        {
+          "name": "Data.gov",
+          "url": "https://data.gov/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Build and developer automation",
+      "resources": [
+        {
+          "name": "actionlint",
+          "url": "https://github.com/rhysd/actionlint",
+          "status": "candidate"
+        },
+        {
+          "name": "ShellCheck",
+          "url": "https://www.shellcheck.net/",
+          "status": "candidate"
+        },
+        {
+          "name": "pre-commit",
+          "url": "https://pre-commit.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "lefthook",
+          "url": "https://github.com/evilmartians/lefthook",
+          "status": "candidate"
+        },
+        {
+          "name": "just",
+          "url": "https://github.com/casey/just",
+          "status": "candidate"
+        },
+        {
+          "name": "Task",
+          "url": "https://taskfile.dev/",
+          "status": "candidate"
+        },
+        {
+          "name": "mise",
+          "url": "https://mise.jdx.dev/",
+          "status": "candidate"
+        },
+        {
+          "name": "Dev Containers",
+          "url": "https://containers.dev/",
+          "status": "candidate"
+        },
+        {
+          "name": "Podman",
+          "url": "https://podman.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Gradle Profiler",
+          "url": "https://github.com/gradle/gradle-profiler",
+          "status": "candidate"
+        },
+        {
+          "name": "Hyperfine",
+          "url": "https://github.com/sharkdp/hyperfine",
+          "status": "candidate"
+        },
+        {
+          "name": "Renovate",
+          "url": "https://github.com/renovatebot/renovate",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Testing observability and privacy",
+      "resources": [
+        {
+          "name": "MockK",
+          "url": "https://mockk.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Turbine",
+          "url": "https://github.com/cashapp/turbine",
+          "status": "candidate"
+        },
+        {
+          "name": "jqwik",
+          "url": "https://jqwik.net/",
+          "status": "candidate"
+        },
+        {
+          "name": "Perfetto",
+          "url": "https://perfetto.dev/",
+          "status": "candidate"
+        },
+        {
+          "name": "Android Macrobenchmark",
+          "url": "https://developer.android.com/topic/performance/benchmarking/macrobenchmark-overview",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenTelemetry",
+          "url": "https://opentelemetry.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "GlitchTip",
+          "url": "https://glitchtip.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Axe core",
+          "url": "https://github.com/dequelabs/axe-core",
+          "status": "candidate"
+        },
+        {
+          "name": "Accessibility Test Framework",
+          "url": "https://github.com/google/Accessibility-Test-Framework-for-Android",
+          "status": "candidate"
+        },
+        {
+          "name": "SQLCipher",
+          "url": "https://github.com/sqlcipher/sqlcipher",
+          "status": "candidate"
+        },
+        {
+          "name": "Google Tink",
+          "url": "https://github.com/tink-crypto/tink",
+          "status": "candidate"
+        },
+        {
+          "name": "libphonenumber",
+          "url": "https://github.com/google/libphonenumber",
+          "status": "candidate"
+        }
+      ]
     }
   ]
 }
