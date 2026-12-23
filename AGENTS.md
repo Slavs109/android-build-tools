@@ -20,3 +20,6 @@ Stock options: calculation correctness, historical backtesting, stale-data handl
 
 ## Adoption
 Copy these instructions into AGENTS.md and CLAUDE.md in each caller repository, preserving existing project-specific instructions. Keep architecture, testing, design and changelog documentation current. Use Android CLI where available for local agent-driven device inspection. Shared CI is not a replacement for real-device testing.
+
+## Extended agent workflow
+Follow [review stages](docs/review-pipeline.md) and define acceptance criteria using [feature template](templates/FEATURE.md). Use [agent tooling](docs/agent-tooling.md) when available; configure and verify MCP servers before use. Follow [shared component guidance](docs/shared-app-components.md) when relevant. Do not install unrelated dependencies or claim unavailable tools ran.
