@@ -53,6 +53,18 @@ on:
         description: Install the newest earlier release first and update over it, checking the signing certificate matches.
         type: boolean
         default: true
+      quality-tasks:
+        description: Space-separated configured Gradle quality tasks, e.g. lintRelease detekt ktlintCheck.
+        type: string
+        default: lint
+      require-maestro:
+        description: Require app-specific Maestro flows.
+        type: boolean
+        default: false
+      max-apk-mib:
+        description: Optional APK size budget; zero disables the limit.
+        type: number
+        default: 0
     secrets:
       KEYSTORE_BASE64:
         required: false
@@ -94,6 +106,18 @@ jobs:
         env:
           PRE_BUILD: ${{ inputs.pre-build }}
         run: bash -euo pipefail -c "$PRE_BUILD"
+      - name: Static analysis and quality checks
+        env:
+          QUALITY_TASKS: ${{ inputs.quality-tasks }}
+          REQUIRE_MAESTRO: ${{ inputs.require-maestro }}
+          MAESTRO_FLOWS: ${{ inputs.maestro-flows }}
+        run: |
+          chmod +x gradlew
+          if [[ "$REQUIRE_MAESTRO" == true ]]; then
+            test -d "$MAESTRO_FLOWS"
+            test -n "$(find "$MAESTRO_FLOWS" -type f \( -name '*.yaml' -o -name '*.yml' \) -print -quit)"
+          fi
+          if [[ -n "$QUALITY_TASKS" ]]; then ./gradlew $QUALITY_TASKS --stacktrace; fi
       - name: Build and test
         env:
           BUILD_TASK: ${{ inputs.gradle-task }}
@@ -134,6 +158,21 @@ jobs:
           done < <(python3 -c 'import glob,os,sys; [sys.stdout.buffer.write(os.fsencode(p)+bytes([0])) for p in glob.glob(os.environ["APK_GLOB"],recursive=True) if os.path.isfile(p)]')
           test -n "$(find dist -name '*.apk' -print -quit)"
           (cd dist && sha256sum *.apk > SHA256SUMS.txt && ls -l *.apk)
+      - name: APK size and manifest audit
+        env:
+          MAX_MIB: ${{ inputs.max-apk-mib }}
+        run: |
+          set -euo pipefail
+          mkdir -p quality-diagnostics
+          aapt="$(find "$ANDROID_HOME/build-tools" -name aapt | sort -V | tail -1)"
+          for apk in dist/*.apk; do
+            name="$(basename "$apk")"
+            "$aapt" dump badging "$apk" > "quality-diagnostics/$name-manifest.txt"
+            "$aapt" dump permissions "$apk" > "quality-diagnostics/$name-permissions.txt"
+            bytes="$(stat -c%s "$apk")"
+            echo "$name: $bytes bytes" | tee -a quality-diagnostics/apk-sizes.txt
+            if (( MAX_MIB > 0 && bytes > MAX_MIB * 1048576 )); then exit 1; fi
+          done
       - name: Get the newest earlier release
         if: inputs.check-update
         env:
@@ -213,6 +252,8 @@ jobs:
             sleep 15; anr
             adb shell pidof "$pkg" >/dev/null || note "$name is not running 15 s after launch"
             grab "$name-started"
+            adb shell dumpsys meminfo "$pkg" > "$out/$name-memory.txt" || true
+            adb shell dumpsys gfxinfo "$pkg" > "$out/$name-rendering.txt" || true
             if grep -F "Process: $pkg," "$out/$name-started-logcat.txt" || grep -F "ANR in $pkg" "$out/$name-started-logcat.txt"; then note "$name crashed or froze"; fi
             if [[ -d "${MAESTRO_FLOWS:-}" ]]; then
               anr
@@ -256,6 +297,16 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           # The runner starts each line in its own shell, so everything lives in one script.
           script: bash "$RUNNER_TEMP/emulator.sh"
+      - name: Upload quality reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-diagnostics
+          path: |
+            quality-diagnostics/
+            **/build/reports/
+            **/build/test-results/
+          if-no-files-found: ignore
       - name: Upload emulator diagnostics
         if: always()
         uses: actions/upload-artifact@v4
