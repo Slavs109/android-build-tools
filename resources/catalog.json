@@ -1,0 +1,415 @@
+{
+  "policy": "Free-first candidate catalog, not an approved dependency list. Before adoption verify upstream availability, maintenance, exact version, license, commercial redistribution, transitive dependencies, platform compatibility, privacy, resource costs and test evidence. Prefer official docs and maintained upstream repos. Free tiers, hosting, model weights, map tiles, API quotas and assets may have separate terms or costs. Never assume all assets in a catalog are CC0. Do not add paid services without approval. Prefer existing project architecture and smallest suitable dependency.",
+  "categories": [
+    {
+      "category": "Android and UI",
+      "resources": [
+        {
+          "name": "Now in Android",
+          "url": "https://github.com/android/nowinandroid",
+          "status": "candidate"
+        },
+        {
+          "name": "Compose samples",
+          "url": "https://github.com/android/compose-samples",
+          "status": "candidate"
+        },
+        {
+          "name": "Material 3",
+          "url": "https://m3.material.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Coil",
+          "url": "https://github.com/coil-kt/coil",
+          "status": "candidate"
+        },
+        {
+          "name": "Ktor",
+          "url": "https://ktor.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Room",
+          "url": "https://developer.android.com/training/data-storage/room",
+          "status": "candidate"
+        },
+        {
+          "name": "Koin",
+          "url": "https://github.com/InsertKoinIO/koin",
+          "status": "candidate"
+        },
+        {
+          "name": "Lottie",
+          "url": "https://github.com/airbnb/lottie-android",
+          "status": "candidate"
+        },
+        {
+          "name": "Vico",
+          "url": "https://github.com/patrykandpatrick/vico",
+          "status": "candidate"
+        },
+        {
+          "name": "Filament",
+          "url": "https://github.com/google/filament",
+          "status": "candidate"
+        },
+        {
+          "name": "SceneView",
+          "url": "https://github.com/SceneView/sceneview-android",
+          "status": "candidate"
+        },
+        {
+          "name": "F-Droid",
+          "url": "https://f-droid.org/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Games",
+      "resources": [
+        {
+          "name": "Godot demos",
+          "url": "https://github.com/godotengine/godot-demo-projects",
+          "status": "candidate"
+        },
+        {
+          "name": "GDQuest",
+          "url": "https://github.com/GDQuest",
+          "status": "candidate"
+        },
+        {
+          "name": "Godot Shaders",
+          "url": "https://godotshaders.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Awesome Godot",
+          "url": "https://github.com/godotengine/awesome-godot",
+          "status": "candidate"
+        },
+        {
+          "name": "Phaser examples",
+          "url": "https://phaser.io/examples",
+          "status": "candidate"
+        },
+        {
+          "name": "Recast",
+          "url": "https://github.com/recastnavigation/recastnavigation",
+          "status": "candidate"
+        },
+        {
+          "name": "FastNoiseLite",
+          "url": "https://github.com/Auburn/FastNoiseLite",
+          "status": "candidate"
+        },
+        {
+          "name": "Box2D",
+          "url": "https://box2d.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Jolt",
+          "url": "https://github.com/jrouwe/JoltPhysics",
+          "status": "candidate"
+        },
+        {
+          "name": "EnTT",
+          "url": "https://github.com/skypjack/entt",
+          "status": "candidate"
+        },
+        {
+          "name": "Colyseus",
+          "url": "https://github.com/colyseus/colyseus",
+          "status": "candidate"
+        },
+        {
+          "name": "Godot XR",
+          "url": "https://github.com/GodotVR/godot-xr-tools",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Design and assets",
+      "resources": [
+        {
+          "name": "Penpot",
+          "url": "https://penpot.app/",
+          "status": "candidate"
+        },
+        {
+          "name": "Inkscape",
+          "url": "https://inkscape.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "GIMP",
+          "url": "https://www.gimp.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Lucide",
+          "url": "https://lucide.dev/",
+          "status": "candidate"
+        },
+        {
+          "name": "Tabler Icons",
+          "url": "https://tabler.io/icons",
+          "status": "candidate"
+        },
+        {
+          "name": "Google Fonts",
+          "url": "https://fonts.google.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenMoji",
+          "url": "https://openmoji.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Openverse",
+          "url": "https://openverse.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Font Awesome Free",
+          "url": "https://fontawesome.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Sonniss free bundles",
+          "url": "https://sonniss.com/gameaudiogdc",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Local AI",
+      "resources": [
+        {
+          "name": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "status": "candidate"
+        },
+        {
+          "name": "ONNX Runtime",
+          "url": "https://onnxruntime.ai/",
+          "status": "candidate"
+        },
+        {
+          "name": "LiteRT",
+          "url": "https://ai.google.dev/edge/litert",
+          "status": "candidate"
+        },
+        {
+          "name": "MediaPipe",
+          "url": "https://github.com/google-ai-edge/mediapipe",
+          "status": "candidate"
+        },
+        {
+          "name": "MLC LLM",
+          "url": "https://github.com/mlc-ai/mlc-llm",
+          "status": "candidate"
+        },
+        {
+          "name": "whisper.cpp",
+          "url": "https://github.com/ggml-org/whisper.cpp",
+          "status": "candidate"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/models",
+          "status": "candidate"
+        },
+        {
+          "name": "Ollama",
+          "url": "https://ollama.com/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Backend and data",
+      "resources": [
+        {
+          "name": "PocketBase",
+          "url": "https://pocketbase.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Appwrite",
+          "url": "https://appwrite.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "SQLite",
+          "url": "https://sqlite.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "DuckDB",
+          "url": "https://duckdb.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "PostgreSQL",
+          "url": "https://www.postgresql.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenAPI",
+          "url": "https://www.openapis.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Mockoon",
+          "url": "https://mockoon.com/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Testing and security",
+      "resources": [
+        {
+          "name": "Kotest",
+          "url": "https://kotest.io/",
+          "status": "candidate"
+        },
+        {
+          "name": "Robolectric",
+          "url": "https://robolectric.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "WireMock",
+          "url": "https://wiremock.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "Playwright",
+          "url": "https://playwright.dev/",
+          "status": "candidate"
+        },
+        {
+          "name": "OWASP MASVS",
+          "url": "https://mas.owasp.org/MASVS/",
+          "status": "candidate"
+        },
+        {
+          "name": "OSV Scanner",
+          "url": "https://google.github.io/osv-scanner/",
+          "status": "candidate"
+        },
+        {
+          "name": "Syft",
+          "url": "https://github.com/anchore/syft",
+          "status": "candidate"
+        },
+        {
+          "name": "CycloneDX",
+          "url": "https://cyclonedx.org/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "CAD and GIS",
+      "resources": [
+        {
+          "name": "Open CASCADE",
+          "url": "https://www.opencascade.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "FreeCAD",
+          "url": "https://www.freecad.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenSCAD",
+          "url": "https://openscad.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "JSCAD",
+          "url": "https://openjscad.xyz/",
+          "status": "candidate"
+        },
+        {
+          "name": "Three.js",
+          "url": "https://threejs.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "MapLibre",
+          "url": "https://maplibre.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "PROJ",
+          "url": "https://proj.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "GDAL",
+          "url": "https://gdal.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "Learning and discovery",
+      "resources": [
+        {
+          "name": "Android docs",
+          "url": "https://developer.android.com/",
+          "status": "candidate"
+        },
+        {
+          "name": "Godot docs",
+          "url": "https://docs.godotengine.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "MDN",
+          "url": "https://developer.mozilla.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org/",
+          "status": "candidate"
+        },
+        {
+          "name": "GitHub topics",
+          "url": "https://github.com/topics",
+          "status": "candidate"
+        },
+        {
+          "name": "Open Source Initiative",
+          "url": "https://opensource.org/licenses",
+          "status": "candidate"
+        },
+        {
+          "name": "SPDX",
+          "url": "https://spdx.org/licenses/",
+          "status": "candidate"
+        }
+      ]
+    }
+  ]
+}
