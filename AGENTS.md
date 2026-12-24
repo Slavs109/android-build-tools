@@ -32,3 +32,6 @@ Follow docs/free-game-tools.md and templates/GAME_DESIGN.md. Maintain an asset m
 
 ## Resource discovery and dependency selection
 Consult docs/resource-catalog.md and resources/catalog.json before reinventing common systems. Use templates/DEPENDENCY_REVIEW.md for new dependencies or assets. Catalog entries are candidates, not preapproved installations. Prefer free local options, official documentation, verified licenses and pinned compatible versions. Keep the catalog current when a useful resource is actually evaluated.
+
+## AI-assisted game production
+For every game, also follow [AI game development standards](docs/ai-game-development.md). Require a design document, art bible, playable vertical slice, licensed production assets, rendered gameplay review and game-specific regression evidence before release. Evaluate optional AI and MCP tooling without mandatory subscriptions.
