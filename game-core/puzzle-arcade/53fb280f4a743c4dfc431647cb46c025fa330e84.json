@@ -1,0 +1,9 @@
+{
+  "registry": "game-knowledge/puzzle-arcade/53fb280f4a743c4dfc431647cb46c025fa330e84/source.json",
+  "sources": [
+    "app/src/main/assets/arcade/feedback.js",
+    "app/src/main/assets/arcade/puzzles/moments.js",
+    "app/src/main/java/com/example/sudoku/LanSession.java",
+    "app/src/main/java/com/example/sudoku/PairedLink.java"
+  ]
+}

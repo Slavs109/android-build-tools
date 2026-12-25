@@ -1,0 +1,10 @@
+{
+  "registry": "game-knowledge/puzzle-arcade/53fb280f4a743c4dfc431647cb46c025fa330e84/source.json",
+  "sources": [
+    "app/src/main/assets/arcade/audio/tap.ogg",
+    "app/src/main/assets/arcade/audio/town.ogg",
+    "app/src/main/assets/arcade/audio/win.ogg",
+    "app/src/main/assets/arcade/town/sky.css",
+    "app/src/main/assets/arcade/town/town.css"
+  ]
+}

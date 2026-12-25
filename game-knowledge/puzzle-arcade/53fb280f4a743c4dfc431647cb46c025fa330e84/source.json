@@ -1,0 +1,335 @@
+{
+  "project": "Slavs109/Sodoku",
+  "branch": "puzzle-arcade",
+  "commit": "53fb280f4a743c4dfc431647cb46c025fa330e84",
+  "version": "2.0 premium preview",
+  "ownership": "Slavs109/Sodoku project contributors. Source terms apply. No independent redistribution license granted. Sound asset provenance in GAME_ASSETS.csv.",
+  "dependencies": "Android 24+, WebView, existing bundled chess.js. Node and Playwright for tests.",
+  "status": "99 Node tests and Chromium suites passed. Android CI tracked separately. No physical radio claim.",
+  "files": [
+    {
+      "path": ".github/workflows/build-apk.yml",
+      "sha256": "73f04ef5400fcdb93dba3f58d2664b463f7a8cf12b757134a2342722c1418cb4",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/.github/workflows/build-apk.yml"
+    },
+    {
+      "path": "ART_BIBLE.md",
+      "sha256": "632b82ebac9de99ec87e2c7aebead62487ee2fd7e61c178b7b5fd109a863ab78",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/ART_BIBLE.md"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "760c2ea2ab9ed449e63dc76445739d7657ec9df963b89102a00379199ad55cb2",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/CHANGELOG.md"
+    },
+    {
+      "path": "GAME_ASSETS.csv",
+      "sha256": "5f0b7a602e580cae2f7bfb3c32ce67573a5062c0d8fab122ccea06647cbed01e",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/GAME_ASSETS.csv"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "sha256": "8e7c5b37958919b3c011f55ce12f5b77f97cfd42e3f1c5af9e9d4d284ec8424b",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/PROJECT_STATE.md"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "sha256": "5ede239ed428d2554e0d77afa41689f71cf8a61c8e36a8a8d627b9138054d1c7",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/TEST_REPORT.md"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "fd8d813a40102e77af457678c8d26b57aea70b1cd2abebcd12e4c188d6d4ae51",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/AndroidManifest.xml"
+    },
+    {
+      "path": "app/src/main/assets/arcade/audio/tap.ogg",
+      "sha256": "2b189d393956ac0994264952373ca49f9b92e80be9571640e55b8660bb854e61",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/audio/tap.ogg"
+    },
+    {
+      "path": "app/src/main/assets/arcade/audio/town.ogg",
+      "sha256": "3fbb036a590038d846e39a44bbd12d62fe8b41140bff1388d9e842a856e1bcaf",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/audio/town.ogg"
+    },
+    {
+      "path": "app/src/main/assets/arcade/audio/win.ogg",
+      "sha256": "e58bd88f259f4cdebcf2efc0f30be3dda3c646833728f8837ac098317b617752",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/audio/win.ogg"
+    },
+    {
+      "path": "app/src/main/assets/arcade/cards/card-engine.js",
+      "sha256": "4031d9d6e7f1d0efa48c42a920415ee65eecc7f008d2363d017895f911d49ac8",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/cards/card-engine.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/cards/cards-ui.js",
+      "sha256": "c322272da80b46b4bfabdd7b609b9e3484f25275c789f189a6e3c06535847174",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/cards/cards-ui.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/cards/cards.css",
+      "sha256": "a0a915ff918a2ee355f258dce066c98454e5a0a1639a826862616e7d5f73896a",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/cards/cards.css"
+    },
+    {
+      "path": "app/src/main/assets/arcade/feedback.js",
+      "sha256": "29470982651753141454a51fd7d2a18084cf7ccae7fd80df3f0cb2d2c5fd0eff",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/feedback.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/hub.css",
+      "sha256": "ea452b608238f6a4f33fabac63fbd4742168fe6af2edd14fb7e408d37c0e0b77",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/hub.css"
+    },
+    {
+      "path": "app/src/main/assets/arcade/hub.js",
+      "sha256": "071cddb78b4bd98a6880982d1e116c8b988d74133fa78273ea95f4f803192b1d",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/hub.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/lan/lan.js",
+      "sha256": "f826b21390f511bea16e5ba675f240f62e0af3c3c9db84897fa034cc6365ab60",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/lan/lan.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/logic-games/index.html",
+      "sha256": "eb74dc39709d8ea27c2a6e31ef29b5703d74af21e087680f391c80cc83a3731a",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/logic-games/index.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/logic-games/ui.js",
+      "sha256": "e8edafa158ac2ae06caade949d88dc23e02082857ad8d7eca689e56ac316a181",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/logic-games/ui.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/number-games/index.html",
+      "sha256": "c46acc906120406c75c44d638f5002b6daa522faf5a4c0b486cbf0a5ae49e430",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/number-games/index.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/number-games/style.css",
+      "sha256": "a75107cacd7b290879927e111d30999e8a265e0e56ed05c7ecfcf42171ffa522",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/number-games/style.css"
+    },
+    {
+      "path": "app/src/main/assets/arcade/number-games/ui.js",
+      "sha256": "65bc0c46bf07336f6cd2210f61a1bfd45ddd91c5395358075cce021f30984d5e",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/number-games/ui.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/pinball/pinball-engine.js",
+      "sha256": "bd4ffe3d65d806b6cee6a0fcb4a5a67f41c98c95990f7709edb1a2db7927ef8d",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/pinball/pinball-engine.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/pinball/pinball.html",
+      "sha256": "3f9dfd7d417c6d9897755d275c73bcc721376c0e8fe1114771b6ee665b5bd243",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/pinball/pinball.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/puzzles/moments.js",
+      "sha256": "3ed321390b801d1b0afc3a01470cda3fc1b0c6374009c2c80ca8e20ee37430c0",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/puzzles/moments.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/puzzles/nonograms.html",
+      "sha256": "7c3a0b6cb03df66aeada1e23affb57a69bcb3fb5bfedde4dc8d5326896a48f71",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/puzzles/nonograms.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/sudoku-variants/index.html",
+      "sha256": "1c01d1dc7a982cff0b62992e3cbd1b033fbd73cba0ea0c6124efe2c2dd5296b8",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/sudoku-variants/index.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/sudoku-variants/ui.js",
+      "sha256": "0bebf745fde4c6516c2cd8b96c2855699911dd5e76c77301027424d5c9eeac85",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/sudoku-variants/ui.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/sudoku-variants/variants.css",
+      "sha256": "9dfb41cef6bb08358dfab4235ec904f153be45a5f190a99c71a853620bf3a280",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/sudoku-variants/variants.css"
+    },
+    {
+      "path": "app/src/main/assets/arcade/table-games/index.html",
+      "sha256": "7dde828ef694639dcf2b0985b90695e37dcd902b9d6dcbcdcc1ffbac87806986",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/table-games/index.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/table-games/ui.js",
+      "sha256": "fdeefa6af50ff580d8217ab4e4ceab795fa6af031f0c1ba4ccfeb3fb0d220867",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/table-games/ui.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/README.md",
+      "sha256": "e2438f03710bb8c25236bb429c65c339022b001673902afae49289d4c5d8b325",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/README.md"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/index.html",
+      "sha256": "dcff12f89a80078316556efc8fe81d68173e2c3391b9ab66ce1000d92340a116",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/index.html"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/progression-core.js",
+      "sha256": "fb8b79c9e6db03c9a7b45325d7db7f85296e7615425dc69a8f9090044e408dbc",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/progression-core.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/sky.css",
+      "sha256": "5d6c2698bf601b93c877381f5906b377599439180c3b9ae4352c6cdddeb1dc59",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/sky.css"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/sky.js",
+      "sha256": "e73cd4bf8a0d54a515e5fae601219f3e6d59d0170554441451bb9dea68703f95",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/sky.js"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/town.css",
+      "sha256": "2e35ab0483334cd8550d0e91f80b2c562f13f416aa5f472a8214da2373c71dac",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/town.css"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/town.js",
+      "sha256": "c303ae4b7545859d263a10eb85c670cca04e5c6cb780171e1968448ff7068f3c",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/arcade/town/town.js"
+    },
+    {
+      "path": "app/src/main/assets/chess/chess.css",
+      "sha256": "5fac7b45af44936ef64a86be118782d5bb94f5e38bd3fad79b31a67c74d0f711",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/chess/chess.css"
+    },
+    {
+      "path": "app/src/main/assets/chess/ui.js",
+      "sha256": "786a646bf6924d609eefcde63a15af70d8a189f5b1066c18190a9e4308237bc3",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/chess/ui.js"
+    },
+    {
+      "path": "app/src/main/assets/chess/wizard3d.js",
+      "sha256": "6929617ebd2edbc708697068f0b26e60a95d939eced4abb31e7b5365b70eab56",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/chess/wizard3d.js"
+    },
+    {
+      "path": "app/src/main/assets/index.html",
+      "sha256": "a0402c08bf4031cb2cc8e1934edb36dc794eb7929436aec1278852f5320ec4a1",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/assets/index.html"
+    },
+    {
+      "path": "app/src/main/java/com/example/sudoku/LanSession.java",
+      "sha256": "3c6d79e55d02b729be6bdad7bfc7dd30475c959a42ad38b84033fb310019e398",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/java/com/example/sudoku/LanSession.java"
+    },
+    {
+      "path": "app/src/main/java/com/example/sudoku/MainActivity.java",
+      "sha256": "bf2e4678d19af6a2b5e3171134caa51f3c197deb560b90cb48f870409e705c47",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/java/com/example/sudoku/MainActivity.java"
+    },
+    {
+      "path": "app/src/main/java/com/example/sudoku/PairedLink.java",
+      "sha256": "3777760728c6bdd5d579ca8e85fb19e79c33379a735a3a0664ac9e38e5706969",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/app/src/main/java/com/example/sudoku/PairedLink.java"
+    },
+    {
+      "path": "tests/board-premium.test.cjs",
+      "sha256": "fabbe6e6f1a95ccc6f197642ab5e0cbb885019e34ecf3aa2cd79e3919acadce4",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/board-premium.test.cjs"
+    },
+    {
+      "path": "tests/browser/board-premium.cjs",
+      "sha256": "e51fe11fb777d059e92cb83859e8cbd41d1581ec4c1ff6bedbb2db31b193fe56",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/board-premium.cjs"
+    },
+    {
+      "path": "tests/browser/feedback.cjs",
+      "sha256": "0d4f45cb45ccff739bb34f7b6eeebb9f13d503004e1a05a2c0d2a8d3c6254816",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/feedback.cjs"
+    },
+    {
+      "path": "tests/browser/integration.cjs",
+      "sha256": "eeb493965b3513e1f3dfa5e6f0b1a38bd9202825fb4e1fb9fa9fb9c6c37d966c",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/integration.cjs"
+    },
+    {
+      "path": "tests/browser/lan-ui.cjs",
+      "sha256": "8de4e107bf91a4ea5ae3afc32c91823087f5eb0a7605380851e8d38306f1f5c4",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/lan-ui.cjs"
+    },
+    {
+      "path": "tests/browser/moments.cjs",
+      "sha256": "ee98a5a5ac9232dfc0ddc6f94a8b9d0c74b065fd4ecde52493cb7623ca917c06",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/moments.cjs"
+    },
+    {
+      "path": "tests/browser/pacing.cjs",
+      "sha256": "eaa4ea476f510251bcc685e7d5a71bcbb89948138c73b1aa2666b5af6d208c21",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/pacing.cjs"
+    },
+    {
+      "path": "tests/browser/room.cjs",
+      "sha256": "47383795f24958f42d8d946725e45b678ceae6f0749ec28478222095d851ac0b",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/browser/room.cjs"
+    },
+    {
+      "path": "tests/town.test.cjs",
+      "sha256": "97ee7f00d58ead9b973dae8dc074f77af8200ecd45dfe0e3c0af3d7965001720",
+      "author": "Salvador Badillo",
+      "url": "https://github.com/Slavs109/Sodoku/blob/53fb280f4a743c4dfc431647cb46c025fa330e84/tests/town.test.cjs"
+    }
+  ]
+}
