@@ -7,7 +7,7 @@ Use the reusable android-apk.yml workflow. Run unit tests and Android lint. Conf
 
 Review manifest permissions, APK size, signing certificate, memory and rendering reports. Use LeakCanary in debug builds, Chucker only in debug builds with sensitive data redacted, Macrobenchmark for performance-sensitive apps, and MobSF for deeper security review when available. Configure Renovate with reviewed dependency updates, not unconditional auto-merge. Use JADX for APK inspection when needed. Consider R8 and baseline profiles; verify behavior after optimization.
 
-On failure inspect logs, reproduce, fix root cause, add regression coverage and rerun. Never bypass a failed gate to publish. Limit automatic retries to three attempts before reporting a blocker. AI repair requires an active coding agent; CI does not independently repair code.
+On failure inspect logs, reproduce, fix root cause, add regression coverage and rerun. Never bypass a failed gate to publish. After three failed attempts, report the blocker and switch to a materially different diagnostic or repair strategy; do not repeat unchanged retries or stop solely because of the retry count. Continue within authorized scope while actionable alternatives exist. Stop only for a genuine access, safety, resource or unresolved decision blocker. AI repair requires an active coding agent; CI does not independently repair code.
 
 Publish only verified signed APKs; verify download checksum and report exact version, tested features, screenshots, limitations and direct release link. Use least-privilege credentials and never commit secrets. Pin reviewed workflow/action versions for production.
 
@@ -90,3 +90,6 @@ Evaluate least-privilege GitHub, Blender, Godot, Playwright, Context7, filesyste
 
 ## Executable infrastructure implementation priority
 Prioritize implementation over further policy expansion: (1) canonical machine-readable agent/skill registry and installer with dry-run and explicit dependency approval; (2) actual portable SKILL.md and specialist agent definitions; (3) validated Claude Code and Codex configuration generators; (4) automated parity, schema and drift checks in CI; (5) durable task queue with acceptance criteria, checkpoints, bounded retries and handoff; (6) executable quality gates that fail on missing mandatory evidence. Implement in isolated branches, test both provider adapters where runtimes are available, preserve existing instructions and permissions, and record unsupported features. Track each deliverable as planned, implemented, or verified with concrete evidence. Do not mark infrastructure operational based on policy text alone. Prefer incremental internal commits and one consolidated verified release.
+
+## Failure recovery escalation
+After repeated failures, inspect full logs, verify upstream version-specific documentation, reproduce minimally, compare known-good configurations, and try alternative compatible build paths. Record hypotheses and evidence; retain quality gates. Apply equally to Claude Code and ChatGPT/Codex. CI alone cannot repair code; report when no active agent is running.
