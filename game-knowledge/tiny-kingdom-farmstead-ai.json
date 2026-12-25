@@ -7,7 +7,16 @@
   "license": "Internal reuse only; no external grant inferred",
   "scope": "Original local citizen utility AI, autonomous village AI, farmstead onboarding, compact dialogue and paginated build/people menus, tests and real UI instrumentation. Project-coupled code registered by reference; two portable source modules and regression test copied as versioned project-scoped source.",
   "dependencies": "Godot 4.5.1, existing campaign/town/estate/talk schema.",
-  "verification": "Candidate pending CI; no new production certificate, emulator required for this new revision unless owner defers.",
+  "verification": {
+    "status": "Exact test APK passed all required QA",
+    "source_commit": "a23bfecd46b5ff4c5589b0bdcc0f4f8280bc186a",
+    "run": 51858845642,
+    "artifact_id": 17877417851,
+    "version": "2.0.10031",
+    "bytes": 85236226,
+    "cert_sha256": "75759c88fe3a0b1e651ddb479acafdfee0375e2472ae8f41280a0177ea031638",
+    "evidence": "Security, Godot headless and 124 touch checks, 27 farm/citizen checks, Android lint/unit, v2/v3 test signing, manifest and size audit, Android 15 wide/compact offline QA including farming, cottage, settler, contextual dialogue, battle and save/reopen passed. Direct release pending exact artifact publication and re-download integrity. Production certificate unavailable."
+  },
   "files": [
     {
       "path": ".github/godot-device.sh",
@@ -117,6 +126,16 @@
         ".github/godot-device.sh"
       ],
       "evidence": "Run 51855995340 passed all headless tests including 120 touch checks; lint, build, test signing, size/manifest passed. Emulator installed, launched wide/compact, offline farm harvest/sale/cottage/settlers passed. Actual qa-evidence-godot failure-layout screenshot shows the visible Townfolk card, not People; test sought wrong key. Added local real viewport Townfolk → resident → conversation action regression before emulator and trace actual label. No runtime feature changes."
+    },
+    {
+      "source_commit": "2be9ca1996c69607cd395a329f924b9a5aefce2f",
+      "paths": [
+        ".github/workflows/publish-tested-preview.yml",
+        ".github/workflows/godot-check.yml",
+        ".github/workflows/godot-device.yml",
+        "PROJECT_STATE.md"
+      ],
+      "change": "Publish exact verified artifact with source run/id, known test cert, size/hash, manifest and download verification; no runtime or APK changes. Normal QA guards avoid unnecessary duplicate build on exact publisher-only commit."
     }
   ]
 }
