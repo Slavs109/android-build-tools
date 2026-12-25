@@ -1,0 +1,676 @@
+{
+  "schema_version": 1,
+  "policy": "Prefer stable internal modules, then verified external resources, then custom development.",
+  "resources": [
+    {
+      "id": "LibreSprite/LibreSprite",
+      "url": "https://github.com/LibreSprite/LibreSprite",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "bitwes/Gut",
+      "url": "https://github.com/bitwes/Gut",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "MikeSchulze/gdUnit4",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "limbonaut/limboai",
+      "url": "https://github.com/limbonaut/limboai",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "dialogic-godot/dialogic",
+      "url": "https://github.com/dialogic-godot/dialogic",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "heroiclabs/nakama",
+      "url": "https://github.com/heroiclabs/nakama",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "comfyanonymous/ComfyUI",
+      "url": "https://github.com/comfyanonymous/ComfyUI",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "jaisurya-dev-art/rigby2d",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "synfig/synfig",
+      "url": "https://github.com/synfig/synfig",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "opentoonz/opentoonz",
+      "url": "https://github.com/opentoonz/opentoonz",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "godot-jolt/godot-jolt",
+      "url": "https://github.com/godot-jolt/godot-jolt",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "odrick/free-tex-packer",
+      "url": "https://github.com/odrick/free-tex-packer",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Godot4-Addons/godot-agent-kit",
+      "url": "https://github.com/Godot4-Addons/godot-agent-kit",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "ShomyKohai/quest-system",
+      "url": "https://github.com/ShomyKohai/quest-system",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "CodingQuests/godot-dialogue-quest-system",
+      "url": "https://github.com/CodingQuests/godot-dialogue-quest-system",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "BenjaTK/Gaea",
+      "url": "https://github.com/BenjaTK/Gaea",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "HungryProton/scatter",
+      "url": "https://github.com/HungryProton/scatter",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "AlexeyBond/godot-constraint-solving",
+      "url": "https://github.com/AlexeyBond/godot-constraint-solving",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Federico-Ciuffardi/GodotTouchInputManager",
+      "url": "https://github.com/Federico-Ciuffardi/GodotTouchInputManager",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "8bitbyadog/godot-topdown-template",
+      "url": "https://github.com/8bitbyadog/godot-topdown-template",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Godngine/awesome-godot",
+      "url": "https://github.com/Godngine/awesome-godot",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "appsinacup/godot-rapier-physics",
+      "url": "https://github.com/appsinacup/godot-rapier-physics",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "erincatto/box2d",
+      "url": "https://github.com/erincatto/box2d",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "google/liquidfun",
+      "url": "https://github.com/google/liquidfun",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "liabru/matter-js",
+      "url": "https://github.com/liabru/matter-js",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "bulletphysics/bullet3",
+      "url": "https://github.com/bulletphysics/bullet3",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "InteractiveComputerGraphics/PositionBasedDynamics",
+      "url": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "recastnavigation/recastnavigation",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "bitbrain/beehave",
+      "url": "https://github.com/bitbrain/beehave",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Daylily-Zeleen/GOAP",
+      "url": "https://github.com/Daylily-Zeleen/GOAP",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "joonspk-research/generative_agents",
+      "url": "https://github.com/joonspk-research/generative_agents",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "SanderMertens/flecs",
+      "url": "https://github.com/SanderMertens/flecs",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Adriankhl/godot-llm",
+      "url": "https://github.com/Adriankhl/godot-llm",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "google-ai-edge/LiteRT",
+      "url": "https://github.com/google-ai-edge/LiteRT",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "pytorch/executorch",
+      "url": "https://github.com/pytorch/executorch",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "mlc-ai/mlc-llm",
+      "url": "https://github.com/mlc-ai/mlc-llm",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "qdrant/fastembed",
+      "url": "https://github.com/qdrant/fastembed",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Auburn/FastNoiseLite",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "derkork/godot-resource-groups",
+      "url": "https://github.com/derkork/godot-resource-groups",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "galaxykate/tracery",
+      "url": "https://github.com/galaxykate/tracery",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "lmas/opensimplex",
+      "url": "https://github.com/lmas/opensimplex",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "inkle/ink",
+      "url": "https://github.com/inkle/ink",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "YarnSpinnerTool/YarnSpinner",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "nathanhoad/godot_dialogue_manager",
+      "url": "https://github.com/nathanhoad/godot_dialogue_manager",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "klembot/twinejs",
+      "url": "https://github.com/klembot/twinejs",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "ganelson/inform",
+      "url": "https://github.com/ganelson/inform",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "renpy/renpy",
+      "url": "https://github.com/renpy/renpy",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "OctoD/godot-gameplay-systems",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "derkork/godot-statecharts",
+      "url": "https://github.com/derkork/godot-statecharts",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "GDQuest/godot-steering-ai-framework",
+      "url": "https://github.com/GDQuest/godot-steering-ai-framework",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "ramokz/phantom-camera",
+      "url": "https://github.com/ramokz/phantom-camera",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "peter-kish/gloot",
+      "url": "https://github.com/peter-kish/gloot",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "expressobits/inventory-system",
+      "url": "https://github.com/expressobits/inventory-system",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "effekseer/Effekseer",
+      "url": "https://github.com/effekseer/Effekseer",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "tessarakkt/godot4-oceanfft",
+      "url": "https://github.com/tessarakkt/godot4-oceanfft",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "RodZill4/material-maker",
+      "url": "https://github.com/RodZill4/material-maker",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "azagaya/laigter",
+      "url": "https://github.com/azagaya/laigter",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Orama-Interactive/Pixelorama",
+      "url": "https://github.com/Orama-Interactive/Pixelorama",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "sftrabbit/chiptone",
+      "url": "https://github.com/sftrabbit/chiptone",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "FluidSynth/fluidsynth",
+      "url": "https://github.com/FluidSynth/fluidsynth",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "LMMS/lmms",
+      "url": "https://github.com/LMMS/lmms",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "audacity/audacity",
+      "url": "https://github.com/audacity/audacity",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "mxgmn/WaveFunctionCollapse",
+      "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Azgaar/Fantasy-Map-Generator",
+      "url": "https://github.com/Azgaar/Fantasy-Map-Generator",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "AtTheMatinee/dungeon-generation",
+      "url": "https://github.com/AtTheMatinee/dungeon-generation",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "copier-org/copier",
+      "url": "https://github.com/copier-org/copier",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "cookiecutter/cookiecutter",
+      "url": "https://github.com/cookiecutter/cookiecutter",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "don-tnowe/godot-asset-placer",
+      "url": "https://github.com/don-tnowe/godot-asset-placer",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "Coding-Solo/godot-mcp",
+      "url": "https://github.com/Coding-Solo/godot-mcp",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "go-task/task",
+      "url": "https://github.com/go-task/task",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "renovatebot/renovate",
+      "url": "https://github.com/renovatebot/renovate",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "dagger/dagger",
+      "url": "https://github.com/dagger/dagger",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    },
+    {
+      "id": "mkdocs/mkdocs",
+      "url": "https://github.com/mkdocs/mkdocs",
+      "status": "candidate",
+      "license": null,
+      "version": null,
+      "android_verified": false
+    }
+  ],
+  "modules": [
+    {
+      "id": "animation",
+      "status": "planned"
+    },
+    {
+      "id": "physics",
+      "status": "planned"
+    },
+    {
+      "id": "npc-ai",
+      "status": "planned"
+    },
+    {
+      "id": "offline-ai",
+      "status": "planned"
+    },
+    {
+      "id": "world-generation",
+      "status": "planned"
+    },
+    {
+      "id": "world-simulation",
+      "status": "planned"
+    },
+    {
+      "id": "quests",
+      "status": "planned"
+    },
+    {
+      "id": "dialogue",
+      "status": "planned"
+    },
+    {
+      "id": "combat",
+      "status": "planned"
+    },
+    {
+      "id": "inventory",
+      "status": "planned"
+    },
+    {
+      "id": "crafting",
+      "status": "planned"
+    },
+    {
+      "id": "economy",
+      "status": "planned"
+    },
+    {
+      "id": "audio",
+      "status": "planned"
+    },
+    {
+      "id": "weather",
+      "status": "planned"
+    },
+    {
+      "id": "camera",
+      "status": "planned"
+    },
+    {
+      "id": "save-system",
+      "status": "planned"
+    },
+    {
+      "id": "mobile-controls",
+      "status": "planned"
+    }
+  ]
+}
