@@ -1,0 +1,98 @@
+{
+  "project": "Slavs109/tiny-kingdom",
+  "branch": "godot-rebuild",
+  "source_commit": "b8fd36038fa81832fbf198a6bfe32d83cf08492b",
+  "source": "https://github.com/Slavs109/tiny-kingdom/tree/b8fd36038fa81832fbf198a6bfe32d83cf08492b",
+  "ownership": "Slavs109 internal studio project; Dot-assisted",
+  "license": "Internal reuse only; no external grant inferred",
+  "scope": "Original local citizen utility AI, autonomous village AI, farmstead onboarding, compact dialogue and paginated build/people menus, tests and real UI instrumentation. Project-coupled code registered by reference; two portable source modules and regression test copied as versioned project-scoped source.",
+  "dependencies": "Godot 4.5.1, existing campaign/town/estate/talk schema.",
+  "verification": "Candidate pending CI; no new production certificate, emulator required for this new revision unless owner defers.",
+  "files": [
+    {
+      "path": ".github/godot-device.sh",
+      "git_blob_sha": "3a33fa82526d6691d84234a70192597ccf65131f",
+      "status": "modified"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "git_blob_sha": "2475d7e74a174377be5eec75da483b7478374903",
+      "status": "modified"
+    },
+    {
+      "path": "godot/archive.gd",
+      "git_blob_sha": "163d5603ec9a9fd5a1cc5438878b1ec308738c85",
+      "status": "modified"
+    },
+    {
+      "path": "godot/book.gd",
+      "git_blob_sha": "146986f46c5b634449a3ce76ab0de60f615f2b99",
+      "status": "modified"
+    },
+    {
+      "path": "godot/campaign.gd",
+      "git_blob_sha": "baed48c9184e6b02f40bdc12b183bd992e1b1c59",
+      "status": "modified"
+    },
+    {
+      "path": "godot/citizen_ai.gd",
+      "git_blob_sha": "fcddfe78b8f57f82cc8da8544e3e3ba8fcf67f58",
+      "status": "added"
+    },
+    {
+      "path": "godot/desk.gd",
+      "git_blob_sha": "8e5b9bd9338d0d5a7d4db2b44dcecd94e1716e50",
+      "status": "modified"
+    },
+    {
+      "path": "godot/estate.gd",
+      "git_blob_sha": "d4eef52c4429d92e88e1bf92d2dc1eb25542c226",
+      "status": "modified"
+    },
+    {
+      "path": "godot/pages.gd",
+      "git_blob_sha": "eca5b6dee8c4c7245b44a2199d48e3249360fbd1",
+      "status": "modified"
+    },
+    {
+      "path": "godot/scrolls.gd",
+      "git_blob_sha": "04b9da0b373553b55859beb57f1d7268f32925c6",
+      "status": "modified"
+    },
+    {
+      "path": "godot/talk.gd",
+      "git_blob_sha": "aaa4339544185be611c9b48654d409d35d252f5f",
+      "status": "modified"
+    },
+    {
+      "path": "godot/tests/citizen_ai.gd",
+      "git_blob_sha": "57b248eb8e025598ac3caf8ce2ebd2080eaa1a4c",
+      "status": "added"
+    },
+    {
+      "path": "godot/tests/play.gd",
+      "git_blob_sha": "13c34853af703a697a447e224849b02be4b51355",
+      "status": "modified"
+    },
+    {
+      "path": "godot/theatre.gd",
+      "git_blob_sha": "444f2c14ca1322c9c7132e47933878001f485d0d",
+      "status": "modified"
+    },
+    {
+      "path": "godot/town.gd",
+      "git_blob_sha": "11aa856edc5e057bc111fad25d6784e53620bc57",
+      "status": "modified"
+    },
+    {
+      "path": "godot/village_ai.gd",
+      "git_blob_sha": "7ad4bf236398e18ef278bbb7e2dfd1279d5ac4ca",
+      "status": "added"
+    },
+    {
+      "path": "tools/check.sh",
+      "git_blob_sha": "8b4b2dd7cbfbc2cdec6150578dcb8074ad2585fd",
+      "status": "modified"
+    }
+  ]
+}
