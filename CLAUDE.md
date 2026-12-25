@@ -31,3 +31,7 @@ When Codex/ChatGPT or Claude Code cannot resolve a development problem, seek a s
 
 ### User-assisted cross-agent handoff
 If direct access to the other assistant is unavailable and its help would materially advance a blocker, proactively notify the user without waiting for a status request. Provide a complete copy-ready prompt for the other assistant containing repository, branch, commit, relevant files, exact errors, attempted fixes, test evidence, desired outcome, shared standards and instructions to return findings or commit safe fixes. Sanitize secrets. Explain why help is needed and what response to bring back. Continue independent actionable work where possible; do not request routine handoffs unnecessarily.
+
+
+## Mandatory action-first development
+When the user approves or requests a change, implement and commit actual changes to the appropriate authorized development branch instead of merely describing them. Reuse existing resources and shared assets; commit reusable original assets and code to the shared repository as appropriate. Verify commits and report their links and test status. If blocked by permissions, tooling, binary upload limitations or another genuine dependency, explicitly request the smallest concrete user action needed, or provide a ready-to-run Claude/ChatGPT handoff prompt. Never imply that uncommitted work is integrated. Preserve existing branch protections and quality gates. Applies equally to Claude and ChatGPT/Codex.
