@@ -100,6 +100,14 @@
       "source_commit": "95e61083cb087a4fe8c6bbfc7de574f379b55dbe",
       "path": "godot/tests/estate.gd",
       "change": "Existing deed memory/consequence test now expects exactly two focused responses; all 27 new AI/farm tests passed in 51855142145; full run pending."
+    },
+    {
+      "source_commit": "493546429242ea144c01470c3fc61f9a017cace2",
+      "paths": [
+        "godot/world.gd",
+        "godot/tests/play.gd"
+      ],
+      "evidence": "Run 51855508395 passed 27 new checks, 1223 Estate checks, 13621 paper-craft checks; actual touch farm harvested 8 wheat, sold for 22 gold, built House. Touch failed because a passer-by intercepted quarrel marker, old outside tap no longer closed site, and fixed stone petition didn't match current resource. Prioritize quarrel action, test actual Back and active petition; rerun pending."
     }
   ]
 }
