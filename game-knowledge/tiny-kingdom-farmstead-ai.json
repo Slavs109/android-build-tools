@@ -94,5 +94,12 @@
       "git_blob_sha": "8b4b2dd7cbfbc2cdec6150578dcb8074ad2585fd",
       "status": "modified"
     }
+  ],
+  "followups": [
+    {
+      "source_commit": "95e61083cb087a4fe8c6bbfc7de574f379b55dbe",
+      "path": "godot/tests/estate.gd",
+      "change": "Existing deed memory/consequence test now expects exactly two focused responses; all 27 new AI/farm tests passed in 51855142145; full run pending."
+    }
   ]
 }
