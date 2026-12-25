@@ -1,0 +1,169 @@
+{
+  "project": "Slavs109/tiny-kingdom",
+  "branch": "godot-rebuild",
+  "version": "ff3cad77338702ff227c52a930dddc8ae7c9c482",
+  "source": "https://github.com/Slavs109/tiny-kingdom/tree/ff3cad77338702ff227c52a930dddc8ae7c9c482",
+  "ownership": "Slavs109 studio project, Codex-assisted changes",
+  "license": "Internal studio reuse only. No external redistribution grant inferred.",
+  "dependencies": "Godot 4.5.1, existing campaign schema and Sprite Studio medieval-paper-craft",
+  "scope": "Canonical immutable references for game-specific code, tests and CI. Coupled to campaign, atlas and Android identity. No new art. Portable policy extracted separately.",
+  "verification": "Candidate. Headless game component tests run during development. Android and production verification pending. See PROJECT_STATE.md for gate evidence.",
+  "files": [
+    {
+      "path": ".github/godot-device.sh",
+      "sha256": "f5704609e93dc06211e13067ef198f925ff304b449f59abc2c9ddbaf04e28953"
+    },
+    {
+      "path": ".github/workflows/godot-check.yml",
+      "sha256": "fc21b7dd43b20d49f8e89274023c780929aa392038bbd372dba15d4b2145f742"
+    },
+    {
+      "path": ".github/workflows/godot-device.yml",
+      "sha256": "46b64263f854ddce96af40bd1789934c774a1987b5a914cb209b8b7389c8de81"
+    },
+    {
+      "path": "GAME_ASSETS.csv",
+      "sha256": "980bc9c88d1f80536017423d239a4a6d90fdbaa0b65bdc48ce9f6442d61dce52"
+    },
+    {
+      "path": "docs/SANDBOX_PACKS.md",
+      "sha256": "ebbb3df033e223283b02239e05c6b0ff20eaeedd09e5a460eec8273dfec54588"
+    },
+    {
+      "path": "godot/archive.gd",
+      "sha256": "8788dc3a6d8a544da198aaf4e5ee262c3f1b8a422758b8e3935b2f656fbbc107"
+    },
+    {
+      "path": "godot/battle.gd",
+      "sha256": "22e890d45725bae7a124a7b1f2a1004d828e69e78aac6d4a31d690acbd372e75"
+    },
+    {
+      "path": "godot/book.gd",
+      "sha256": "fc1848195262039d3e9064add3c57231b6f166a5953a09466ab0e57cf9d8fdea"
+    },
+    {
+      "path": "godot/campaign.gd",
+      "sha256": "68e4c6f259616dbaecdaf49ad377db0cf8a9861d8f74bf1d9923c81bd3046bc7"
+    },
+    {
+      "path": "godot/champion.gd",
+      "sha256": "6a9631fb38e8edbcdf7c4b2feb5ee2d034abe8ddeb278932730dca5fe8aab63e"
+    },
+    {
+      "path": "godot/court.gd",
+      "sha256": "f5a1f6e6c75ff98569cb10995cbe25e613449ca2abe3e578400c61fc4ffca119"
+    },
+    {
+      "path": "godot/desk.gd",
+      "sha256": "2a31d7d9b8a0190871e7b84303c61173c64f5cb08e5e30a699a8e1087a0f9397"
+    },
+    {
+      "path": "godot/director.gd",
+      "sha256": "328f106bfc8633a7f945fdd5235e92df52b814b6316419c09554966e3de5d22d"
+    },
+    {
+      "path": "godot/heroes.gd",
+      "sha256": "61bb40907897ae82c80c898c4e9ee6124fd2225c698828f712475f8048c542ca"
+    },
+    {
+      "path": "godot/loot.gd",
+      "sha256": "749b4a0825747c9c624dfb2f48f7ea82742a2175cb6f2285153d56f73c6d99e9"
+    },
+    {
+      "path": "godot/papercraft.gd",
+      "sha256": "6adfcbfbd908e4f86ccce40bfd35d1a94a44d57ca6afa92667837479e49b7452"
+    },
+    {
+      "path": "godot/saga.gd",
+      "sha256": "14affdac97ffe3083a216e3adef452da5f865beeca44587460d92365bb6007bc"
+    },
+    {
+      "path": "godot/scrolls.gd",
+      "sha256": "090fa178b6f5cec94ce46c18011381675e90a2fd6a2d580382b4ee4faa668bbe"
+    },
+    {
+      "path": "godot/tests/arena.gd",
+      "sha256": "0a034cb86f12eb1183bf284e9a7eba91116f7d9e9220294b54b222a6c1fa4ea2"
+    },
+    {
+      "path": "godot/tests/backup.gd",
+      "sha256": "310c10b86fd7e1165022f51f183c0b4307f9972987eb2dd0933bbfbdd0057523"
+    },
+    {
+      "path": "godot/tests/battle.gd",
+      "sha256": "64ef04f9726ce061ad1c52c3e2228cec96bf5fb4c7cd3a0c2f75419fd137083c"
+    },
+    {
+      "path": "godot/tests/display.gd",
+      "sha256": "44512122cf40444adcc555c0215508e0e4681f0496ba7711b46a3eef68de0910"
+    },
+    {
+      "path": "godot/tests/gala.gd",
+      "sha256": "1497fe3d2a87c9083e61537f9bc9f798671ce9a60e68048277730c89a9140655"
+    },
+    {
+      "path": "godot/tests/hoard.gd",
+      "sha256": "ee48529cd5094b790a443ca202a06952232d7dbe18048176e3e7ae17ae42e299"
+    },
+    {
+      "path": "godot/tests/hybrid.gd",
+      "sha256": "156579d28acba3a758a402bfb022edb071ab91f3979f79d402168604587a26ea"
+    },
+    {
+      "path": "godot/tests/legacy.gd",
+      "sha256": "18f84573a5223840a13008323cb3a777b5c4436aa5844a87e203abba2191559b"
+    },
+    {
+      "path": "godot/tests/pack.gd",
+      "sha256": "e56184b9348a321b18de66fc5ef4a1b55471e55bfaa8ebc17dbcb1e4958463a4"
+    },
+    {
+      "path": "godot/tests/paper.gd",
+      "sha256": "70e0c0d3846b9288454d76dd3edeeadc061fd801ad300c87b1b2cd467204109a"
+    },
+    {
+      "path": "godot/tests/passage.gd",
+      "sha256": "cc47d288fecf7f7c135c494200b4d8380b6538a58b50511746226faf08835edb"
+    },
+    {
+      "path": "godot/tests/play.gd",
+      "sha256": "adfb25c5ae464adc6bf33f1218074cb476440793337aeab229b03550120f368c"
+    },
+    {
+      "path": "godot/tests/regression.gd",
+      "sha256": "8f6dc35e3acc3ef15b60f6148985dad9330deadcaa24257309a5a847df068ad4"
+    },
+    {
+      "path": "godot/tests/sandbox.gd",
+      "sha256": "410be58d4193a1c88da76fc020f379f132eb73c7e17ce6c5202239e4eaf87b4e"
+    },
+    {
+      "path": "godot/tests/scenes.gd",
+      "sha256": "da1e3a080cc5e306495c16c0e36a38155518580ca16615f7d194f7ad13474487"
+    },
+    {
+      "path": "godot/tests/systems.gd",
+      "sha256": "24da46089646377868df9ce2227b9d75299ed0fded96951fec67ff274d3ccebd"
+    },
+    {
+      "path": "godot/tests/vault.gd",
+      "sha256": "4b800dc680d12732b52094e5500a9b20f7011f78ab5b73efcd75c9cc7c30223b"
+    },
+    {
+      "path": "godot/theatre.gd",
+      "sha256": "3f1146815e6c3233d5fc95ca8db510bbcb3999b80c6da8c8bcfdd823e7222ee8"
+    },
+    {
+      "path": "godot/town.gd",
+      "sha256": "7f9f68bf43d09ff1dd2916c477a61822caeaae3fc31434cb3c613ee8d5cc88b9"
+    },
+    {
+      "path": "godot/world.gd",
+      "sha256": "5d4a05b1ec2f24f7cf1c8ff8b30847a169405c73158275f999b13905676ab154"
+    },
+    {
+      "path": "tools/check.sh",
+      "sha256": "b033cd0c607eaff04035265bb106e7de7000fe195d81b486cf393618d9abf18e"
+    }
+  ]
+}

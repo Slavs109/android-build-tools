@@ -605,6 +605,12 @@
   ],
   "modules": [
     {
+      "id": "godot-frame-policy",
+      "status": "candidate",
+      "path": "game-core/godot/display",
+      "android_verified": false
+    },
+    {
       "id": "animation",
       "status": "planned"
     },

@@ -1,2 +1,6 @@
 # Godot reuse candidates
 Internal studio snapshots, not yet independently verified or approved for external redistribution. Chess rules, match state, AI and regression test originate in wizard-chess-shattered-kingdoms/main; audio pool and crossfade originate in tiny-kingdom/godot-rebuild. See import commit messages for source blob hashes. Audio requires project-specific OGG assets and naming conventions. Chess requires Godot class discovery and test execution. Do not label production-ready until tests pass. Tiny Kingdom save and rig code are tightly coupled to campaign and atlas data; use as references rather than blindly copying.
+
+## Display frame policy
+
+The internal candidate in `display/` extracts the pure frame-rate decisions from Tiny Kingdom. See `game-knowledge/tiny-kingdom-rise.json` for the canonical game source, license scope and file hashes. Godot 4.5.1 requires no plugins. Use `Policy.screen_limit(DisplayServer.screen_get_refresh_rate())` at startup, then `Policy.sustainable(limit, sampled_fps)` after a sustained active-play sample. Both return an integer FPS limit. The caller applies it to Engine.max_fps and handles manual overrides and idle time. Run `godot --headless -s frame_policy_test.gd` in the display directory.
