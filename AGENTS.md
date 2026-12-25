@@ -35,3 +35,6 @@ Consult docs/resource-catalog.md and resources/catalog.json before reinventing c
 
 ## AI-assisted game production
 For every game, also follow [AI game development standards](docs/ai-game-development.md). Require a design document, art bible, playable vertical slice, licensed production assets, rendered gameplay review and game-specific regression evidence before release. Evaluate optional AI and MCP tooling without mandatory subscriptions.
+
+## Slavs Game Studio
+For every game consult game-framework/README.md and game-framework/registry.json before implementation. Prefer stable tested shared modules and assets, then verified external dependencies, then custom code. Candidate entries are not approved dependencies; planned modules are not implemented. Contribute generic improvements back with tests and documentation. Preserve existing game-specific behavior and follow Android release gates.
