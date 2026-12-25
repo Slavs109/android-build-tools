@@ -29,3 +29,15 @@ Evaluate Godot Jolt (https://github.com/godot-jolt/godot-jolt) only where approp
 - Top-down template: https://github.com/8bitbyadog/godot-topdown-template — Godot 4.4+ starting point; review before copying.
 - Discovery: https://github.com/Godngine/awesome-godot — curated addon index, not a dependency.
 Before implementing a new subsystem, consult this catalog, compare native Godot and existing project code, and prototype only the smallest suitable dependency. Verify license, maintenance, pinned version, mobile compatibility, offline behavior, size and regression tests. Avoid overlapping frameworks. These are research candidates, not installed or tested dependencies.
+
+## Physics and simulation
+Default to native Godot 2D/3D physics and built-in Jolt where supported. Evaluate alternatives only against measured project needs:
+- https://github.com/appsinacup/godot-rapier-physics — alternative Godot physics backend; verify supported platforms and engine versions.
+- https://github.com/godot-jolt/godot-jolt — external Jolt integration for compatible versions; prefer built-in integration when available.
+- https://github.com/erincatto/box2d — 2D rigid bodies and joints.
+- https://github.com/google/liquidfun — legacy fluid/particle reference; assess maintenance before adoption.
+- https://github.com/liabru/matter-js — browser 2D physics.
+- https://github.com/bulletphysics/bullet3 — 3D physics reference/library.
+- https://github.com/InteractiveComputerGraphics/PositionBasedDynamics — cloth and deformable simulation reference.
+- https://github.com/recastnavigation/recastnavigation — navigation meshes and crowd movement, not a rigid-body engine.
+Maintain reusable character movement, collision layers, projectiles, knockback, joints, secondary motion, ragdoll and pinball components as appropriate. Use fixed physics steps, continuous collision detection for fast bodies where supported, bounded simulation complexity, and device profiling. Preserve asymmetric pet artwork during secondary motion. Test tunneling, collision masks, slopes, frame-rate independence, stable joints, save/reload and touch input. Do not assume cross-platform determinism. Verify licenses, maintenance, pinned compatibility and Android exports; native libraries require ABI checks. Avoid installing multiple competing physics backends without a demonstrated need. These are candidate resources, not validated integrations.
