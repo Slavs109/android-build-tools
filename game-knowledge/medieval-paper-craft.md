@@ -1,5 +1,5 @@
 # Bringing a generated sprite sheet into a game
-From the medieval paper-craft pack: tools in [Sprite-studio](https://github.com/Slavs109/sprite-studio/tree/d47f3ba64cb0154f13019143be96f30b9fd72ec9/tools/medieval_paper_craft), used in [Tiny Kingdom](https://github.com/Slavs109/tiny-kingdom/tree/73570b2d7e84482decf5e5c7ba927c605cd382b4) commit `73570b2d7e84482decf5e5c7ba927c605cd382b4`.
+From the medieval paper-craft pack: tools in [Sprite-studio](https://github.com/Slavs109/sprite-studio/tree/c438e5e1acbfa10c235eb5560750357da13ca15f/tools/medieval_paper_craft), used in [Tiny Kingdom](https://github.com/Slavs109/tiny-kingdom/tree/0913d4fee2caee42c148baf75a6a6025ae0d0019) commit `0913d4fee2caee42c148baf75a6a6025ae0d0019`.
 
 - Generated "transparent" sheets often have the checkerboard painted in. Flood from the border, look at every enclosed gap magnified (a threshold cannot tell a gap from a white highlight), and un-mix edge pixels from white.
 - Grid crops cut off neighbors. Take connected shapes instead.
