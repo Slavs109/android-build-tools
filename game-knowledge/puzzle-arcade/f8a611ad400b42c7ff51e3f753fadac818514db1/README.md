@@ -1,0 +1,3 @@
+# Puzzle Arcade Medieval Paper Craft
+
+Use the immutable project revision in source.json for UI code and tests, as the pack loader depends on the application DOM and preference keys. The original unmodified drawings are canonical in Slavs109/Sprite-studio at c438e5e1acbfa10c235eb5560750357da13ca15f, assets/medieval-paper-craft. Referencing the pack avoids duplicate ownership and divergent exports. GAME_ASSETS.csv maps every import to an original URL. Verify with node --test tests/artwork.test.cjs and run tests/browser/paper.cjs using TEST_ORIGIN and CHROMIUM_PATH. Preserve the SVG fallback and enable lazy loading for offscreen icons.

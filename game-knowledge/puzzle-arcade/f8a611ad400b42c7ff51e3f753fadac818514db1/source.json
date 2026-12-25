@@ -1,0 +1,233 @@
+{
+  "project": "Slavs109/Sodoku",
+  "branch": "puzzle-arcade",
+  "commit": "f8a611ad400b42c7ff51e3f753fadac818514db1",
+  "version": "2.0 Medieval Paper Craft preview",
+  "source": "https://github.com/Slavs109/Sodoku/tree/f8a611ad400b42c7ff51e3f753fadac818514db1",
+  "author": "Salvador Badillo",
+  "ownership": "Project owner. Studio use only. Original PNGs by project owner, no independent redistribution license.",
+  "dependencies": "WebView, Medieval Paper Craft 1.0.0, Node and Playwright tests",
+  "status": "17 Node files passed, Chromium art and 23 routes verified. Android run 51779752673.",
+  "files": [
+    {
+      "path": "ART_BIBLE.md",
+      "sha256": "55768da1858be7135a71b01573cd23c6f7da4634dfb879f5b0da9d5bef817390"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "ac91a84ba0bb083df06e6d0a5e9e948a3429a6db8a273f2c271a33d7ff3fd31a"
+    },
+    {
+      "path": "GAME_ASSETS.csv",
+      "sha256": "45e1aac55a6016b869e99de4d44ced20adf93407675fc2926590c6aba092139a"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "sha256": "6c0425ac6a3ad9fdba2fea4bf27290689dc9c65539b0b95cc9060c8b0debe1b7"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "sha256": "55b0fd4aee076399ceea137614e2dc255e23787835a9bd14f9ad408be2a8c1ab"
+    },
+    {
+      "path": "app/src/main/assets/arcade/hub.css",
+      "sha256": "57a6eec0d7165e020ee53cb79705aa24e5dc9e0c766520bad20dd99c36cd073f"
+    },
+    {
+      "path": "app/src/main/assets/arcade/hub.js",
+      "sha256": "5619702e8703032285c84e9427cd22ef1cf590d645fefc1ea4ca7cb6cc50ed05"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper.js",
+      "sha256": "988ba93cb0fe0443d00ffe1b41090fea61706e1a71b8ac941ed263fbab83a82e"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/adventurer.png",
+      "sha256": "89f237c86d800acc9a6911689cba7448401b25a1590ab23ac735de071f03fc74"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/archer.png",
+      "sha256": "50d6a62446d6976e81a04bcd9ad90bd97dc1d6f030cbf13c197ff5bbb7f2106d"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/axe.png",
+      "sha256": "d05dca65013958120de0b322d26f891201a8645dd585a92f3843348fe029074a"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/banner.png",
+      "sha256": "4edba9f2bd3b660581a73b271ca343ec6be01339ef741efbb748b42f80129296"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/barracks.png",
+      "sha256": "227c98f78a673c8b4a230cadf8f297f0e15fd0f2f8b99d8a0209c18f12a264a4"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/blacksmith.png",
+      "sha256": "7f2c7ad039c27acf49531e9f500f00df249d1dae2b06cdac6d61a43c448f995a"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/bridge.png",
+      "sha256": "a10bddad864cc1c9b4e42e195ffdb6db5a6d72ceabc9de9c53fa37df8df646b5"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/castle.png",
+      "sha256": "a680abb56c35031567ecae5c51592fc3b8a1aaef521d7ddd3fcafcbc32cef183"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/cat.png",
+      "sha256": "b28e2114bfb39a1dfe15081561b879853e9c91f68974ca5d1dc4d001fbb3f8f5"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/cherry_tree.png",
+      "sha256": "9468a19e1ac023f258621c72065f54b68436adc77cee5bce38b7a36b1e66d9c2"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/chickens.png",
+      "sha256": "4ed570092814f3cfc389102601b61845779c40fb10961661da56f713790d82a1"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/chicks.png",
+      "sha256": "43ceeeb3256563e840f76fa266bdde78aa3a7191dc19e5e55d310c7a0e89c69d"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/corgi.png",
+      "sha256": "c9a7ad35b377ea8630744c565a7147890dffcd4f8832d17957278f0f2f1d341a"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/crossed_swords.png",
+      "sha256": "fc67007e5f05002e804f42e68927a8cf365bd5fcf6a6e65254d4597f2948c113"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/dragon.png",
+      "sha256": "d936074d78931f3bad04f41b4a78e7138f4f68892e9647c431856ffabf27569e"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/elder.png",
+      "sha256": "c535c4b44bc40b099c45a1d410557d4e556948ec06cd52cc08eaf65cd130f03a"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/forge.png",
+      "sha256": "819e29bf262c136245e839011b37f263553618fe5d11df35061eb30bd490b575"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/gold_bars.png",
+      "sha256": "6cf77731a24dab73da203078710761e0eb2094410a1f86098e7c80d7e4f1f517"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/hearts.png",
+      "sha256": "eebadb92dc1eea5c5dcf858a02e8ce0d6dd8c1b7f45b23b8aa973d406707742e"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/house.png",
+      "sha256": "7e952ea3e58da9b388244e576b55287cec7eb9fdaad137ab8a85baaffc2833a6"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/king.png",
+      "sha256": "3fc843317cc1d61b881623a9bedd645f2a92967446ed5fdb98febb93902982e8"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/knight.png",
+      "sha256": "78d9776fc5eef9e54dcae19458f6a56cc967d1b87e5c51baf7b1d641a1669559"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/lightning.png",
+      "sha256": "72eb9c68563f37ffdb1072540d33b89872bf469f4fbac9af8686bb2ccb0b7965"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/logs.png",
+      "sha256": "83db5031af3dde4c46cda4327e24786c97689554bceeb32c896c197a27e888b2"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/market_woman.png",
+      "sha256": "9c1501227a43b0174ce03d0894921197f6afdda444d0021db221c75c228bf3b7"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/merchant.png",
+      "sha256": "d9692c1623a0c8064dc1760bb046469a6ebedbb21927e985ac0fd2e2c5ab241a"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/money_bag.png",
+      "sha256": "e64b76c57e229943059024a598fb62d19343f4cdf28bd3736eb745f65dc5e2ca"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/oak.png",
+      "sha256": "7c138eafe26f0aac2dc823b076da9423dc4b8fc3662327a9bf3c3b24d1bcaf38"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/orc.png",
+      "sha256": "5d3ab3109fefd715d780e36265461e9a7f836f7d04c8cd1a68d5f9d3f9a000c8"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/pickaxe.png",
+      "sha256": "a12344cca4d9d18590bb8e0da2bcf278ace9ec56e3b8d3be12c2fa845d07a65d"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/potion_blue.png",
+      "sha256": "71994476a93b7f63ff5851e541ea8ffea45847fdfd4db7991b87a1ec1715cbff"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/potion_green.png",
+      "sha256": "ab5f6c9a463d43aeeb9753a1050731d24a93b209797e09b024104278a27b6248"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/queen.png",
+      "sha256": "585733650678df4ca3cc5f61973e3802064637c629e109e2f9ed5a4fbe95218a"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/runestone.png",
+      "sha256": "bab0a049625cc2b1212e4ad54c49c47580d4d2b3e8fdca904d9df1e7e8ad0a89"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/shield.png",
+      "sha256": "72b7ad82a1cbbc1b0e78cb0dce0e50a0b5aef59ead16957256f25c7224b5fbb2"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/sparkles.png",
+      "sha256": "fb791b139bc7f997a6258cdf8cfec9b8e8a98b68a4888b2233126eb803d07c01"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/tavern.png",
+      "sha256": "bc13bbccca62a4d3d1ec8da37bcd981626834a0faa15485814820805dbde45d0"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/war_tent.png",
+      "sha256": "2c1fe97558ba14fba0f490314d8b0be9efbb3b734007a81659d9e6d700843a48"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/water_slash.png",
+      "sha256": "1398e79bb8d070ecd5ba320ca6247e6aa4ea5b35995bf3605b18a6dfb7a18b56"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/windmill.png",
+      "sha256": "a1da66311a3dfa000f506c27585b5c1586afe4ae3e52b5d6741a05984a1869d1"
+    },
+    {
+      "path": "app/src/main/assets/arcade/paper/wizard.png",
+      "sha256": "bf9fcdd3cb2867fd0f13c59cc117eed36837023a37731994be26d95591fcf874"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/index.html",
+      "sha256": "c2e9615f67221bd3c05fb9c120aab3b043a9d3e9a57be3336c84bb0c0b0fc504"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/town.css",
+      "sha256": "b3e11ff7bf10f4ce09b6b0873db7ce51326734e07a22eea42e876fe3ea5b6a12"
+    },
+    {
+      "path": "app/src/main/assets/arcade/town/town.js",
+      "sha256": "c29dba120626e25db9de140e5f1bdcfbecf1ea5448f6cf360f4a3383f0ca7ce3"
+    },
+    {
+      "path": "app/src/main/assets/index.html",
+      "sha256": "b7f16de56d19832601755b132e2dfbddce62f06d745e432daf128e5c969b0f37"
+    },
+    {
+      "path": "tests/artwork.test.cjs",
+      "sha256": "f6b440a8224b11139c0cf0a5fda4c46a5c73c9d6ab35c211cfd1652269a8cc99"
+    },
+    {
+      "path": "tests/browser/paper.cjs",
+      "sha256": "135e341b8f2eff1d6709b453edc242e3df4cdd8d8ed46e7bc32f26fd9d487c6c"
+    }
+  ]
+}
