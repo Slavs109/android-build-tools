@@ -108,6 +108,15 @@
         "godot/tests/play.gd"
       ],
       "evidence": "Run 51855508395 passed 27 new checks, 1223 Estate checks, 13621 paper-craft checks; actual touch farm harvested 8 wheat, sold for 22 gold, built House. Touch failed because a passer-by intercepted quarrel marker, old outside tap no longer closed site, and fixed stone petition didn't match current resource. Prioritize quarrel action, test actual Back and active petition; rerun pending."
+    },
+    {
+      "source_commit": "a23bfecd46b5ff4c5589b0bdcc0f4f8280bc186a",
+      "paths": [
+        "godot/book.gd",
+        "godot/tests/play.gd",
+        ".github/godot-device.sh"
+      ],
+      "evidence": "Run 51855995340 passed all headless tests including 120 touch checks; lint, build, test signing, size/manifest passed. Emulator installed, launched wide/compact, offline farm harvest/sale/cottage/settlers passed. Actual qa-evidence-godot failure-layout screenshot shows the visible Townfolk card, not People; test sought wrong key. Added local real viewport Townfolk → resident → conversation action regression before emulator and trace actual label. No runtime feature changes."
     }
   ]
 }
