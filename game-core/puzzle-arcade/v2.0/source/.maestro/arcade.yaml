@@ -1,0 +1,191 @@
+appId: com.example.sudoku
+name: Offline arcade navigation, 2D and Army 3D chess combat, AI, cards, puzzles and pinball
+---
+- launchApp:
+    clearState: true
+- repeat:
+    times: 3
+    commands:
+      - extendedWaitUntil:
+          visible: "Viewing full screen|Pixel Launcher isn.t responding|Row .* empty"
+          timeout: 90000
+      - runFlow:
+          when:
+            visible: "Viewing full screen"
+          commands:
+            - tapOn: "Got it"
+            - assertNotVisible: "Viewing full screen"
+      - runFlow:
+          when:
+            visible: "Pixel Launcher isn.t responding"
+          commands:
+            - tapOn: "Wait"
+            - assertNotVisible: "Pixel Launcher isn.t responding"
+- extendedWaitUntil:
+    visible: "Row .* empty"
+    timeout: 90000
+- tapOn: "Open arcade"
+- assertVisible: "Puzzle Arcade"
+- tapOn: "Browse game list"
+- takeScreenshot: arcade-menu
+- scrollUntilVisible:
+    element:
+      text: "Play chess"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play chess"
+- extendedWaitUntil:
+    visible: "e2 White pawn"
+    timeout: 30000
+- tapOn: "e2 White pawn"
+- tapOn: "e4 empty"
+- assertVisible: "e4 White pawn"
+- assertVisible: "Black to move"
+- takeScreenshot: arcade-chess
+- tapOn: "Back to arcade"
+- scrollUntilVisible:
+    element:
+      text: "Play chess"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play chess"
+- assertVisible: "e4 White pawn"
+- tapOn: "Undo move"
+- assertVisible: "e2 White pawn"
+- tapOn: "Army 3D"
+- extendedWaitUntil:
+    visible: "3D board ready"
+    timeout: 30000
+- tapOn: "e2 White pawn"
+- tapOn: "e4 empty"
+- assertVisible: "e4 White pawn"
+- assertVisible: "Black to move"
+- takeScreenshot: army-chess
+- extendedWaitUntil:
+    visible: "3D board ready"
+    timeout: 30000
+- tapOn: "d7 Black pawn"
+- tapOn: "d5 empty"
+- assertVisible: "d5 Black pawn"
+- assertVisible: "White to move"
+- extendedWaitUntil:
+    visible: "3D board ready"
+    timeout: 30000
+- tapOn: "e4 White pawn"
+- tapOn: "d5 Black pawn"
+- extendedWaitUntil:
+    visible: "Last battle: e4 captures d5"
+    timeout: 30000
+- assertVisible: "d5 White pawn"
+- assertVisible: "Black to move"
+- takeScreenshot: army-chess-capture
+- tapOn: "Classic 2D"
+- assertVisible: "d5 White pawn"
+- tapOn: "Undo move"
+- assertVisible: "e4 White pawn"
+- assertVisible: "d5 Black pawn"
+- tapOn: "Undo move"
+- tapOn: "Undo move"
+- assertVisible: "e2 White pawn"
+- assertVisible: "d7 Black pawn"
+- tapOn: "New game"
+- tapOn: "Chess opponent.*|.*Two players.*"
+- tapOn: "Computer opponent"
+- tapOn: "AI difficulty.*|.*Strategist.*"
+- tapOn: "Apprentice.*"
+- tapOn: "Start game"
+- tapOn: "Army 3D"
+- extendedWaitUntil:
+    visible: "3D board ready"
+    timeout: 30000
+- tapOn: "e2 White pawn"
+- tapOn: "e4 empty"
+- extendedWaitUntil:
+    visible: "White to move.*"
+    timeout: 30000
+- extendedWaitUntil:
+    visible: "3D board ready"
+    timeout: 30000
+- assertVisible: ".*Apprentice.*"
+- assertVisible: '.*Move history: 1\. e4 \S+.*'
+- takeScreenshot: chess-opponent
+- tapOn: "Back to arcade"
+- scrollUntilVisible:
+    element:
+      text: "Play Blackjack"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play Blackjack"
+- extendedWaitUntil:
+    visible: "Deal cards"
+    timeout: 30000
+- tapOn: "Deal cards"
+- assertVisible: ".*Showing .*|.*Total .*"
+- runFlow:
+    when:
+      visible: "Your move"
+    commands:
+      - tapOn: "Stand"
+- assertVisible: "Your hand.*(Blackjack|Win|Push|Dealer wins|Dealer blackjack|Bust)"
+- takeScreenshot: arcade-blackjack
+- tapOn: "Back to arcade"
+- scrollUntilVisible:
+    element:
+      text: "Play Texas Hold.em"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play Texas Hold.em"
+- extendedWaitUntil:
+    visible: "Deal hand"
+    timeout: 30000
+- tapOn: "Deal hand"
+- assertVisible: "Pre-flop"
+- tapOn: "Fold"
+- assertVisible: "You folded"
+- takeScreenshot: arcade-holdem
+- tapOn: "Back to arcade"
+- scrollUntilVisible:
+    element:
+      text: "Play nonograms"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play nonograms"
+- extendedWaitUntil:
+    visible: "Nonogram row 1 column 1, unmarked"
+    timeout: 30000
+- tapOn: "Nonogram row 1 column 1, unmarked"
+- assertVisible: "Nonogram row 1 column 1, filled"
+- tapOn: "Back to arcade"
+- scrollUntilVisible:
+    element:
+      text: "Play nonograms"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play nonograms"
+- assertVisible: "Nonogram row 1 column 1, filled"
+- tapOn: "Undo"
+- assertVisible: "Nonogram row 1 column 1, unmarked"
+- takeScreenshot: arcade-nonogram
+- tapOn: "Back to arcade"
+- scrollUntilVisible:
+    element:
+      text: "Play pinball"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Play pinball"
+- extendedWaitUntil:
+    visible: "Ready to launch"
+    timeout: 30000
+- tapOn: "Launch ball"
+# Real launch must visibly leave the initial ready state, even if a ball drains between taps.
+- assertVisible: "Ball in play|Bumper .*|Star target .*|Star bonus .*|Ball drained · launch again"
+- tapOn: "Pause game"
+- assertVisible: "Paused"
+- takeScreenshot: arcade-pinball
+- tapOn: "Resume"
+- tapOn: "Restart game"
+- assertVisible: "Ready to launch"
+- tapOn: "Back to arcade"
+- tapOn: "Back to Sudoku"
+- assertVisible: "Row .* empty"
+

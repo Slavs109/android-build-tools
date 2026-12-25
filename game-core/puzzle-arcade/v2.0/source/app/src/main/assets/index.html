@@ -1,0 +1,378 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Sudoku</title>
+<style>
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-opsz-normal.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-opsz-italic.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:block}
+@font-face{font-family:Atkinson;src:url(fonts/atkinson.woff2) format('woff2');font-weight:200 800;font-display:block}
+@font-face{font-family:Lexend;src:url(fonts/lexend.woff2) format('woff2');font-weight:100 900;font-display:block}
+@font-face{font-family:Nunito;src:url(fonts/nunito.woff2) format('woff2');font-weight:200 1000;font-display:block}
+@font-face{font-family:SourceSerif;src:url(fonts/source-serif.woff2) format('woff2');font-weight:200 900;font-display:block}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:block}
+:root,:root[data-theme=midnight]{--bg:#0d1a2e;--bg-glow:#17305a;--surface:#14243a;--surface-2:#1b2e48;--line:#2a3f5c;--line-strong:#6d7f98;--text:#eef2f8;--muted:#8fa3be;--brass:#d9b26a;--brass-deep:#a9843f;--ink:#8cc4ff;--related:#182a43;--same:#22426a;--active:#2b5182;--danger:#e5536b;--good:#6fd39a;--on-accent:#1a1305;--shadow:0 18px 40px #02081599;--scrim:#0d1a2ecc;color-scheme:dark}
+:root[data-theme=graphite]{--bg:#16181c;--bg-glow:#262b32;--surface:#1f2328;--surface-2:#2a2f36;--line:#343a42;--line-strong:#78818e;--text:#f3f5f8;--muted:#9aa3af;--brass:#6fdccb;--brass-deep:#3fb3a2;--ink:#6fdccb;--related:#262b31;--same:#22433f;--active:#2b5953;--danger:#ff6b6b;--good:#7fe0a0;--on-accent:#0e1a18;--shadow:0 18px 40px #02081599;--scrim:#16181ccc;color-scheme:dark}
+:root[data-theme=plum]{--bg:#1c1622;--bg-glow:#2e2239;--surface:#251d2e;--surface-2:#30263b;--line:#3b3047;--line-strong:#8d7d9f;--text:#f6f0f9;--muted:#ab9dba;--brass:#eab977;--brass-deep:#c4904c;--ink:#f4a9c6;--related:#2d2438;--same:#4a3456;--active:#5c3d6b;--danger:#ff6b7f;--good:#8fe0a8;--on-accent:#2a1a0c;--shadow:0 18px 40px #02081599;--scrim:#1c1622cc;color-scheme:dark}
+:root[data-theme=porcelain]{--bg:#eef1f6;--bg-glow:#fbfcfe;--surface:#ffffff;--surface-2:#f2f5f9;--line:#d6dce6;--line-strong:#4d5b72;--text:#101a2c;--muted:#5b677a;--brass:#1f5fd1;--brass-deep:#1849a6;--ink:#1f5fd1;--related:#eef3fb;--same:#d5e3fb;--active:#b9d1f7;--danger:#d0304c;--good:#1d8a45;--on-accent:#ffffff;--shadow:0 18px 40px #1a2b4a29;--scrim:#eef1f6d9;color-scheme:light}
+:root[data-theme=sage]{--bg:#ecf1ea;--bg-glow:#f8fbf6;--surface:#fbfcf9;--surface-2:#eef3eb;--line:#d2dbcc;--line-strong:#4f6150;--text:#1b281d;--muted:#5b6b5c;--brass:#2c7a49;--brass-deep:#215f38;--ink:#2c7a49;--related:#edf3ea;--same:#d2e7d1;--active:#b8dcc0;--danger:#c2373f;--good:#2c7a49;--on-accent:#ffffff;--shadow:0 18px 40px #1a2b4a29;--scrim:#ecf1ead9;color-scheme:light}
+:root[data-theme=contrast]{--bg:#000000;--bg-glow:#000000;--surface:#000000;--surface-2:#161616;--line:#4a4a4a;--line-strong:#d0d0d0;--text:#ffffff;--muted:#c8c8c8;--brass:#ffd84d;--brass-deep:#e6b800;--ink:#ffd84d;--related:#161616;--same:#3a3200;--active:#5c4d00;--danger:#ff5c5c;--good:#7dff9a;--on-accent:#000000;--shadow:0 18px 40px #02081599;--scrim:#000000cc;color-scheme:dark}
+:root{--nf:Atkinson,system-ui,sans-serif;--nw:700;--nuw:600;--nus:normal}
+:root[data-font=lexend]{--nf:Lexend,sans-serif;--nw:600;--nuw:500}:root[data-font=nunito]{--nf:Nunito,sans-serif;--nw:800;--nuw:700}:root[data-font=serif]{--nf:SourceSerif,serif;--nw:650;--nuw:550}:root[data-font=fraunces]{--nf:Fraunces,serif;--nw:600;--nuw:500;--nus:italic}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;margin:0}
+body{background:radial-gradient(120% 70% at 50% 0%,var(--bg-glow),var(--bg) 70%) fixed;color:var(--text);font-family:Figtree,system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-user-select:none;user-select:none;overflow:hidden}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+main{max-width:560px;height:100dvh;margin:auto;padding:14px 14px 18px;display:flex;flex-direction:column;gap:12px;justify-content:space-between}
+header{display:flex;align-items:center;justify-content:space-between}
+h1{margin:0;font:italic 600 30px/1 Fraunces,serif;font-variation-settings:'opsz' 72;letter-spacing:-.01em;color:var(--brass)}
+.icons{display:flex;gap:4px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;transition:transform .14s cubic-bezier(.3,.7,.4,1.4),background-color .2s,color .2s,opacity .2s}
+button:active{transform:scale(.93)}button:focus-visible,select:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.icon-btn{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;color:var(--muted)}.icon-btn:active{background:var(--surface-2);color:var(--text)}
+.status{display:flex;align-items:center;gap:10px}
+.pill{appearance:none;-webkit-appearance:none;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--text);font:600 14px Figtree,sans-serif;padding:8px 30px 8px 14px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238fa3be' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+#daily-pill{display:none;padding:8px 14px;background-image:none;color:var(--brass);border-color:var(--brass-deep)}
+body.daily #difficulty{display:none}body.daily #daily-pill{display:inline-block}
+#time{flex:1;text-align:center;font:600 18px Figtree,sans-serif;letter-spacing:.02em}#time.off{visibility:hidden}
+#mistakes{display:flex;gap:5px;align-items:center;font-size:13px;color:var(--muted)}#mistakes i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--line-strong);transition:background-color .3s,border-color .3s,transform .3s}#mistakes i.on{background:var(--danger);border-color:var(--danger);transform:scale(1.15)}
+#board{position:relative;width:min(100%,calc(100dvh - 340px));aspect-ratio:1;align-self:center;display:grid;grid-template-columns:repeat(9,1fr);background:var(--surface);border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px var(--brass-deep),0 0 0 6px var(--surface-2),var(--shadow)}
+.cell{position:relative;display:grid;place-items:center;min-width:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--text);transition:background-color .18s ease}
+.cell:nth-child(3n){border-right:1.5px solid var(--line-strong)}.cell:nth-child(9n){border-right:0}.cell:nth-child(n+19):nth-child(-n+27),.cell:nth-child(n+46):nth-child(-n+54){border-bottom:1.5px solid var(--line-strong)}.cell:nth-child(n+73){border-bottom:0}
+.cell.related{background:var(--related)}.cell.same{background:var(--same)}.cell.active{background:var(--active)}
+.cell.active::after{content:'';position:absolute;inset:1px;border-radius:4px;box-shadow:inset 0 0 0 2px var(--brass);animation:ring .25s cubic-bezier(.3,.7,.4,1.3)}
+.digit{font-family:var(--nf);font-weight:var(--nw);font-size:clamp(18px,6vw,30px);line-height:1;font-variation-settings:'opsz' 36}
+.cell.user .digit{font-style:var(--nus);font-weight:var(--nuw);color:var(--ink)}
+.cell.wrong{background:color-mix(in srgb,var(--danger) 22%,transparent)}.cell.wrong .digit{color:var(--danger);text-decoration:line-through 1.5px}
+.pencil{display:grid;grid-template-columns:repeat(3,1fr);width:100%;height:100%;padding:2px;align-items:center;justify-items:center;color:var(--muted);font:600 clamp(7px,2vw,11px)/1 var(--nf)}.pencil span{transition:color .2s}.pencil .hl{color:var(--brass)}
+#message{height:22px;text-align:center;font-size:14px;color:var(--muted);transition:color .2s}#message.error{color:var(--danger);font-weight:700}
+#numbers{display:grid;grid-template-columns:repeat(9,1fr);gap:5px}
+#numbers button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 7px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
+#numbers b{font-family:var(--nf);font-weight:var(--nuw);font-size:clamp(22px,6.4vw,30px);line-height:1;font-variation-settings:'opsz' 48;color:var(--ink)}#numbers small{font-size:10px;color:var(--muted)}
+#numbers button.complete{opacity:0;transform:scale(.6);pointer-events:none}
+.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.tools button{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;font-size:12px;font-weight:600;color:var(--muted);border-radius:12px}
+.tools button.on{color:var(--brass)}.tools button.on svg{filter:drop-shadow(0 0 6px var(--brass))}
+.badge{position:absolute;top:2px;left:calc(50% + 8px);min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--brass);color:var(--on-accent);font-size:11px;font-weight:800;line-height:17px}.badge.zero{background:var(--line-strong)}
+.actions{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}
+.btn{padding:14px;border-radius:14px;font-weight:700;font-size:15px;background:var(--surface);border:1px solid var(--line);color:var(--text)}
+.btn.primary{background:linear-gradient(180deg,var(--brass),var(--brass-deep));border-color:transparent;color:var(--on-accent);box-shadow:0 6px 18px color-mix(in srgb,var(--brass) 30%,transparent)}
+/* overlays */
+.overlay{position:fixed;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:18px;background:var(--scrim);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);visibility:hidden;opacity:0;transition:opacity .28s ease,visibility 0s .28s}
+.overlay.show{visibility:visible;opacity:1;transition:opacity .28s ease}
+.panel{width:min(100%,400px);max-height:100%;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow);transform:translateY(24px) scale(.96);transition:transform .38s cubic-bezier(.2,.9,.25,1.15)}
+.overlay.show .panel{transform:none}
+.panel h2{margin:0;font:600 26px/1.1 Fraunces,serif;font-variation-settings:'opsz' 72}
+.panel h3{margin:6px 0 0;font-size:14px;color:var(--muted);font-weight:600}.panel p{margin:0;color:var(--muted);line-height:1.45}
+.row-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-size:12px;color:var(--muted)}.tiles div{background:var(--surface-2);border-radius:14px;padding:12px 4px 10px}.tiles b{display:block;font:600 26px/1.1 Fraunces,serif;color:var(--text);margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 4px;text-align:right;border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}th{color:var(--muted);font-weight:600;font-size:12px}th:first-child,td:first-child{text-align:left}td:first-child{font-weight:600}
+label.setting{display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:15px;font-weight:600}label.setting small{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:2px;line-height:1.35}
+.switch{appearance:none;-webkit-appearance:none;flex:none;width:46px;height:28px;border-radius:14px;background:var(--line);position:relative;transition:background-color .25s;margin:0}.switch::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0005;transition:transform .25s cubic-bezier(.3,.7,.4,1.3)}.switch:checked{background:var(--brass)}.switch:checked::after{transform:translateX(18px)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface-2);border-radius:12px;padding:3px}.seg button{padding:8px 0;border-radius:9px;font-size:13px;font-weight:600;color:var(--muted)}.seg button.on{background:var(--surface);color:var(--text);box-shadow:0 1px 4px #0003}
+.choices{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.choice{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:var(--surface-2);border:2px solid transparent;font-size:13px;font-weight:600;text-align:left}.choice.on{border-color:var(--brass)}
+.sw{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font:700 13px Atkinson,sans-serif;border:1px solid #8884}.sample{flex:none;min-width:42px;font-size:20px;color:var(--ink)}
+#pause-screen .panel{align-items:center;text-align:center}
+.win-time{font:var(--nus) var(--nuw) 56px/1 var(--nf);font-variation-settings:'opsz' 144;color:var(--brass)}
+.record{align-self:center;padding:5px 12px;border-radius:999px;background:color-mix(in srgb,var(--brass) 18%,transparent);color:var(--brass);font-size:13px;font-weight:700}
+#win-screen .panel{text-align:center}.good{color:var(--good);font-weight:700}
+/* motion */
+@keyframes ring{from{opacity:0;transform:scale(1.25)}}
+@keyframes pop{0%{transform:scale(.4);opacity:0}55%{transform:scale(1.18);opacity:1}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+@keyframes flash{0%{box-shadow:inset 0 0 0 40px transparent}35%{box-shadow:inset 0 0 0 40px color-mix(in srgb,var(--brass) 38%,transparent)}100%{box-shadow:inset 0 0 0 40px transparent}}
+@keyframes intro{from{opacity:0;transform:scale(.6)}}
+@keyframes wave{0%{transform:none}40%{transform:scale(.82);box-shadow:inset 0 0 0 40px color-mix(in srgb,var(--brass) 45%,transparent)}100%{transform:none}}
+.pop .digit,.pop .pencil{animation:pop .34s cubic-bezier(.3,.7,.4,1)}
+.shake{animation:shake .4s ease}#message.shake{animation:shake .4s ease}
+.flash{animation:flash .6s ease var(--d,0ms) both}
+.intro>*{animation:intro .45s cubic-bezier(.2,.8,.3,1.2) var(--d,0ms) both}
+.wave{animation:wave .7s ease var(--d,0ms) both}
+@media(max-height:680px){main{gap:7px;padding:8px 12px 10px}h1{font-size:25px}#board{width:min(100%,calc(100dvh - 270px))}#numbers button{padding:5px 0 4px}.tools button{padding:2px 0}.btn{padding:10px}.icon-btn{height:36px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="chess/chess.css"><link rel="stylesheet" href="arcade/hub.css"></head><body>
+<svg style="display:none"><defs>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M9.5 15l1.8 1.8 3.4-3.6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-6"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+<symbol id="i-erase" viewBox="0 0 24 24"><path d="M20 20H9L4.5 15.5a2 2 0 0 1 0-2.8l8.8-8.8a2 2 0 0 1 2.8 0l3.7 3.7a2 2 0 0 1 0 2.8L11 19"/><path d="M8.5 10.5l6 6"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4z"/><path d="M14.5 5.5l3 3"/></symbol>
+<symbol id="i-wand" viewBox="0 0 24 24"><path d="M4 20L15 9M13 7l2-2 4 4-2 2z"/><path d="M8 3v3M6.5 4.5h3M19 14v3M17.5 15.5h3M5 10v2M4 11h2"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1.1 1.3 1.1 2.2h5c0-.9.5-1.7 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+</defs></svg>
+<main id="sudoku-screen">
+<header><h1>Sudoku</h1><div class="icons"><button id="chess-open" class="icon-btn" aria-label="Open arcade">Arcade</button>
+<button class="icon-btn" id="daily-btn" aria-label="Daily challenge"><svg><use href="#i-cal"/></svg></button>
+<button class="icon-btn" id="stats-btn" aria-label="Statistics"><svg><use href="#i-chart"/></svg></button>
+<button class="icon-btn" id="settings-btn" aria-label="Settings"><svg><use href="#i-gear"/></svg></button></div></header>
+<div class="status">
+<select id="difficulty" class="pill" aria-label="Difficulty"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option><option value="expert">Expert</option><option value="master">Master</option></select>
+<button id="daily-pill" class="pill">Daily</button>
+<span id="time">00:00</span><span id="mistakes" aria-label="Mistakes"></span>
+<button class="icon-btn" id="pause" aria-label="Pause"><svg><use href="#i-pause"/></svg></button></div>
+<div id="board" aria-label="Sudoku puzzle"></div>
+<div id="message" role="status" aria-live="polite"></div>
+<div id="numbers" aria-label="Number keypad"></div>
+<div class="tools">
+<button id="undo"><svg><use href="#i-undo"/></svg>Undo</button>
+<button id="erase"><svg><use href="#i-erase"/></svg>Erase</button>
+<button id="notes" aria-pressed="false"><svg><use href="#i-pencil"/></svg>Notes</button>
+<button id="autonotes"><svg><use href="#i-wand"/></svg>Fill notes</button>
+<button id="hint"><svg><use href="#i-bulb"/></svg>Hint<span class="badge" id="hint-count">3</span></button></div><button class="btn primary" id="smart-complete" hidden style="width:100%;margin-top:8px">Auto-Complete</button>
+<div class="actions"><button class="btn primary" id="new">New puzzle</button><button class="btn" id="restart">Restart</button></div>
+</main>
+<main id="arcade-menu" hidden>
+<header><h1>Mini Arcade</h1><button id="arcade-back" class="btn" aria-label="Back to Sudoku">‹ Sudoku</button></header>
+<div class="arcade-banner"><h2>Play anywhere</h2><p>Six classic games. No internet, no ads. Just play.</p></div>
+<div class="arcade-list">
+<button class="arcade-card" data-play="chess" aria-label="Play chess"><span class="game-icon" aria-hidden="true">♞</span><strong>Chess</strong><small>2D + Army 3D</small></button>
+<button class="arcade-card" data-play="blackjack" aria-label="Play Blackjack"><span class="game-icon" aria-hidden="true">♦</span><strong>Blackjack</strong><small>Virtual chips</small></button>
+<button class="arcade-card" data-play="holdem" aria-label="Play Texas Hold'em"><span class="game-icon" aria-hidden="true">♠</span><strong>Texas Hold’em</strong><small>Virtual chips</small></button>
+<button class="arcade-card" data-play="nonograms" aria-label="Play nonograms"><span class="game-icon" aria-hidden="true">▦</span><strong>Nonograms</strong><small>Picture logic</small></button>
+<button class="arcade-card" data-play="pinball" aria-label="Play pinball"><span class="game-icon" aria-hidden="true">●</span><strong>Pinball</strong><small>Flippers &amp; score</small></button>
+</div></main>
+<main id="arcade-frame-view" hidden><div class="arcade-frame-bar"><button id="arcade-frame-back" aria-label="Back to arcade">‹ Arcade</button><strong id="arcade-frame-title"></strong><span aria-hidden="true">OFFLINE</span></div><iframe id="arcade-frame" title="Game" allow="fullscreen" referrerpolicy="no-referrer"></iframe></main>
+<main id="chess-screen" hidden>
+  <div class="ch-top"><button class="btn" id="chess-back" aria-label="Back to arcade">‹ Arcade</button><h1 class="ch-wordmark">Chess</h1><button class="btn primary" id="chess-new">New game</button></div>
+  <div class="ch-meta"><strong id="chess-status" role="status" aria-live="polite">White to move</strong><small id="chess-mode">Two players</small></div>
+  <div class="ch-view-controls" aria-label="Chess display mode"><button class="ch-view-btn" id="chess-2d" aria-label="Classic 2D" aria-pressed="true">Classic 2D</button><button class="ch-view-btn" id="chess-3d" aria-label="Army 3D" aria-pressed="false">◆ Army 3D</button><label class="ch-motion" id="chess-motion-label" hidden><input type="checkbox" id="chess-motion" checked aria-label="Animate chess pieces"> Motion</label></div>
+  <div class="ch-styles">
+    <label>Piece style<select id="chess-pieces" aria-label="Piece style"><option value="classic">Classic</option><option value="modern">Modern</option><option value="monogram">Monogram</option></select></label>
+    <label>Board style<select id="chess-theme" aria-label="Board style"><option value="wood">Walnut</option><option value="marble">Marble</option><option value="slate">Midnight</option><option value="emerald">Emerald</option></select></label>
+  </div>
+  <div id="chess-grid" aria-label="Chess board"></div>
+  <div id="chess-wizard" hidden aria-label="Army 3D chess board"></div>
+  <p class="ch-wizard-note" id="chess-wizard-note" hidden role="status"></p>
+  <div class="ch-controls"><button class="btn" id="chess-undo">Undo move</button><button class="btn" id="chess-flip">Flip board</button><button class="btn" id="chess-hint">Suggest move</button></div>
+  <div class="ch-moves" id="chess-history" aria-label="Move history">No moves yet</div>
+  <p class="ch-note">Saved automatically · No internet required</p>
+</main>
+<div class="ch-dialog" id="chess-new-dialog" hidden><div class="ch-dialog-box" role="dialog" aria-label="New chess game">
+  <h2>New chess game</h2><p>This starts a new board and replaces the current chess match, not your Sudoku puzzle.</p>
+  <label class="ch-field">Opponent<select id="chess-opponent" aria-label="Chess opponent"><option value="local">Two players (same device)</option><option value="cpu">Computer opponent</option></select></label>
+  <label class="ch-field" id="chess-level-label">Computer skill<select id="chess-level" aria-label="AI difficulty"><option value="easy">Apprentice · Beginner</option><option value="normal" selected>Strategist · Casual</option><option value="tactical">Duelist · Tactical</option><option value="expert">Grand Sorcerer · Advanced</option></select></label>
+  <label class="ch-field" id="chess-side-label" hidden>Play as<select id="chess-side" aria-label="Play as"><option value="w">White</option><option value="b">Black</option></select></label>
+  <div class="row-btns"><button class="btn" id="chess-new-cancel">Cancel</button><button class="btn primary" id="chess-new-start">Start game</button></div>
+</div></div>
+<div class="ch-dialog" id="chess-promote" hidden><div class="ch-dialog-box" role="dialog" aria-label="Promote pawn"><h2>Promote pawn</h2><p>Choose your new piece.</p><div class="ch-choice-row" id="chess-promote-options"></div><button class="btn" id="chess-promote-cancel">Cancel</button></div></div>
+
+<div id="pause-screen" class="overlay"><div class="panel"><h2>Paused</h2><p id="pause-info"></p><button class="btn primary" id="resume" style="width:100%">Resume</button></div></div>
+<div id="win-screen" class="overlay"><div class="panel"><h2 id="win-title">Solved</h2><div class="win-time" id="win-time">00:00</div><p id="win-detail"></p><span class="record" id="win-record" hidden></span><div class="row-btns"><button class="btn close">View board</button><button class="btn primary" id="win-new">New puzzle</button></div></div></div>
+<div id="daily-screen" class="overlay"><div class="panel"><h2>Daily challenge</h2><p id="daily-info"></p>
+<div class="tiles"><div><b id="d-streak">0</b>Day streak</div><div><b id="d-best">0</b>Best streak</div><div><b id="d-total">0</b>Solved</div></div>
+<button class="btn primary" id="daily-play">Play today's puzzle</button><button class="btn" id="daily-classic">Back to classic game</button></div></div>
+<div id="stats-screen" class="overlay"><div class="panel"><h2>Statistics</h2>
+<table><thead><tr><th>Level</th><th>Played</th><th>Won</th><th>Win rate</th><th>Best</th><th>Streak</th></tr></thead><tbody id="stats-body"></tbody></table>
+<h3>Daily challenge</h3><div class="tiles"><div><b id="s-dstreak">0</b>Day streak</div><div><b id="s-dbest">0</b>Best streak</div><div><b id="s-dtotal">0</b>Solved</div></div>
+<div class="row-btns"><button class="btn" id="reset-stats">Reset stats</button><button class="btn primary close">Close</button></div></div></div>
+<div id="settings-screen" class="overlay"><div class="panel"><h2>Settings</h2>
+<h3>Colors</h3><div class="choices" id="s-theme"></div><h3>Number font</h3><div class="choices" id="s-font"></div>
+<label class="setting"><span>Mistake limit<small>The game ends after 3 mistakes</small></span><input type="checkbox" class="switch" id="s-limit"></label>
+<label class="setting"><span>Show timer</span><input type="checkbox" class="switch" id="s-timer"></label>
+<label class="setting"><span>Highlight matching numbers</span><input type="checkbox" class="switch" id="s-highlight"></label>
+<label class="setting"><span>Smart notes<small>Placing a number removes it from notes in the same row, column and box</small></span><input type="checkbox" class="switch" id="s-autoclear"></label>
+<label class="setting"><span>Smart Auto-Complete</span><input type="checkbox" class="switch" id="s-smartcomplete"></label><label class="setting"><span>Vibration</span><input type="checkbox" class="switch" id="s-haptics"></label>
+<button class="btn primary close">Done</button></div></div>
+<script src="arcade/town/progression-core.js"></script><script>
+(()=>{'use strict';const $=id=>document.getElementById(id);
+const LEVELS=['easy','medium','hard','expert','master'],NAMES={easy:'Easy',medium:'Medium',hard:'Hard',expert:'Expert',master:'Master'};
+const DAILY_LEVELS=['hard','easy','easy','medium','medium','hard','expert']; // Sunday..Saturday
+const profileSuffix=()=>{let id=window.PuzzleProgress?.active()?.id;return id&&id!=='default'?':'+id:''};
+function load(k,d){try{let v=JSON.parse(localStorage.getItem(k+profileSuffix()));return v&&typeof v==='object'?v:d}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k+profileSuffix(),JSON.stringify(v))}catch(e){}}
+let settings=Object.assign({theme:'system',font:'atkinson',limit:true,timer:true,highlight:true,autoclear:true,haptics:true,smartcomplete:true},load('sudoku-settings',{}));
+if(settings.theme==='dark')settings.theme='midnight';if(settings.theme==='light')settings.theme='porcelain';
+const THEMES=[['system','Match phone','#0d1a2e','#eef1f6'],['midnight','Midnight & Brass','#0d1a2e','#d9b26a'],['graphite','Graphite & Teal','#1f2328','#6fdccb'],['plum','Dusk Plum','#251d2e','#f4a9c6'],['porcelain','Porcelain & Cobalt','#ffffff','#1f5fd1'],['sage','Sage Garden','#fbfcf9','#2c7a49'],['contrast','High contrast','#000000','#ffd84d']];
+const FONTS=[['atkinson','Atkinson Hyperlegible','Atkinson'],['lexend','Lexend','Lexend'],['nunito','Nunito','Nunito'],['serif','Source Serif','SourceSerif'],['fraunces','Fraunces (classic)','Fraunces']];
+let stats=load('sudoku-stats',{});
+let daily=Object.assign({last:'',streak:0,best:0,done:{}},load('sudoku-daily-log',{}));
+let solution=[],puzzle=[],values=[],pencils=[],selected=-1,mistakes=0,hints=3,seconds=0,notesMode=false,done=false,won=false,paused=false,history=[],difficulty='medium',gameMode='classic',dailyDate='';
+let rand=Math.random;const cells=[];let challengeSeed=null;
+
+/* ---------- helpers ---------- */
+const fmt=s=>String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const dayKey=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parseDay=k=>new Date(k+'T12:00:00');
+function shiftDay(k,n){let d=parseDay(k);d.setDate(d.getDate()+n);return dayKey(d)}
+const dailyLevel=k=>DAILY_LEVELS[parseDay(k).getDay()];
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function seeded(a){return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const rowOf=i=>[...Array(9)].map((_,k)=>(i/9|0)*9+k),colOf=i=>[...Array(9)].map((_,k)=>k*9+i%9),boxOf=i=>{let br=(i/27|0)*3,bc=(i%9/3|0)*3;return[...Array(9)].map((_,k)=>(br+(k/3|0))*9+bc+k%3)};
+function peers(i){let s=new Set([...rowOf(i),...colOf(i),...boxOf(i)]);s.delete(i);return s}
+function buzz(ms){if(settings.haptics&&navigator.vibrate)navigator.vibrate(ms)}
+function animate(el,cls,delay){if(delay!=null)el.style.setProperty('--d',delay+'ms');el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls);clearTimeout(el['t'+cls]);el['t'+cls]=setTimeout(()=>el.classList.remove(cls),(delay||0)+900)}
+
+/* ---------- puzzle generation ---------- */
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=rand()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
+function candidates(a,i){let r=i/9|0,c=i%9,used=new Set;for(let k=0;k<9;k++){used.add(a[r*9+k]);used.add(a[k*9+c]);used.add(a[(r/3|0)*27+(c/3|0)*3+(k/3|0)*9+k%3])}return [1,2,3,4,5,6,7,8,9].filter(n=>!used.has(n))}
+function solve(a,randomize=false){let best=-1,opts;for(let i=0;i<81;i++)if(!a[i]){let c=candidates(a,i);if(!c.length)return false;if(!opts||c.length<opts.length){best=i;opts=c;if(c.length===1)break}}if(best<0)return true;if(randomize)shuffle(opts);for(let n of opts){a[best]=n;if(solve(a,randomize))return true}a[best]=0;return false}
+function countSolutions(a,limit=2){let best=-1,opts;for(let i=0;i<81;i++)if(!a[i]){let c=candidates(a,i);if(!c.length)return 0;if(!opts||c.length<opts.length){best=i;opts=c;if(c.length===1)break}}if(best<0)return 1;let total=0;for(let n of opts){a[best]=n;total+=countSolutions(a,limit-total);if(total>=limit)break}a[best]=0;return total}
+function generate(level,rng){rand=rng||Math.random;difficulty=level;solution=Array(81).fill(0);solve(solution,true);puzzle=solution.slice();let target={easy:38,medium:47,hard:53,expert:56,master:58}[level],removed=0;for(let i of shuffle([...Array(81).keys()])){if(removed>=target)break;let old=puzzle[i];puzzle[i]=0;if(countSolutions(puzzle.slice())!==1)puzzle[i]=old;else removed++}rand=Math.random}
+
+/* ---------- save / restore ---------- */
+function store(){save(challengeSeed!==null?'sudoku-challenge-'+challengeSeed:gameMode==='daily'?'sudoku-daily':'sudoku-save',{solution,puzzle,values,pencils:pencils.map(x=>[...x]),selected,mistakes,hints,seconds,notesMode,done,won,paused,difficulty,gameMode,dailyDate});if(challengeSeed===null)save('sudoku-mode',{mode:gameMode})}
+function applyState(s){
+  const ok=a=>Array.isArray(a)&&a.length===81&&a.every(v=>Number.isInteger(v)&&v>=0&&v<=9);
+  if(!s||!ok(s.solution)||!ok(s.puzzle)||!ok(s.values)||s.solution.some(v=>!v)||s.puzzle.some((v,i)=>v&&(v!==s.solution[i]||s.values[i]!==v)))return false;
+  solution=s.solution;puzzle=s.puzzle;values=s.values;pencils=Array.from({length:81},(_,i)=>new Set(Array.isArray(s.pencils?.[i])?s.pencils[i].filter(n=>Number.isInteger(n)&&n>=1&&n<=9):[]));
+  selected=Number.isInteger(s.selected)&&s.selected>=0&&s.selected<81?s.selected:-1;mistakes=s.mistakes||0;hints=s.hints??3;seconds=s.seconds||0;notesMode=!!s.notesMode;done=!!s.done;paused=!!s.paused;
+  won=!!s.won||values.every((v,i)=>v===solution[i]);difficulty=LEVELS.includes(s.difficulty)?s.difficulty:'medium';
+  gameMode=s.gameMode==='daily'?'daily':'classic';dailyDate=s.dailyDate||'';history=[];
+  if(gameMode==='classic')$('difficulty').value=difficulty;
+  closeOverlays();if(paused)showPause();
+  message(won?'Solved. Start a new puzzle when you’re ready.':'');draw();intro();return true}
+
+/* ---------- stats ---------- */
+function levelStats(k){return stats[k]||(stats[k]={played:0,won:0,best:0,streak:0,bestStreak:0})}
+function hasProgress(){return mistakes>0||values.some((v,i)=>v&&!puzzle[i])}
+function recordAbandon(){if(gameMode!=='classic'||won||!hasProgress())return;let s=levelStats(difficulty);s.played++;s.streak=0;save('sudoku-stats',stats)}
+function recordWin(){ // returns {detail, record}
+  if(gameMode==='daily'){
+    if(daily.done[dailyDate]!=null)return{detail:'You’ve already solved today’s puzzle. This replay isn’t counted.'};
+    daily.done[dailyDate]=seconds;
+    if(dailyDate>daily.last){daily.streak=daily.last===shiftDay(dailyDate,-1)?daily.streak+1:1;daily.last=dailyDate}
+    daily.best=Math.max(daily.best,daily.streak);save('sudoku-daily-log',daily);
+    let s=currentStreak();return{detail:'Today’s '+NAMES[difficulty].toLowerCase()+' puzzle, '+mistakes+(mistakes===1?' mistake.':' mistakes.'),record:s+(s===1?'-day streak':'-day streak')+(s>1&&s===daily.best?', your best yet':'')}}
+  let s=levelStats(difficulty),rec=!s.best||seconds<s.best;
+  s.played++;s.won++;s.streak++;s.bestStreak=Math.max(s.bestStreak,s.streak);if(rec)s.best=seconds;save('sudoku-stats',stats);
+  return{detail:NAMES[difficulty]+' puzzle, '+mistakes+(mistakes===1?' mistake.':' mistakes.')+(rec?'':' Your best is '+fmt(s.best)+'.'),record:rec&&s.won>1?'New best time':s.won===1?'First '+NAMES[difficulty].toLowerCase()+' win':null}}
+function currentStreak(){let t=dayKey();return daily.last===t||daily.last===shiftDay(t,-1)?daily.streak:0}
+
+/* ---------- drawing ---------- */
+function buildBoard(){let board=$('board');for(let i=0;i<81;i++){let b=document.createElement('button');b.className='cell';b.onclick=()=>{if(paused||done||overlayOpen())return;selected=i;draw()};cells.push(b);board.append(b)}}
+function draw(){
+  $('smart-complete').hidden=!completionPlan();
+  let sel=selected>=0?values[selected]:0,sr=selected/9|0,sc=selected%9;
+  for(let i=0;i<81;i++){let b=cells[i],r=i/9|0,c=i%9,v=values[i];
+    let related=selected>=0&&(r===sr||c===sc||(r/3|0)===(sr/3|0)&&(c/3|0)===(sc/3|0));
+    b.classList.toggle('user',!puzzle[i]&&!!v);b.classList.toggle('related',related&&i!==selected);
+    b.classList.toggle('same',settings.highlight&&!!v&&v===sel&&i!==selected);b.classList.toggle('active',i===selected);b.classList.toggle('wrong',!!v&&v!==solution[i]);
+    let key=v?'v'+v:'p'+[...pencils[i]].sort().join('');
+    if(b.dataset.k!==key){b.dataset.k=key;b.replaceChildren();
+      if(v){let d=document.createElement('span');d.className='digit';d.textContent=v;b.append(d)}
+      else if(pencils[i].size){let p=document.createElement('div');p.className='pencil';for(let n=1;n<=9;n++){let s=document.createElement('span');s.textContent=pencils[i].has(n)?n:'';p.append(s)}b.append(p)}}
+    let p=b.querySelector('.pencil');if(p)[...p.children].forEach((s,k)=>s.classList.toggle('hl',settings.highlight&&sel===k+1&&!!s.textContent));
+    b.setAttribute('aria-label','Row '+(r+1)+' column '+(c+1)+(v?', '+v:', empty'))}
+  for(let n=1;n<=9;n++){let btn=$('numbers').children[n-1],left=9-values.filter((v,i)=>v===n&&v===solution[i]).length;btn.classList.toggle('complete',left<=0);btn.disabled=left<=0;btn.querySelector('small').textContent=left>0?left:''}
+  $('difficulty').setAttribute('aria-label','Difficulty: '+NAMES[difficulty]);document.body.classList.toggle('daily',gameMode==='daily');$('daily-pill').textContent='Daily · '+NAMES[difficulty];
+  let m=$('mistakes');if(settings.limit){if(m.children.length!==3)m.innerHTML='<i></i><i></i><i></i>';[...m.children].forEach((d,k)=>d.classList.toggle('on',k<mistakes))}else m.textContent=mistakes+(mistakes===1?' mistake':' mistakes');
+  $('hint-count').textContent=hints;$('hint-count').classList.toggle('zero',!hints);
+  $('notes').classList.toggle('on',notesMode);$('notes').setAttribute('aria-pressed',notesMode);
+  $('time').textContent=fmt(seconds);$('time').classList.toggle('off',!settings.timer);store()}
+function message(t,error=false){let m=$('message');m.textContent=t;m.classList.toggle('error',error);if(error)animate(m,'shake')}
+function intro(){$('board').classList.remove('intro');cells.forEach((b,i)=>b.style.setProperty('--d',((i/9|0)+i%9)*22+'ms'));void $('board').offsetWidth;$('board').classList.add('intro');setTimeout(()=>$('board').classList.remove('intro'),900)}
+
+/* ---------- gameplay ---------- */
+function snapshot(){history.push({values:values.slice(),pencils:pencils.map(x=>[...x]),mistakes,hints});if(history.length>100)history.shift()}
+function celebrateUnits(i){ // shimmer any row, column or box that this placement just completed
+  let origin=i,units=[rowOf(i),colOf(i),boxOf(i)].filter(u=>u.every(j=>values[j]===solution[j]));
+  let seen=new Set;units.forEach(u=>u.forEach(j=>{if(seen.has(j))return;seen.add(j);let d=Math.abs((j/9|0)-(origin/9|0))+Math.abs(j%9-origin%9);animate(cells[j],'flash',d*45)}));
+  if(units.length)buzz([8,40,8])}
+function completionPlan(){
+  if(!settings.smartcomplete||done||paused||!solution||solution.length!==81||values.some((v,i)=>v&&v!==solution[i]))return null;
+  const work=values.slice(),empty=work.filter(v=>!v).length,plan=[];
+  if(empty<1||empty>5)return null;
+  while(plan.length<empty){let found=false;
+    for(let i=0;i<81;i++){if(work[i])continue;const used=new Set([...rowOf(i),...colOf(i),...boxOf(i)].map(j=>work[j]));
+      const candidates=[1,2,3,4,5,6,7,8,9].filter(n=>!used.has(n));
+      if(candidates.length===1&&candidates[0]===solution[i]){work[i]=candidates[0];plan.push([i,work[i]]);found=true;break}}
+    if(!found)return null}
+  return plan;
+}
+$('smart-complete').onclick=()=>{
+  const plan=completionPlan();if(!plan||overlayOpen())return;
+  snapshot();notesMode=false;selected=-1;
+  // Apply atomically to keep saves and navigation consistent; stagger visual pops.
+  for(const [i,n] of plan){values[i]=n;pencils[i].clear();if(settings.autoclear)for(const p of peers(i))pencils[p].delete(n)}
+  draw();plan.forEach(([i],k)=>animate(cells[i],'pop',k*100));
+  checkWin();
+};
+function fireworks(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const canvas=document.createElement('canvas');
+  canvas.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99999';
+  canvas.setAttribute('aria-hidden','true');document.body.appendChild(canvas);
+  const ctx=canvas.getContext('2d');if(!ctx){canvas.remove();return}
+  const w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,2);
+  canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+  const palette=['#FF4545','#FFB52E','#FFE66D','#39E58C','#38BDF8','#A855F7','#FF65B3'];
+  const particles=[];let count=0,last=0,start=performance.now();
+  function burst(){const x=w*(.15+Math.random()*.7),y=h*(.15+Math.random()*.55),color=palette.splice(Math.random()*palette.length|0,1)[0];
+    for(let i=0;i<65;i++){const a=Math.random()*Math.PI*2,v=45+Math.random()*170;particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:.65+Math.random()*.55,age:0,color:i%8===0?'#FFE66D':color})}}
+  function frame(now){const elapsed=now-start,dt=Math.min(.04,(now-(last||start))/1000);last=now;
+    while(count<7&&elapsed>=count*190){burst();count++}
+    ctx.clearRect(0,0,w,h);ctx.globalCompositeOperation='lighter';
+    for(const p of particles){p.age+=dt;if(p.age>=p.life)continue;const ox=p.x,oy=p.y;p.vy+=105*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=Math.pow(.65,dt);
+      ctx.globalAlpha=1-p.age/p.life;ctx.strokeStyle=p.color;ctx.lineWidth=2;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(ox-p.vx*.035,oy-p.vy*.035);ctx.lineTo(p.x,p.y);ctx.stroke();ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,1.7,0,Math.PI*2);ctx.fill()}
+    if(elapsed<2500&&won)requestAnimationFrame(frame);else canvas.remove()}
+  requestAnimationFrame(frame);
+}
+function checkWin(){if(!values.every((v,i)=>v===solution[i]))return false;
+  done=true;won=true;selected=-1;message('');window.PuzzleProgress?.award('classic',Math.max(50,1000-seconds-20*mistakes),gameMode==='daily'?'classic-daily-'+dailyDate:'classic-'+puzzle.join(''));let r=recordWin();draw();fireworks();
+  cells.forEach((b,i)=>animate(b,'wave',(Math.abs((i/9|0)-4)+Math.abs(i%9-4))*55));buzz([20,60,20,60,40]);
+  $('win-title').textContent=gameMode==='daily'?'Daily solved':'Solved';$('win-time').textContent=fmt(seconds);$('win-detail').textContent=r.detail;
+  $('win-record').hidden=!r.record;$('win-record').textContent=r.record||'';setTimeout(()=>{if(won)openOverlay('win-screen')},window.matchMedia('(prefers-reduced-motion: reduce)').matches?900:2500);return true}
+function enter(n){if(!Number.isInteger(n)||n<0||n>9||solution.length!==81||paused||done||selected<0||selected>=81||puzzle[selected])return;let b=cells[selected];
+  if(notesMode&&n){snapshot();pencils[selected].has(n)?pencils[selected].delete(n):pencils[selected].add(n);message('');draw();buzz(5);return}
+  if(values[selected]===n)return;snapshot();values[selected]=n;pencils[selected].clear();
+  if(n&&n!==solution[selected]){mistakes++;message(n+' doesn’t go here',true);buzz(90);draw();animate(b,'shake');animate(b,'pop')}
+  else{message('');if(n&&settings.autoclear)for(let p of peers(selected))pencils[p].delete(n);draw();if(n){animate(b,'pop');buzz(10);celebrateUnits(selected)}}
+  if(settings.limit&&mistakes>=3){done=true;message('Three mistakes. Undo the last move or start again.',true);draw()}else checkWin()}
+function autoNotes(){if(paused||done)return;snapshot();let filled=[];for(let i=0;i<81;i++)if(!values[i]){pencils[i]=new Set(candidates(values,i));filled.push(i)}message(filled.length?'Notes added to every empty square':'');draw();filled.forEach(i=>animate(cells[i],'pop'));buzz(10)}
+function reset(){values=puzzle.slice();pencils=Array.from({length:81},()=>new Set);selected=-1;mistakes=0;hints=3;seconds=0;notesMode=false;done=false;won=false;paused=false;history=[];closeOverlays();$('pause-screen').classList.remove('show');message(gameMode==='daily'?'Today’s puzzle is the same for every player':'');draw();intro()}
+window.PuzzleClassicChallenge=seed=>{if(solution.length)store();challengeSeed=seed>>>0;let prior=load('sudoku-challenge-'+challengeSeed,null);if(prior&&applyState(prior))return;gameMode='classic';dailyDate='';generate($('difficulty').value,seeded(challengeSeed));reset()};
+window.PuzzleClassicReturn=()=>{if(challengeSeed!==null){store();challengeSeed=null;backToClassic()}};
+function fresh(){recordAbandon();challengeSeed=null;gameMode='classic';dailyDate='';generate($('difficulty').value);reset()}
+function startDaily(replay=false){let t=dayKey();store();challengeSeed=null; // classic and daily games have separate save slots, so switching never loses progress
+  if(!replay&&applyState(load('sudoku-daily',null))&&gameMode==='daily'&&dailyDate===t)return;
+  gameMode='daily';dailyDate=t;generate(dailyLevel(t),seeded(hash('sudoku-daily-'+t)));reset()}
+function backToClassic(){challengeSeed=null;let s=load('sudoku-save',null);if(!(s&&applyState(Object.assign(s,{gameMode:'classic'})))){gameMode='classic';dailyDate='';generate($('difficulty').value);reset()}}
+
+/* ---------- overlays ---------- */
+const overlayOpen=()=>!!document.querySelector('.overlay.show');
+function openOverlay(id){$(id).classList.add('show')}
+function closeOverlays(){document.querySelectorAll('.overlay.show').forEach(o=>{if(o.id!=='pause-screen')o.classList.remove('show')})}
+function showPause(){$('pause-info').textContent=(gameMode==='daily'?'Daily · ':'')+NAMES[difficulty]+' · '+fmt(seconds);openOverlay('pause-screen')}
+function resume(){paused=false;$('pause-screen').classList.remove('show');store()}
+window.sudokuNavigate=()=>{ // called by the Android back button; returns true if it handled the press
+  let open=[...document.querySelectorAll('.overlay.show')];if(!open.length)return false;
+  if(open.some(o=>o.id!=='pause-screen'))closeOverlays();else resume();return true};
+function showDaily(){let t=dayKey(),solved=daily.done[t],info=$('daily-info');info.replaceChildren(parseDay(t).toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})+'. Today’s puzzle is '+NAMES[dailyLevel(t)].toLowerCase()+'.');
+  if(solved!=null){let s=document.createElement('span');s.className='good';s.textContent=' Solved in '+fmt(solved)+'.';info.append(s)}
+  $('d-streak').textContent=currentStreak();$('d-best').textContent=daily.best;$('d-total').textContent=Object.keys(daily.done).length;
+  let playingToday=gameMode==='daily'&&dailyDate===t;
+  $('daily-play').textContent=playingToday&&!won?'Continue today’s puzzle':solved!=null?'Play it again':'Play today’s puzzle';
+  $('daily-classic').style.display=gameMode==='daily'?'':'none';openOverlay('daily-screen')}
+function showStats(){let body=$('stats-body');body.replaceChildren();for(let k of LEVELS){let s=levelStats(k),tr=document.createElement('tr');
+  for(let v of [NAMES[k],s.played,s.won,s.played?Math.round(100*s.won/s.played)+'%':'–',s.best?fmt(s.best):'–',s.streak]){let td=document.createElement('td');td.textContent=v;tr.append(td)}body.append(tr)}
+  $('s-dstreak').textContent=currentStreak();$('s-dbest').textContent=daily.best;$('s-dtotal').textContent=Object.keys(daily.done).length;
+  $('reset-stats').textContent='Reset stats';$('reset-stats').dataset.armed='';openOverlay('stats-screen')}
+function showSettings(){[...$('s-theme').children].forEach(b=>b.classList.toggle('on',b.dataset.v===settings.theme));[...$('s-font').children].forEach(b=>b.classList.toggle('on',b.dataset.v===settings.font));for(let k of ['limit','timer','highlight','autoclear','haptics','smartcomplete'])$('s-'+k).checked=settings[k];openOverlay('settings-screen')}
+function applyTheme(){let t=settings.theme==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'porcelain':'midnight'):settings.theme;document.documentElement.dataset.theme=t;document.documentElement.dataset.font=settings.font}
+
+/* ---------- wiring ---------- */
+buildBoard();
+for(let n=1;n<=9;n++){let b=document.createElement('button');b.innerHTML='<b>'+n+'</b><small></small>';b.setAttribute('aria-label','Enter '+n);b.onclick=()=>enter(n);$('numbers').append(b)}
+$('erase').onclick=()=>enter(0);$('notes').onclick=()=>{notesMode=!notesMode;draw();buzz(5)};$('autonotes').onclick=autoNotes;
+$('hint').onclick=()=>{if(done||paused)return;if(!hints){message('No hints left for this puzzle');return}let i=selected>=0&&!puzzle[selected]&&values[selected]!==solution[selected]?selected:values.findIndex((v,j)=>!puzzle[j]&&v!==solution[j]);if(i<0)return;snapshot();selected=i;values[i]=solution[i];pencils[i].clear();if(settings.autoclear)for(let p of peers(i))pencils[p].delete(solution[i]);hints--;message('Hint used: row '+(Math.floor(i/9)+1)+', column '+(i%9+1)+' is '+solution[i]+'. It must fit its row, column and 3×3 box. '+(hints?hints+' left':'No hints left'));draw();animate(cells[i],'pop');animate(cells[i],'flash');celebrateUnits(i);checkWin()};
+$('undo').onclick=()=>{if(paused||won)return;let h=history.pop();if(!h){message('Nothing to undo');return}values=h.values;pencils=h.pencils.map(x=>new Set(x));mistakes=h.mistakes;hints=h.hints;done=false;message('');draw();if(selected>=0)animate(cells[selected],'pop')};
+$('new').onclick=fresh;$('restart').onclick=()=>{recordAbandon();reset()};$('difficulty').onchange=fresh;
+$('pause').onclick=()=>{if(done)return;paused=true;showPause();store()};$('resume').onclick=resume;
+$('daily-btn').onclick=showDaily;$('daily-pill').onclick=showDaily;$('stats-btn').onclick=showStats;$('settings-btn').onclick=showSettings;
+$('daily-play').onclick=()=>{let t=dayKey();if(gameMode==='daily'&&dailyDate===t&&!won)closeOverlays();else startDaily(daily.done[t]!=null)};
+$('daily-classic').onclick=backToClassic;$('win-new').onclick=fresh;
+$('reset-stats').onclick=e=>{let b=e.currentTarget;if(!b.dataset.armed){b.dataset.armed='1';b.textContent='Tap again to reset';return}stats={};daily={last:'',streak:0,best:0,done:{}};save('sudoku-stats',stats);save('sudoku-daily-log',daily);showStats()};
+document.querySelectorAll('.overlay .close').forEach(b=>b.onclick=closeOverlays);
+document.querySelectorAll('.overlay').forEach(o=>o.onclick=e=>{if(e.target===o&&o.id!=='pause-screen')closeOverlays()});
+for(let [v,name,bg,fg] of THEMES){let b=document.createElement('button');b.className='choice';b.dataset.v=v;b.innerHTML='<span class="sw"></span>';b.firstChild.style.cssText=v==='system'?'background:linear-gradient(135deg,'+bg+' 50%,'+fg+' 50%)':'background:'+bg+';color:'+fg;b.firstChild.textContent=v==='system'?'':'7';b.append(name);b.onclick=()=>{settings.theme=v;save('sudoku-settings',settings);applyTheme();showSettings()};$('s-theme').append(b)}
+for(let [v,name,fam] of FONTS){let b=document.createElement('button');b.className='choice';b.dataset.v=v;b.innerHTML='<span class="sample">123</span>';b.firstChild.style.fontFamily=fam;b.append(name);b.onclick=()=>{settings.font=v;save('sudoku-settings',settings);applyTheme();showSettings()};$('s-font').append(b)}
+for(let k of ['limit','timer','highlight','autoclear','haptics','smartcomplete'])$('s-'+k).onchange=e=>{settings[k]=e.target.checked;save('sudoku-settings',settings);
+  if(k==='limit'&&!settings.limit&&done&&!won){done=false;message('Mistake limit is off. Keep going.')}
+  if(k==='limit'&&settings.limit&&!done&&mistakes>=3){done=true;message('Three mistakes. Undo the last move or start again.',true)}
+  if(k==='haptics'&&settings.haptics)buzz(15);draw()};
+matchMedia('(prefers-color-scheme: light)').addEventListener?.('change',applyTheme);applyTheme();
+
+/* ---------- start ---------- */
+let mode=load('sudoku-mode',{}).mode;
+document.fonts.ready.then(()=>{if(!applyState(load(mode==='daily'?'sudoku-daily':'sudoku-save',null))){gameMode='classic';generate($('difficulty').value);reset()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!done&&solution.length&&!document.body.classList.contains('playing-chess')){paused=true;showPause();store()}});
+setInterval(()=>{if(!done&&!paused&&!overlayOpen()&&solution.length&&!document.body.classList.contains('playing-chess')){seconds++;$('time').textContent=fmt(seconds);store()}},1000);
+})();</script><script src="chess/vendor.js"></script><script src="chess/logic.js"></script><script src="chess/army-models.js"></script><script src="chess/wizard3d.js"></script><script src="chess/ui.js"></script><script src="arcade/hub.js"></script><script src="arcade/legacy-localization.js"></script><script src="arcade/feedback.js"></script></body></html>
+
