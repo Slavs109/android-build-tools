@@ -1,0 +1,99 @@
+{
+  "project": "Slavs109/tiny-kingdom",
+  "branch": "godot-rebuild",
+  "source_commit": "d51779d9bd2db73cd72838d85e2a09be338a2969",
+  "source": "https://github.com/Slavs109/tiny-kingdom/tree/d51779d9bd2db73cd72838d85e2a09be338a2969",
+  "previous_registered_source": "ff3cad77338702ff227c52a930dddc8ae7c9c482",
+  "ownership": "Slavs109 studio project, Codex and Dot assisted changes",
+  "license": "Internal studio reuse only; no external redistribution grant inferred.",
+  "scope": "Immutable canonical references for project-coupled code, tests, configuration and documentation; original preview release workflow copied as non-executable template for internal reuse.",
+  "dependencies": "Godot 4.5.1, Android SDK 35, existing test-only signer, shared security scan pinned 554ad7b.",
+  "verification": "Pending exact build and checksum. Owner explicitly deferred emulator for this preview; production signing remains missing. No production verification or upgrade safety implied.",
+  "files": [
+    {
+      "path": ".github/workflows/godot-check.yml",
+      "git_blob_sha": "b82a6145ffc5722e7cadf9e08f894a9bbff19dad",
+      "status": "modified"
+    },
+    {
+      "path": ".github/workflows/godot-device.yml",
+      "git_blob_sha": "5102414f8c9a9a4da82a14e45b3da13833828e86",
+      "status": "modified"
+    },
+    {
+      "path": ".github/workflows/godot-preview.yml",
+      "git_blob_sha": "ce84b9c7749ea804ed56906963a2b1145ceee511",
+      "status": "added"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "git_blob_sha": "18c5ee3c5c7463224cdea87c73d9f60069f86fe7",
+      "status": "modified"
+    },
+    {
+      "path": "godot/archive.gd",
+      "git_blob_sha": "0ab5420c12c6db4ba29e77793f5ee435fd1e8b2a",
+      "status": "modified"
+    },
+    {
+      "path": "godot/book.gd",
+      "git_blob_sha": "454f30ef7ee0c098f19b77b7352220c4a8b6078f",
+      "status": "modified"
+    },
+    {
+      "path": "godot/campaign.gd",
+      "git_blob_sha": "cded60bb0e27903c65ca6e7251938ef82e074576",
+      "status": "modified"
+    },
+    {
+      "path": "godot/desk.gd",
+      "git_blob_sha": "08b11438b5539163b548b7dfd9f810a0bb22356a",
+      "status": "modified"
+    },
+    {
+      "path": "godot/estate.gd",
+      "git_blob_sha": "95c8563c51ea2eb909a5e70a7db7a8298bd8e76f",
+      "status": "modified"
+    },
+    {
+      "path": "godot/scrolls.gd",
+      "git_blob_sha": "7e367b48f8e501d4900123eb8260c3fee371f813",
+      "status": "modified"
+    },
+    {
+      "path": "godot/tests/battle.gd",
+      "git_blob_sha": "ffdcd7d1ae39f49eeef1fd31a186c0b3a039aed3",
+      "status": "modified"
+    },
+    {
+      "path": "godot/tests/plots.gd",
+      "git_blob_sha": "bb01a98b2c96788e829156de5dfc82371080db61",
+      "status": "added"
+    },
+    {
+      "path": "godot/tests/practice.gd",
+      "git_blob_sha": "e76b23e9210c2b890013f15a97eb9a01625b4ccc",
+      "status": "added"
+    },
+    {
+      "path": "godot/tests/routes.gd",
+      "git_blob_sha": "e11f3fe71d3dc37e642495d2f389074992a18681",
+      "status": "added"
+    },
+    {
+      "path": "godot/town_map.gd",
+      "git_blob_sha": "733ac918858057ad249a41b9b6fc092b98547644",
+      "status": "modified"
+    },
+    {
+      "path": "godot/world.gd",
+      "git_blob_sha": "9c7e8554ba9b684cdabd77dc6ed5fd5241f617ff",
+      "status": "modified"
+    },
+    {
+      "path": "tools/check.sh",
+      "git_blob_sha": "9c82762ccbc0d6cc5ad0a2d5e4a2195c8d9023d5",
+      "status": "modified"
+    }
+  ]
+}
