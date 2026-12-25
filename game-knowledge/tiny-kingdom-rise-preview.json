@@ -8,7 +8,16 @@
   "license": "Internal studio reuse only; no external redistribution grant inferred.",
   "scope": "Immutable canonical references for project-coupled code, tests, configuration and documentation; original preview release workflow copied as non-executable template for internal reuse.",
   "dependencies": "Godot 4.5.1, Android SDK 35, existing test-only signer, shared security scan pinned 554ad7b.",
-  "verification": "Pending exact build and checksum. Owner explicitly deferred emulator for this preview; production signing remains missing. No production verification or upgrade safety implied.",
+  "verification": {
+    "status": "Published verified test-signed prerelease (not production)",
+    "run": 51849529780,
+    "release": "https://github.com/Slavs109/tiny-kingdom/releases/tag/godot-v2.0.10201-preview",
+    "source_commit": "d51779d9bd2db73cd72838d85e2a09be338a2969",
+    "apk": "TinyKingdom-2.0.10201-preview.apk",
+    "bytes": 85219564,
+    "sha256": "99694ec470efc71a12d290f62db7152e77f9a6dbc177753e3a8cd11c4223d57f",
+    "evidence": "Security, Godot headless game tests, Android lint/unit tests, v2/v3 signature verification, manifest and size audit, and download checksum all passed. Owner authorized emulator deferral for new APK; identical game code at 8d0cdc5 passed previous Android 15 QA run 51846513421. Original signing identity unavailable; no production or upgrade-safe claim."
+  },
   "files": [
     {
       "path": ".github/workflows/godot-check.yml",
