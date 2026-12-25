@@ -35,3 +35,7 @@ If direct access to the other assistant is unavailable and its help would materi
 
 ## Mandatory action-first development
 When the user approves or requests a change, implement and commit actual changes to the appropriate authorized development branch instead of merely describing them. Reuse existing resources and shared assets; commit reusable original assets and code to the shared repository as appropriate. Verify commits and report their links and test status. If blocked by permissions, tooling, binary upload limitations or another genuine dependency, explicitly request the smallest concrete user action needed, or provide a ready-to-run Claude/ChatGPT handoff prompt. Never imply that uncommitted work is integrated. Preserve existing branch protections and quality gates. Applies equally to Claude and ChatGPT/Codex.
+
+
+## Mandatory asset factory
+Follow [shared asset factory standard](docs/asset-factory.md) for all game asset production, including provenance, modular reuse, batch transformations, validation and shared contribution. Apply equivalent roles in both providers.
