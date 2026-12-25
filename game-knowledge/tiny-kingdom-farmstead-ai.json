@@ -15,7 +15,10 @@
     "version": "2.0.10031",
     "bytes": 85236226,
     "cert_sha256": "75759c88fe3a0b1e651ddb479acafdfee0375e2472ae8f41280a0177ea031638",
-    "evidence": "Security, Godot headless and 124 touch checks, 27 farm/citizen checks, Android lint/unit, v2/v3 test signing, manifest and size audit, Android 15 wide/compact offline QA including farming, cottage, settler, contextual dialogue, battle and save/reopen passed. Direct release pending exact artifact publication and re-download integrity. Production certificate unavailable."
+    "evidence": "Security, Godot headless and 124 touch checks, 27 farm/citizen checks, Android lint/unit, v2/v3 test signing, manifest and size audit, Android 15 wide/compact offline QA including farming, cottage, settler, contextual dialogue, battle and save/reopen passed. Direct release pending exact artifact publication and re-download integrity. Production certificate unavailable.",
+    "sha256": "bf711d27009e832a23aae9ff5ee239880bd62762b817d81a7a1c6532b0182895",
+    "release_status": "GitHub direct publish attempted in 51862266559; source artifact and exact checksum/size/manifest and certificate verified. Release creation rejected with HTTP 403 Resource not accessible by integration; no direct GitHub release claimed. Exact verified original APK downloaded, checksum validated and made available privately to owner. The Action artifact remains available.",
+    "artifact_url": "https://github.com/Slavs109/tiny-kingdom/actions/runs/51858845642/artifacts/17877417851"
   },
   "files": [
     {
