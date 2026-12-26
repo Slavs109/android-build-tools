@@ -207,3 +207,39 @@ Free-first candidate catalog, not an approved dependency list. Before adoption v
 - [libphonenumber](https://github.com/google/libphonenumber)
 
 Public data sources require separate checks for quotas, attribution, redistribution, freshness and commercial use. Never treat delayed financial data as real-time. Verify solver and geometry licenses before linking. Some tools have paid binaries or hosted tiers; use compatible free source editions only where practical.
+
+## Studio repository expansion
+
+See [review snapshots, priorities, licenses, and project-specific integration pilots](studio-repository-expansion.md).
+
+### Character and art pipeline
+- [Blender](https://github.com/blender/blender) — P1; Desktop authoring.
+- [MPFB2](https://github.com/makehumancommunity/mpfb2) — P1; Blender add-on.
+- [MakeHuman](https://github.com/makehumancommunity/makehuman) — P2; Desktop alternative.
+- [Ucupaint](https://github.com/ucupumar/ucupaint) — P1; Blender add-on.
+- [Ozz Animation](https://github.com/guillaumeblanc/ozz-animation) — P2; C++ animation library / offline tooling.
+- [Rokoko Studio Live for Blender](https://github.com/Rokoko/rokoko-studio-live-blender) — P3; Optional mocap authoring.
+
+### Asset optimization
+- [glTF Validator](https://github.com/KhronosGroup/glTF-Validator) — P1; Offline validation / CI.
+- [glTF Transform](https://github.com/donmccurdy/glTF-Transform) — P1; Offline CLI / SDK.
+- [meshoptimizer](https://github.com/zeux/meshoptimizer) — P1; Offline tool / optional runtime.
+- [KTX Software](https://github.com/KhronosGroup/KTX-Software) — P1; Offline texture tools.
+- [Basis Universal](https://github.com/BinomialLLC/basis_universal) — P2; Texture encoder / optional transcoder.
+- [xatlas](https://github.com/jpcy/xatlas) — P2; Offline C++ UV tool.
+
+### World and gameplay systems
+- [Godot HeightMap terrain](https://github.com/Zylann/godot_heightmap_plugin) — P2; Godot plugin.
+- [LDtk](https://github.com/deepnight/ldtk) — P2; Desktop level editor.
+- [Godot Mod Loader](https://github.com/GodotModding/godot-mod-loader) — P2; Godot plugin.
+- [chess.js](https://github.com/jhlywa/chess.js) — P1; Test oracle / TypeScript library.
+- [Stockfish](https://github.com/official-stockfish/Stockfish) — P2; Desktop test oracle; optional engine.
+
+### Engine and performance engineering
+- [Godot C++ bindings](https://github.com/godotengine/godot-cpp) — P2; GDExtension development.
+- [Godot C++ template](https://github.com/godotengine/godot-cpp-template) — P2; GDExtension template.
+- [Godot benchmarks](https://github.com/godotengine/godot-benchmarks) — P1; Reference benchmark suite.
+- [RenderDoc](https://github.com/baldurk/renderdoc) — P2; Graphics debugger.
+- [Tracy](https://github.com/wolfpld/tracy) — P2; Instrumented frame profiler.
+- [scrcpy](https://github.com/Genymobile/scrcpy) — P1; Android desktop tooling.
+- [Maestro upstream](https://github.com/mobile-dev-inc/Maestro) — P1; Android UI automation.

@@ -617,6 +617,198 @@
       "license": "MIT",
       "version": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
       "android_verified": false
+    },
+    {
+      "id": "blender/blender",
+      "url": "https://github.com/blender/blender",
+      "status": "candidate",
+      "license": "GPL; tool code",
+      "version": "322b32c6356a3eb85a78b3a3d7151f6478610f55",
+      "android_verified": false
+    },
+    {
+      "id": "makehumancommunity/mpfb2",
+      "url": "https://github.com/makehumancommunity/mpfb2",
+      "status": "candidate",
+      "license": "GPL-3.0-or-later code; CC0-1.0 bundled assets",
+      "version": "30c159e4632ce72a6c0c6ec9650987cf432608cc",
+      "android_verified": false
+    },
+    {
+      "id": "makehumancommunity/makehuman",
+      "url": "https://github.com/makehumancommunity/makehuman",
+      "status": "candidate",
+      "license": "AGPL-3.0-or-later code; CC0-1.0 bundled assets",
+      "version": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+      "android_verified": false
+    },
+    {
+      "id": "ucupumar/ucupaint",
+      "url": "https://github.com/ucupumar/ucupaint",
+      "status": "candidate",
+      "license": "GPL-3.0 (GitHub metadata)",
+      "version": "9fa3f9413af446bd3f4cacc2f97438aa0507b2f3",
+      "android_verified": false
+    },
+    {
+      "id": "guillaumeblanc/ozz-animation",
+      "url": "https://github.com/guillaumeblanc/ozz-animation",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+      "android_verified": false
+    },
+    {
+      "id": "Rokoko/rokoko-studio-live-blender",
+      "url": "https://github.com/Rokoko/rokoko-studio-live-blender",
+      "status": "candidate",
+      "license": "LGPL-3.0 (GitHub metadata)",
+      "version": "a0741767d1be631dec889c7bf4e164e64b3cd9b6",
+      "android_verified": false
+    },
+    {
+      "id": "KhronosGroup/glTF-Validator",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "android_verified": false
+    },
+    {
+      "id": "donmccurdy/glTF-Transform",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "c5cfdeb0d57162b4d920104d2e8c203331f2810b",
+      "android_verified": false
+    },
+    {
+      "id": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "67a14bf4845963b35b67f857234ab3baf62260d9",
+      "android_verified": false
+    },
+    {
+      "id": "KhronosGroup/KTX-Software",
+      "url": "https://github.com/KhronosGroup/KTX-Software",
+      "status": "candidate",
+      "license": "Apache-2.0 generally; multiple component licenses",
+      "version": "186a0b4a3a02f4c3606344f83c4e246033799a63",
+      "android_verified": false
+    },
+    {
+      "id": "BinomialLLC/basis_universal",
+      "url": "https://github.com/BinomialLLC/basis_universal",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "c0a6c16fdc2bc1e0c8478d5834fec88af3550e6a",
+      "android_verified": false
+    },
+    {
+      "id": "jpcy/xatlas",
+      "url": "https://github.com/jpcy/xatlas",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "f700c7790aaa030e794b52ba7791a05c085faf0c",
+      "android_verified": false
+    },
+    {
+      "id": "Zylann/godot_heightmap_plugin",
+      "url": "https://github.com/Zylann/godot_heightmap_plugin",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "49887ff956f02263d9013006fa1994d34643a199",
+      "android_verified": false
+    },
+    {
+      "id": "deepnight/ldtk",
+      "url": "https://github.com/deepnight/ldtk",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "2b7b5512f2f88fa281cb6492debbb26ead7838d4",
+      "android_verified": false
+    },
+    {
+      "id": "GodotModding/godot-mod-loader",
+      "url": "https://github.com/GodotModding/godot-mod-loader",
+      "status": "candidate",
+      "license": "CC0-1.0 (GitHub metadata)",
+      "version": "2fbf7b0671aec9e1999617055e40c275214d3ae9",
+      "android_verified": false
+    },
+    {
+      "id": "jhlywa/chess.js",
+      "url": "https://github.com/jhlywa/chess.js",
+      "status": "candidate",
+      "license": "BSD-2-Clause",
+      "version": "d43e6683efeefbd07f8c53e8e7a47c62cf612439",
+      "android_verified": false
+    },
+    {
+      "id": "official-stockfish/Stockfish",
+      "url": "https://github.com/official-stockfish/Stockfish",
+      "status": "candidate",
+      "license": "GPL-3.0",
+      "version": "288d1d9fddece1bad83f05e7415bd9010a7ba8bb",
+      "android_verified": false
+    },
+    {
+      "id": "godotengine/godot-cpp",
+      "url": "https://github.com/godotengine/godot-cpp",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "7d69bf214ce5f4bd2a75ce9047f606bdd536e679",
+      "android_verified": false
+    },
+    {
+      "id": "godotengine/godot-cpp-template",
+      "url": "https://github.com/godotengine/godot-cpp-template",
+      "status": "candidate",
+      "license": "Unlicense (GitHub metadata)",
+      "version": "5d4da5752fd808de7bdaf3860e0a155aede3889d",
+      "android_verified": false
+    },
+    {
+      "id": "godotengine/godot-benchmarks",
+      "url": "https://github.com/godotengine/godot-benchmarks",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "android_verified": false
+    },
+    {
+      "id": "baldurk/renderdoc",
+      "url": "https://github.com/baldurk/renderdoc",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "0fbee98867bedfbbbd3d451ffce58f7d9547fc34",
+      "android_verified": false
+    },
+    {
+      "id": "wolfpld/tracy",
+      "url": "https://github.com/wolfpld/tracy",
+      "status": "candidate",
+      "license": "BSD-3-Clause",
+      "version": "7b9b4c13729688edc45a8a35e33d8f80aef91c60",
+      "android_verified": false
+    },
+    {
+      "id": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "ac19d5fc07d4fa6c14afd90c9f882952f7a5b59b",
+      "android_verified": false
+    },
+    {
+      "id": "mobile-dev-inc/Maestro",
+      "url": "https://github.com/mobile-dev-inc/Maestro",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "0d4114241c437a476bd0ae873bc3d219842cc225",
+      "android_verified": false
     }
   ],
   "modules": [

@@ -132,3 +132,7 @@ Follow [Technical art and game polish standard](docs/technical-art-and-game-poli
 
 ## Motion authoring and studio workflow resources
 Consult [MotionBricks and Claude Code Game Studios](docs/motionbricks-and-claude-game-studios.md) for animation and studio orchestration evaluation. Both are registered candidates, not installed or production-verified dependencies. Preserve shared QA/signing gates, approved game design and current repo structure. For MotionBricks, prefer a desktop motion-baking/retarget workflow until mobile inference is measured; respect evaluation-only sample-data terms. For Claude Code Game Studios, selectively adapt reviewed roles/skills/hooks and maintain a provider-neutral Codex counterpart; do not replace our existing standards wholesale.
+
+
+## Expanded studio repositories and pilot integration
+Consult [Studio repository expansion](docs/studio-repository-expansion.md) and both machine-readable catalogs before implementing new game systems or asset pipelines. Prioritize relevant character/PBR authoring, GLB validation and mobile optimization, standard game-rule test oracles, and device profiling; prefer engine-native/existing solutions before adding runtime libraries. Use the documented project-specific pilots and measured before/after checks. Apply the same workflow to Codex and Claude, preserve original assets, exact license provenance, existing game design and mandatory release gates. Entries are evaluation candidates, not automatic installations or proof of Android compatibility.

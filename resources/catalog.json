@@ -940,6 +940,266 @@
           "status": "candidate"
         }
       ]
+    },
+    {
+      "category": "Studio: Character and art pipeline",
+      "resources": [
+        {
+          "name": "Blender",
+          "url": "https://github.com/blender/blender",
+          "status": "candidate",
+          "license": "GPL; tool code",
+          "priority": "P1",
+          "review_commit": "322b32c6356a3eb85a78b3a3d7151f6478610f55",
+          "scope": "Desktop authoring",
+          "usage": "Model, rig, skin, animate and export original GLB assets; do not ship Blender itself."
+        },
+        {
+          "name": "MPFB2",
+          "url": "https://github.com/makehumancommunity/mpfb2",
+          "status": "candidate",
+          "license": "GPL-3.0-or-later code; CC0-1.0 bundled assets",
+          "priority": "P1",
+          "review_commit": "30c159e4632ce72a6c0c6ec9650987cf432608cc",
+          "scope": "Blender add-on",
+          "usage": "Generate adjustable human bases, clothing, rigs and variations; verify any extra assets separately."
+        },
+        {
+          "name": "MakeHuman",
+          "url": "https://github.com/makehumancommunity/makehuman",
+          "status": "candidate",
+          "license": "AGPL-3.0-or-later code; CC0-1.0 bundled assets",
+          "priority": "P2",
+          "review_commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+          "scope": "Desktop alternative",
+          "usage": "Alternative base-mesh generator; prefer MPFB2 in Blender if compatible; check third-party clothes."
+        },
+        {
+          "name": "Ucupaint",
+          "url": "https://github.com/ucupumar/ucupaint",
+          "status": "candidate",
+          "license": "GPL-3.0 (GitHub metadata)",
+          "priority": "P1",
+          "review_commit": "9fa3f9413af446bd3f4cacc2f97438aa0507b2f3",
+          "scope": "Blender add-on",
+          "usage": "Layer PBR textures and bake surface detail; validate normal/roughness/color-space and atlas seams."
+        },
+        {
+          "name": "Ozz Animation",
+          "url": "https://github.com/guillaumeblanc/ozz-animation",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+          "scope": "C++ animation library / offline tooling",
+          "usage": "Evaluate compression, sampling and skeletal animation benchmarks only if built-in Godot animation is insufficient."
+        },
+        {
+          "name": "Rokoko Studio Live for Blender",
+          "url": "https://github.com/Rokoko/rokoko-studio-live-blender",
+          "status": "candidate",
+          "license": "LGPL-3.0 (GitHub metadata)",
+          "priority": "P3",
+          "review_commit": "a0741767d1be631dec889c7bf4e164e64b3cd9b6",
+          "scope": "Optional mocap authoring",
+          "usage": "Retarget authorized motion capture in Blender; separate app/account/hardware terms and costs; optional only."
+        }
+      ]
+    },
+    {
+      "category": "Studio: Asset optimization",
+      "resources": [
+        {
+          "name": "glTF Validator",
+          "url": "https://github.com/KhronosGroup/glTF-Validator",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P1",
+          "review_commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+          "scope": "Offline validation / CI",
+          "usage": "Validate exported glTF/GLB assets, report errors and review warnings before import."
+        },
+        {
+          "name": "glTF Transform",
+          "url": "https://github.com/donmccurdy/glTF-Transform",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P1",
+          "review_commit": "c5cfdeb0d57162b4d920104d2e8c203331f2810b",
+          "scope": "Offline CLI / SDK",
+          "usage": "Deduplicate, prune, optimize and inspect models; compare before/after animation and material fidelity."
+        },
+        {
+          "name": "meshoptimizer",
+          "url": "https://github.com/zeux/meshoptimizer",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P1",
+          "review_commit": "67a14bf4845963b35b67f857234ab3baf62260d9",
+          "scope": "Offline tool / optional runtime",
+          "usage": "Evaluate simplification, LODs and vertex/index optimization; require skinning/visual checks and mobile decoding support."
+        },
+        {
+          "name": "KTX Software",
+          "url": "https://github.com/KhronosGroup/KTX-Software",
+          "status": "candidate",
+          "license": "Apache-2.0 generally; multiple component licenses",
+          "priority": "P1",
+          "review_commit": "186a0b4a3a02f4c3606344f83c4e246033799a63",
+          "scope": "Offline texture tools",
+          "usage": "Evaluate KTX2 texture encoding; verify imported formats, mipmaps, alpha and normal map fidelity."
+        },
+        {
+          "name": "Basis Universal",
+          "url": "https://github.com/BinomialLLC/basis_universal",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "c0a6c16fdc2bc1e0c8478d5834fec88af3550e6a",
+          "scope": "Texture encoder / optional transcoder",
+          "usage": "Alternative texture codec; check GPU/device support and avoid redundant compression with Godot imports."
+        },
+        {
+          "name": "xatlas",
+          "url": "https://github.com/jpcy/xatlas",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "f700c7790aaa030e794b52ba7791a05c085faf0c",
+          "scope": "Offline C++ UV tool",
+          "usage": "Automatic UV charts for baked textures and lightmaps; inspect seams and texel density."
+        }
+      ]
+    },
+    {
+      "category": "Studio: World and gameplay systems",
+      "resources": [
+        {
+          "name": "Godot HeightMap terrain",
+          "url": "https://github.com/Zylann/godot_heightmap_plugin",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "49887ff956f02263d9013006fa1994d34643a199",
+          "scope": "Godot plugin",
+          "usage": "Compare with existing Terrain3D and native terrain; do not install two terrain stacks without justification."
+        },
+        {
+          "name": "LDtk",
+          "url": "https://github.com/deepnight/ldtk",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "2b7b5512f2f88fa281cb6492debbb26ead7838d4",
+          "scope": "Desktop level editor",
+          "usage": "Author 2D maps and collision/entity data for Puzzle Arcade or 2D projects; validate import and coordinate units."
+        },
+        {
+          "name": "Godot Mod Loader",
+          "url": "https://github.com/GodotModding/godot-mod-loader",
+          "status": "candidate",
+          "license": "CC0-1.0 (GitHub metadata)",
+          "priority": "P2",
+          "review_commit": "2fbf7b0671aec9e1999617055e40c275214d3ae9",
+          "scope": "Godot plugin",
+          "usage": "Evaluate for approved sandbox mod support; prefer validated data packs, no arbitrary untrusted script execution by default."
+        },
+        {
+          "name": "chess.js",
+          "url": "https://github.com/jhlywa/chess.js",
+          "status": "candidate",
+          "license": "BSD-2-Clause",
+          "priority": "P1",
+          "review_commit": "d43e6683efeefbd07f8c53e8e7a47c62cf612439",
+          "scope": "Test oracle / TypeScript library",
+          "usage": "Cross-check standard chess moves, legality, draws and checkmates; custom wizard powers need separate tests."
+        },
+        {
+          "name": "Stockfish",
+          "url": "https://github.com/official-stockfish/Stockfish",
+          "status": "candidate",
+          "license": "GPL-3.0",
+          "priority": "P2",
+          "review_commit": "288d1d9fddece1bad83f05e7415bd9010a7ba8bb",
+          "scope": "Desktop test oracle; optional engine",
+          "usage": "Benchmark standard chess AI and legal positions offline; review GPL obligations before APK redistribution and engine/network data terms."
+        }
+      ]
+    },
+    {
+      "category": "Studio: Engine and performance engineering",
+      "resources": [
+        {
+          "name": "Godot C++ bindings",
+          "url": "https://github.com/godotengine/godot-cpp",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "7d69bf214ce5f4bd2a75ce9047f606bdd536e679",
+          "scope": "GDExtension development",
+          "usage": "Use only when profiler proves need for native code; match Godot version and Android ABI; provide GDScript fallback where appropriate."
+        },
+        {
+          "name": "Godot C++ template",
+          "url": "https://github.com/godotengine/godot-cpp-template",
+          "status": "candidate",
+          "license": "Unlicense (GitHub metadata)",
+          "priority": "P2",
+          "review_commit": "5d4da5752fd808de7bdaf3860e0a155aede3889d",
+          "scope": "GDExtension template",
+          "usage": "Start minimal compatible isolated extension experiments; do not overwrite existing game architecture."
+        },
+        {
+          "name": "Godot benchmarks",
+          "url": "https://github.com/godotengine/godot-benchmarks",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P1",
+          "review_commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+          "scope": "Reference benchmark suite",
+          "usage": "Use relevant engine benchmarks plus project-specific device tests; desktop scores are not Android evidence."
+        },
+        {
+          "name": "RenderDoc",
+          "url": "https://github.com/baldurk/renderdoc",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "0fbee98867bedfbbbd3d451ffce58f7d9547fc34",
+          "scope": "Graphics debugger",
+          "usage": "Inspect frames, overdraw, draw calls, textures and shaders on supported host/API/device paths."
+        },
+        {
+          "name": "Tracy",
+          "url": "https://github.com/wolfpld/tracy",
+          "status": "candidate",
+          "license": "BSD-3-Clause",
+          "priority": "P2",
+          "review_commit": "7b9b4c13729688edc45a8a35e33d8f80aef91c60",
+          "scope": "Instrumented frame profiler",
+          "usage": "Measure CPU/GPU frame costs in supported profiling builds; no unnecessary release instrumentation."
+        },
+        {
+          "name": "scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P1",
+          "review_commit": "ac19d5fc07d4fa6c14afd90c9f882952f7a5b59b",
+          "scope": "Android desktop tooling",
+          "usage": "Capture/review physical Android device gameplay, input and orientation; preserve emulator/Maestro gate."
+        },
+        {
+          "name": "Maestro upstream",
+          "url": "https://github.com/mobile-dev-inc/Maestro",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P1",
+          "review_commit": "0d4114241c437a476bd0ae873bc3d219842cc225",
+          "scope": "Android UI automation",
+          "usage": "Official repository for existing mandatory Maestro gate; evaluate pinned versions and game-specific touch smoke/regression flows."
+        }
+      ]
     }
   ]
 }
