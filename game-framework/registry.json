@@ -601,6 +601,14 @@
       "license": null,
       "version": null,
       "android_verified": false
+    },
+    {
+      "id": "Slavs109/Sprite-studio:citizen-library-v2",
+      "url": "https://github.com/Slavs109/Sprite-studio/tree/7de9ce2078f1636b03102495f9079fac9a94ce7f/assets/3d/v2",
+      "status": "candidate",
+      "license": "Original project-owned art; CC0 generated model assets; internal code",
+      "version": "7de9ce2078f1636b03102495f9079fac9a94ce7f",
+      "android_verified": false
     }
   ],
   "modules": [
