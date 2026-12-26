@@ -603,6 +603,11 @@
           "name": "SoLoud",
           "url": "https://github.com/jarikomppa/soloud",
           "status": "candidate"
+        },
+        {
+          "name": "NVIDIA MotionBricks",
+          "url": "https://github.com/NVlabs/motionbricks",
+          "status": "candidate"
         }
       ]
     },
@@ -862,6 +867,11 @@
         {
           "name": "Renovate",
           "url": "https://github.com/renovatebot/renovate",
+          "status": "candidate"
+        },
+        {
+          "name": "Claude Code Game Studios",
+          "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
           "status": "candidate"
         }
       ]

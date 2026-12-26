@@ -601,6 +601,22 @@
       "license": null,
       "version": null,
       "android_verified": false
+    },
+    {
+      "id": "NVlabs/motionbricks",
+      "url": "https://github.com/NVlabs/motionbricks",
+      "status": "candidate",
+      "license": "Apache-2.0 code; NVIDIA Open Model Agreement weights; CC-BY-4.0 docs; sample data evaluation-only",
+      "version": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+      "android_verified": false
+    },
+    {
+      "id": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+      "android_verified": false
     }
   ],
   "modules": [

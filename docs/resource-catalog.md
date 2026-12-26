@@ -121,6 +121,7 @@ Free-first candidate catalog, not an approved dependency list. Before adoption v
 - [Aseprite file specification](https://github.com/aseprite/aseprite/blob/main/docs/ase-file-specs.md)
 
 ## Art audio and animation
+- [NVIDIA MotionBricks](https://github.com/NVlabs/motionbricks) — pose-conditioned humanoid motion and reusable interaction primitives; desktop authoring candidate; [integration and license review](motionbricks-and-claude-game-studios.md).
 - [OpenToonz](https://opentoonz.github.io/e/)
 - [Synfig](https://www.synfig.org/)
 - [Pencil2D](https://www.pencil2d.org/)
@@ -177,6 +178,7 @@ Free-first candidate catalog, not an approved dependency list. Before adoption v
 - [Data.gov](https://data.gov/)
 
 ## Build and developer automation
+- [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — MIT project template, role-specific agent workflows and QA/production gates; [cross-provider adaptation](motionbricks-and-claude-game-studios.md).
 - [actionlint](https://github.com/rhysd/actionlint)
 - [ShellCheck](https://www.shellcheck.net/)
 - [pre-commit](https://pre-commit.com/)
