@@ -39,3 +39,6 @@ When the user approves or requests a change, implement and commit actual changes
 
 ## Mandatory asset factory
 Follow [shared asset factory standard](docs/asset-factory.md) for all game asset production, including provenance, modular reuse, batch transformations, validation and shared contribution. Apply equivalent roles in both providers.
+
+## Mandatory technical art and game polish
+Follow [Technical art and game polish standard](docs/technical-art-and-game-polish.md) and [review template](templates/TECHNICAL_ART_REVIEW.md) for all games and meaningful updates. Audit actual current implementations and approved art, prioritize high-impact techniques (PBR only for applicable 3D assets, animation/feedback/lighting/particles where useful), select by player benefit versus mobile cost, provide fallbacks, and implement and benchmark a coherent batch. Preserve accessibility, save data, game rules, offline behavior and renderer/device compatibility. Require real gameplay visual comparisons and existing Android quality gates; contribute reusable source and assets to the studio. Claude and Codex use identical criteria and evidence; no indiscriminate effects or claims of unrun tests.
