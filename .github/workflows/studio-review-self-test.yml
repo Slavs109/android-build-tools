@@ -1,0 +1,26 @@
+name: Studio review self-test
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/studio-ci-review.py', 'scripts/build-review-evidence.py', 'tests/test_studio_ci_review.py', '.github/workflows/studio-build-review.yml', '.github/workflows/studio-review-self-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p 'test*review*.py' -v
+  review:
+    needs: tests
+    if: ${{ always() && !cancelled() }}
+    uses: ./.github/workflows/studio-build-review.yml
+    with:
+      source-results: '{"tests":"${{ needs.tests.result }}"}'
+      kind: test
+      authorized-branch: main
+      allow-hosted-ai: false

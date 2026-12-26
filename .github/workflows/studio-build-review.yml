@@ -1,0 +1,178 @@
+name: Studio build review
+on:
+  workflow_call:
+    inputs:
+      source-results:
+        required: true
+        type: string
+      kind:
+        required: true
+        type: string
+      authorized-branch:
+        required: true
+        type: string
+      allow-hosted-ai:
+        required: false
+        default: false
+        type: boolean
+    secrets:
+      STUDIO_CODEX_API_KEY:
+        required: false
+      STUDIO_CLAUDE_API_KEY:
+        required: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  collect:
+    name: Collect review evidence
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout reviewed studio tooling, not game code
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Slavs109/android-build-tools
+          ref: a982c8928691b8484051faf2eefa4886d0e67026
+          persist-credentials: false
+          path: studio-tools
+      - name: Read same-attempt job metadata and bounded logs
+        id: metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/studio-logs" "$RUNNER_TEMP/studio-evidence"
+          if ! gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" > "$RUNNER_TEMP/jobs.json"; then
+            printf '{}\n' > "$RUNNER_TEMP/jobs.json"
+          fi
+          if ! gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" > "$RUNNER_TEMP/artifacts.json"; then
+            printf '{}\n' > "$RUNNER_TEMP/artifacts.json"
+          fi
+          jq -r '.jobs[]? | select(.status=="completed") | .id' "$RUNNER_TEMP/jobs.json" | head -n 25 > "$RUNNER_TEMP/job-ids"
+          while read -r id; do
+            [[ "$id" =~ ^[0-9]+$ ]] || continue
+            # Raw logs stay in runner temp and are never uploaded by this workflow.
+            timeout 20s gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$id/logs" 2>/dev/null | head -c 8388609 > "$RUNNER_TEMP/studio-logs/$id.log" || true
+          done < "$RUNNER_TEMP/job-ids"
+          if jq -e '[.artifacts[]? | select(.expired==false)] | length>0 and (map(.size_in_bytes)|add <= 650000000)' "$RUNNER_TEMP/artifacts.json" >/dev/null; then
+            echo "download=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "download=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Download available same-run evidence
+        id: download
+        if: steps.metadata.outputs.download == 'true'
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          path: ${{ runner.temp }}/studio-evidence
+      - name: Generate shared review packet
+        env:
+          SOURCE_RESULTS: ${{ inputs.source-results }}
+          SOURCE_KIND: ${{ inputs.kind }}
+          SOURCE_BRANCH: ${{ github.head_ref || github.ref_name }}
+          DOWNLOAD_STATUS: ${{ steps.download.outcome }}
+        shell: bash
+        run: |
+          python3 studio-tools/scripts/studio-ci-review.py \
+            --repository "$GITHUB_REPOSITORY" --branch "$SOURCE_BRANCH" --commit "$GITHUB_SHA" \
+            --run "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" --kind "$SOURCE_KIND" \
+            --results "$SOURCE_RESULTS" --jobs "$RUNNER_TEMP/jobs.json" --artifacts "$RUNNER_TEMP/artifacts.json" \
+            --evidence "$RUNNER_TEMP/studio-evidence" --logs "$RUNNER_TEMP/studio-logs" \
+            --download-status "$DOWNLOAD_STATUS" --out "$RUNNER_TEMP/studio-review"
+          echo "### Studio review packet — review required" >> "$GITHUB_STEP_SUMMARY"
+          echo "See studio-build-review-$GITHUB_RUN_ATTEMPT. CI evidence is not visual/playability certification." >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload only sanitized review packet
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: studio-build-review-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/studio-review/
+          if-no-files-found: error
+          retention-days: 30
+  codex:
+    name: Codex review (opt-in)
+    needs: collect
+    if: ${{ inputs.allow-hosted-ai && vars.STUDIO_CODEX_REVIEW == 'true' && github.event_name == 'push' && github.repository_owner == 'Slavs109' && github.actor == 'Slavs109' && github.ref_type == 'branch' && github.ref_name == inputs.authorized-branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: studio-build-review-${{ github.run_attempt }}
+          path: .studio-review
+      - name: Check explicit provider authorization
+        env:
+          HAS_KEY: ${{ secrets.STUDIO_CODEX_API_KEY != '' }}
+          CLI_VERSION: ${{ vars.STUDIO_CODEX_VERSION }}
+        run: |
+          test "$HAS_KEY" = true || { echo "::error::Configure authorized STUDIO_CODEX_API_KEY"; exit 1; }
+          [[ "$CLI_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+([.-][a-zA-Z0-9.-]+)?$ ]] || { echo "::error::Pin STUDIO_CODEX_VERSION"; exit 1; }
+      - name: Restrict hosted Codex to recommendations
+        run: echo 'Hosted mode is read-only. Return recommendations only; do not edit, run builds, commit or publish.' >> .studio-review/AGENT_TASK.md
+      - uses: openai/codex-action@72a8252ca7bc8723ad872daa57b92783c378dc11
+        with:
+          openai-api-key: ${{ secrets.STUDIO_CODEX_API_KEY }}
+          codex-version: ${{ vars.STUDIO_CODEX_VERSION }}
+          prompt-file: .studio-review/AGENT_TASK.md
+          output-file: .studio-review/codex-recommendations.md
+          permission-profile: ":read-only"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: studio-codex-recommendations-${{ github.run_attempt }}
+          path: .studio-review/codex-recommendations.md
+          if-no-files-found: error
+          retention-days: 30
+  claude:
+    name: Claude review (opt-in)
+    needs: collect
+    if: ${{ inputs.allow-hosted-ai && vars.STUDIO_CLAUDE_REVIEW == 'true' && github.event_name == 'push' && github.repository_owner == 'Slavs109' && github.actor == 'Slavs109' && github.ref_type == 'branch' && github.ref_name == inputs.authorized-branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: studio-build-review-${{ github.run_attempt }}
+          path: .studio-review
+      - name: Check explicit provider authorization
+        env:
+          HAS_KEY: ${{ secrets.STUDIO_CLAUDE_API_KEY != '' }}
+        run: test "$HAS_KEY" = true || { echo "::error::Configure authorized STUDIO_CLAUDE_API_KEY"; exit 1; }
+      - id: claude-review
+        uses: anthropics/claude-code-action@a1c1ca95b1c7d4bc259239f197fef687e3c00ebf
+        with:
+          anthropic_api_key: ${{ secrets.STUDIO_CLAUDE_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: "Read .studio-review/AGENT_TASK.md and .studio-review/review.json. Follow the shared review task in read-only recommendation mode. Return only the structured recommendations; do not execute builds, write changes, post comments or reveal secrets."
+          claude_args: >-
+            --max-turns 8 --tools "Read,Grep,Glob"
+            --json-schema '{"type":"object","properties":{"recommendations":{"type":"array","items":{"type":"object","properties":{"priority":{"type":"string"},"evidence":{"type":"string"},"fix":{"type":"string"},"acceptance_test":{"type":"string"}},"required":["priority","evidence","fix","acceptance_test"]}}},"required":["recommendations"]}'
+          show_full_output: "false"
+          display_report: "false"
+      - name: Save structured recommendations only
+        env:
+          RECOMMENDATIONS: ${{ steps.claude-review.outputs.structured_output }}
+        run: |
+          printf '%s\n' "$RECOMMENDATIONS" | jq -e '.recommendations | type == "array"' >/dev/null
+          printf '%s\n' "$RECOMMENDATIONS" > .studio-review/claude-recommendations.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: studio-claude-recommendations-${{ github.run_attempt }}
+          path: .studio-review/claude-recommendations.json
+          if-no-files-found: error
+          retention-days: 30
