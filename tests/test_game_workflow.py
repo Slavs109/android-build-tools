@@ -1,4 +1,4 @@
-import contextlib, importlib.util, io, tempfile, unittest
+import contextlib, importlib.util, io, json, tempfile, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,6 +14,11 @@ class GameWorkflowTest(unittest.TestCase):
         self.root = Path(tmp.name)
         (self.root / "e.md").write_text("evidence")
         self.run_cli("init")
+        weights = {"graphics_art": 20, "gameplay_fun": 20, "animation": 15, "performance": 10,
+                   "ui_ux": 10, "content_replay": 10, "stability": 10, "audio": 5}
+        (self.root / "scorecard.json").write_text(json.dumps({
+            "build_sha256": "abc", "builder": "a", "reviewer": "b", "human_playtest": "notes", "defects": [],
+            "categories": {k: {"points": v, "reason": "r", "evidence": ["e.md"]} for k, v in weights.items()}}))
 
     def run_cli(self, *args):
         with contextlib.redirect_stdout(io.StringIO()):
@@ -21,7 +26,7 @@ class GameWorkflowTest(unittest.TestCase):
 
     def complete(self, stage):
         for key in stage["evidence"]:
-            self.run_cli("evidence", key, "e.md")
+            self.run_cli("evidence", key, "scorecard.json" if key == "scorecard" else "e.md")
         for key, minimum in stage.get("scores", {}).items():
             self.run_cli("score", key, str(minimum))
         if stage.get("owner_approval"):
@@ -33,6 +38,19 @@ class GameWorkflowTest(unittest.TestCase):
         for stage in gw.stages():
             self.assertEqual(self.complete(stage), 0, stage["id"])
         self.assertEqual(self.run_cli("require", "release"), 0)
+
+    def test_new_games_ask_the_owner_once_and_old_games_keep_theirs(self):
+        self.assertEqual([s["id"] for s in gw.stages(2) if s.get("owner_approval")], ["concept"])
+        self.assertEqual(len([s for s in gw.stages(1) if s.get("owner_approval")]), 4)
+
+    def test_bad_scorecard_blocks_release(self):
+        for stage in gw.stages():
+            if stage["id"] == "release":
+                break
+            self.complete(stage)
+        self.assertEqual(self.complete(dict(stage, evidence={"passport": "", "notes": ""})), 1)
+        self.run_cli("evidence", "scorecard", "e.md")
+        self.assertEqual(self.run_cli("pass"), 1)
 
     def test_blocked_without_evidence_or_approval(self):
         self.assertEqual(self.run_cli("pass"), 1)

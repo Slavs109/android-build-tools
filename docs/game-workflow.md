@@ -5,11 +5,13 @@ The single ordered path for making a game. Other studio documents say how to do 
 | Stage | Exit question | Owner approves |
 | --- | --- | --- |
 | concept | Is this worth making, and what will it not include? | yes |
-| prototype | Is the core loop fun with plain shapes? | yes |
-| vertical-slice | Does one short section look, sound and feel finished? | yes |
+| prototype | Is the core loop fun with plain shapes? | no |
+| vertical-slice | Does one short section look, sound and feel finished? | no |
 | production | Is every agreed feature built to the slice's standard and tested? | no |
 | polish | Does a new player find anything unfinished? | no |
-| release | Is the published APK exactly the tested one? | yes |
+| release | Is the published APK exactly the tested one, scoring 90 or more? | no |
+
+The owner approves the design once. Captures and playable builds are still sent at the prototype and slice so the owner can redirect, but work does not wait. A person's playtest is used when available; when it is not, record "not available" in the playtest file. Games whose state file says `"version": 1` keep the earlier four approvals.
 
 Exact evidence and score minimums are in [GAME_WORKFLOW.json](../templates/GAME_WORKFLOW.json).
 
@@ -20,7 +22,7 @@ Exact evidence and score minimums are in [GAME_WORKFLOW.json](../templates/GAME_
 - Cut features before lowering the bar.
 - Scores are a reviewer's judgment against the reference targets, not measurements. Each needs its reason in the review file. The builder should not score its own work; if no independent reviewer exists, say so there.
 - A person judges fun. Bots and tests find crashes and balance faults.
-- Between approvals, work continues without asking.
+- After design approval, work continues without asking.
 - A changed design, art style or core mechanic reopens that stage and all later ones.
 
 ## Commands

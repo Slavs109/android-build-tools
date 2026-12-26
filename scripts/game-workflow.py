@@ -5,6 +5,7 @@ State is kept in game-workflow.json in the game repository. The tool checks that
 evidence is present and complete. It cannot judge it or prove who approved it.
 """
 import argparse
+import importlib.util
 import json
 import subprocess
 import sys
@@ -14,8 +15,25 @@ STATE = "game-workflow.json"
 DEFINITION = Path(__file__).resolve().parent.parent / "templates" / "GAME_WORKFLOW.json"
 
 
-def stages():
-    return json.loads(DEFINITION.read_text())["stages"]
+def stages(version=2):
+    """Version 2 asks the owner once, at design approval. Version 1 games keep their four approvals."""
+    found = json.loads(DEFINITION.read_text())["stages"]
+    if version >= 2:
+        for stage in found:
+            stage["owner_approval"] = stage["id"] == "concept"
+            if stage["id"] == "release":
+                stage["evidence"]["scorecard"] = "scorecard.json that passes studio/score.py"
+    return found
+
+
+def scorecard_problems(root, path):
+    spec = importlib.util.spec_from_file_location("score", DEFINITION.parent.parent / "studio/score.py")
+    score = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(score)
+    try:
+        return score.problems(json.loads((root / path).read_text()), root)[1]
+    except (ValueError, AttributeError, TypeError):
+        return ["not a valid scorecard"]
 
 
 def load(root):
@@ -49,6 +67,8 @@ def problems(root, stage, record):
         error = evidence_error(root, evidence[key])
         if error:
             found.append(f"evidence '{key}' {error}: {evidence[key]}")
+        elif key == "scorecard":
+            found += [f"scorecard: {p}" for p in scorecard_problems(root, evidence[key])]
     scores = record.get("scores", {})
     for key, minimum in stage.get("scores", {}).items():
         if key not in scores:
@@ -61,7 +81,7 @@ def problems(root, stage, record):
 
 
 def current(state):
-    for stage in stages():
+    for stage in stages(state.get("version", 1)):
         if not state["stages"].get(stage["id"], {}).get("passed_commit"):
             return stage
     return None
@@ -99,7 +119,7 @@ def main(argv=None):
     if args.command == "init":
         if (root / STATE).exists():
             sys.exit(f"{STATE} already exists; not overwriting")
-        save(root, {"version": 1, "stages": {}})
+        save(root, {"version": 2, "stages": {}})
         print(f"created {STATE}")
         return 0
 
@@ -108,7 +128,7 @@ def main(argv=None):
 
     if args.command == "status":
         now = current(state)
-        for stage in stages():
+        for stage in stages(state.get("version", 1)):
             done = state["stages"].get(stage["id"], {}).get("passed_commit")
             mark = "passed" if done else ("CURRENT" if now and stage["id"] == now["id"] else "locked")
             print(f"{mark:8} {stage['id']}: {stage['goal']}")

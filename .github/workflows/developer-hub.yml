@@ -17,3 +17,10 @@ jobs:
         with:
           name: developer-hub
           path: hub/
+      - run: python3 studio/dashboard.py --status hub/status.json --out hub
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-dashboard
+          path: hub/
+      - name: Fail when a project's latest workflow failed
+        run: python3 -c 'import json,sys; bad=[r["name"] for r in json.load(open("hub/status.json")) if r["build"]=="failure"]; print("\n".join(bad)); sys.exit(1 if bad else 0)'
