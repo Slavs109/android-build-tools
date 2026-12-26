@@ -25,10 +25,15 @@ static func load_data(path: String, fallback: Dictionary) -> Dictionary:
 static func _read(path: String) -> Variant:
 	if not FileAccess.file_exists(path):
 		return null
-	var outer: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	var outer: Variant = _parse(FileAccess.get_file_as_string(path))
 	if not outer is Dictionary or not outer.get("payload") is String:
 		return null
 	if outer.payload.sha256_text() != outer.get("sha256"):
 		return null
-	var data: Variant = JSON.parse_string(outer.payload)
+	var data: Variant = _parse(outer.payload)
 	return data if data is Dictionary else null
+
+## JSON.parse_string logs an engine error on damaged text; a damaged save is an expected case here.
+static func _parse(text: String) -> Variant:
+	var json := JSON.new()
+	return json.data if json.parse(text) == OK else null
