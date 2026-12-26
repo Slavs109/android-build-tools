@@ -1,0 +1,19 @@
+{
+  "repository": "",
+  "commit": "",
+  "evidence": "",
+  "device": "",
+  "engine": "",
+  "build_variant": "",
+  "graphics_profile": "",
+  "scenario": "",
+  "scene_seed": "",
+  "measurement_method": "",
+  "metrics": {
+    "apk_bytes": null,
+    "startup_ms": null,
+    "p95_frame_ms": null,
+    "peak_ram_mib": null,
+    "fps": null
+  }
+}

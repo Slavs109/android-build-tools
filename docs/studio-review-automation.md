@@ -17,3 +17,6 @@ The deterministic packet generator is tested against missing artifacts, failed s
 
 ## Rollout evidence
 See [rollout state](../studio-runtime/rollout-state.json) for verified caller commits, test run links by ID and existing repair tickets. Shared CI self-test and Pocket Pet actual static test/review both succeeded. The deterministic review runs after all original jobs (which can include existing publication jobs); it is not a newly enforced visual/AI pre-publication gate. During agent-driven release preparation, do not publish before completing the existing required actual visual and release review. Existing signing, testing and release logic was not modified. Hosted providers were skipped because authorization was not enabled in test runs.
+
+## Next maturity layer
+Use [quality maturity tools](studio-quality-maturity.md) in agent-driven review and release preparation. The passport validator, golden measurement comparison and defect fingerprint are shared between providers. Legacy publication workflow migration is not complete or implied.
