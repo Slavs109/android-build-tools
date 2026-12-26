@@ -27,6 +27,9 @@ Follow [review stages](docs/review-pipeline.md) and define acceptance criteria u
 ## Project continuity and quality gates
 Maintain PROJECT_STATE.md using templates/PROJECT_STATE.md. Follow docs/quality-gates.md; use isolated branches, regression coverage and verified evidence. Configure the reusable security-scan.yml as a required caller job before production release. Developer Hub snapshots are available as workflow artifacts; latest workflow status is not a percentage of feature completion.
 
+## Game workflow (follow first)
+Make, continue, overhaul and release every game through [the game workflow](docs/game-workflow.md), using the `make-game` skill and `scripts/game-workflow.py`. Its stage order and owner approvals override conflicting text below, including instructions to proceed without further approval.
+
 ## Game development
 Follow docs/free-game-tools.md and templates/GAME_DESIGN.md. Maintain an asset manifest using templates/GAME_ASSETS.csv. Default to free local tooling and Godot when appropriate; do not introduce mandatory paid services. Verify asset licenses and game-specific tests before release.
 
