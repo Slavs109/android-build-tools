@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "policy": "Only listed branches are authorized for automated review rollout. No force updates, auto-merge or unverified releases. Review each run attempt; use prior equivalent release as baseline. For stable main branches prefer isolated repair branches for code fixes. Existing release gates remain mandatory.",
+  "targets": [
+    {
+      "repository": "Slavs109/tiny-kingdom",
+      "branch": "godot-rebuild",
+      "workflows": {
+        "godot-check.yml": "android",
+        "godot-device.yml": "android",
+        "godot-preview.yml": "android"
+      }
+    },
+    {
+      "repository": "Slavs109/wizard-chess-shattered-kingdoms",
+      "branch": "android-preview-shared-pipeline",
+      "workflows": {
+        "android.yml": "android",
+        "godot-tests.yml": "test"
+      }
+    },
+    {
+      "repository": "Slavs109/Sodoku",
+      "branch": "puzzle-arcade",
+      "workflows": {
+        "build-apk.yml": "android"
+      }
+    },
+    {
+      "repository": "Slavs109/Mordoku",
+      "branch": "main",
+      "workflows": {
+        "android-apk.yml": "android",
+        "test.yml": "test"
+      }
+    },
+    {
+      "repository": "Slavs109/Mordoku",
+      "branch": "mordoku-2.0",
+      "workflows": {
+        "android.yml": "android",
+        "ci.yml": "test"
+      }
+    },
+    {
+      "repository": "Slavs109/little-blacksmith",
+      "branch": "main",
+      "workflows": {
+        "android-preview.yml": "android",
+        "game-tests.yml": "test"
+      }
+    },
+    {
+      "repository": "Slavs109/little-blacksmith",
+      "branch": "cursor/crownfall-kingdom-builder-9507",
+      "workflows": {
+        "android.yml": "android"
+      }
+    },
+    {
+      "repository": "Slavs109/poke-pet",
+      "branch": "main",
+      "workflows": {
+        "web-check.yml": "web"
+      }
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "branch": "main",
+      "workflows": {
+        "desktop-ci.yml": "asset",
+        "rigs.yml": "android"
+      }
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "branch": "peasant-motion-demo",
+      "workflows": {
+        "desktop-ci.yml": "asset",
+        "peasant-motion.yml": "android"
+      }
+    }
+  ],
+  "monitor_only": [
+    {
+      "repository": "Slavs109/tiny-kingdom",
+      "branch": "main"
+    },
+    {
+      "repository": "Slavs109/Sodoku",
+      "branch": "main"
+    },
+    {
+      "repository": "Slavs109/wizard-chess-shattered-kingdoms",
+      "branch": "main"
+    }
+  ],
+  "providers": {
+    "codex": {
+      "adapter": ".codex/agents",
+      "opt_in_variable": "STUDIO_CODEX_REVIEW",
+      "secret": "STUDIO_CODEX_API_KEY"
+    },
+    "claude": {
+      "adapter": ".claude/agents",
+      "opt_in_variable": "STUDIO_CLAUDE_REVIEW",
+      "secret": "STUDIO_CLAUDE_API_KEY"
+    }
+  }
+}

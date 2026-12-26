@@ -61,3 +61,6 @@ Optional: pass `--baseline /path/to/previous-artifacts --baseline-run-url https:
 
 ## Status
 Portable agent files, evidence helper, test and catalog are shared implementation artifacts; upstream tools are evaluation candidates. No new provider installation, external model authorization, game build test, emulator execution or APK release is claimed by this standards change.
+
+## Operational deployment
+See [studio review automation](studio-review-automation.md) for CI and scheduled review, branch registry, and explicitly opt-in provider jobs.
