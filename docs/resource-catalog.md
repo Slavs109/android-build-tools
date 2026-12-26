@@ -243,3 +243,23 @@ See [review snapshots, priorities, licenses, and project-specific integration pi
 - [Tracy](https://github.com/wolfpld/tracy) — P2; Instrumented frame profiler.
 - [scrcpy](https://github.com/Genymobile/scrcpy) — P1; Android desktop tooling.
 - [Maestro upstream](https://github.com/mobile-dev-inc/Maestro) — P1; Android UI automation.
+
+## Studio build review and continuous improvement
+
+See [build review pipeline and tool selection](build-review-and-improvement.md).
+
+- [PR-Agent](https://github.com/The-PR-Agent/pr-agent) — P1; AI PR diff reviewer; use reviewed local/existing model configuration, sanitize code, verify model costs and provider data terms. Suggestions require validation, never auto-merge.
+- [Reviewdog](https://github.com/reviewdog/reviewdog) — P1; Attach lint and static-analysis findings to changed lines; keep standard reports and enforce real failing gates.
+- [Danger JS](https://github.com/danger/danger-js) — P2; Deterministic PR checks: changelog, test evidence, size reports and required files; no autonomous AI.
+- [Semgrep](https://github.com/semgrep/semgrep) — P1; Source pattern analysis for supported languages; verify LGPL core and separate rules or hosted service terms.
+- [Mobile MCP](https://github.com/mobile-next/mobile-mcp) — P1; Agent-driven test-device launch, screenshot, inspection and input; only isolated emulator/test device, review permissions and sanitize data.
+- [Appium](https://github.com/appium/appium) — P2; Cross-platform device automation; use only if additional coverage beyond Maestro is needed; custom game canvases may require coordinate/image checks.
+- [Airtest](https://github.com/AirtestProject/Airtest) — P1; Screenshot-based game UI automation for rendered canvases; use reproducible visual anchors and actual gameplay assertions.
+- [pixelmatch](https://github.com/mapbox/pixelmatch) — P1; Offline pixel diffs against approved equivalent captures; mask dynamic regions, require human/agent visual interpretation.
+- [Paparazzi](https://github.com/cashapp/paparazzi) — P2; Android JVM screenshot tests for compatible native UI, not evidence of Godot or actual GPU gameplay.
+- [Roborazzi](https://github.com/takahirom/roborazzi) — P2; Screenshot regression for compatible JVM UI tests; not a replacement for Android device rendering.
+- [Android GPU Inspector](https://github.com/google/agi) — P2; Profile supported Android devices and graphics APIs; verify current host/device support.
+- [Perfetto](https://github.com/google/perfetto) — P1; Capture and analyze local performance traces; compare frame times, scheduling and memory with controlled runs.
+- [Trivy](https://github.com/aquasecurity/trivy) — P2; Dependency, config and SBOM scan when appropriate; examine findings and avoid duplicate security tooling.
+- [Gitleaks](https://github.com/gitleaks/gitleaks) — P1; Scan repository changes for secrets without printing raw secrets; preserve least-privilege access.
+- [Playwright upstream](https://github.com/microsoft/playwright) — P2; Browser/web game regression and screenshot tests, not a native Android or Godot emulator substitute.

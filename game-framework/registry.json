@@ -809,6 +809,126 @@
       "license": "Apache-2.0",
       "version": "0d4114241c437a476bd0ae873bc3d219842cc225",
       "android_verified": false
+    },
+    {
+      "id": "The-PR-Agent/pr-agent",
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "7d2f080b63e2cd0d8f783491baac9e6b89b834e2",
+      "android_verified": false
+    },
+    {
+      "id": "reviewdog/reviewdog",
+      "url": "https://github.com/reviewdog/reviewdog",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "a10db3fbdf37b6035011e757df4fb6517e76ba1c",
+      "android_verified": false
+    },
+    {
+      "id": "danger/danger-js",
+      "url": "https://github.com/danger/danger-js",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "d68632c882461112ab07f8b95878c46b6dea0a4d",
+      "android_verified": false
+    },
+    {
+      "id": "semgrep/semgrep",
+      "url": "https://github.com/semgrep/semgrep",
+      "status": "candidate",
+      "license": "LGPL-2.1",
+      "version": "1ddf67633d7d8330ca701918e1904a750772017c",
+      "android_verified": false
+    },
+    {
+      "id": "mobile-next/mobile-mcp",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "20075509ce2717af1d8a2ea545511ec1fcd519dc",
+      "android_verified": false
+    },
+    {
+      "id": "appium/appium",
+      "url": "https://github.com/appium/appium",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "81cd67664c3b6c4a645d48a3f01118f58a06d35f",
+      "android_verified": false
+    },
+    {
+      "id": "AirtestProject/Airtest",
+      "url": "https://github.com/AirtestProject/Airtest",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "d729c631d2032521be1e2168a249a2a89d79af2a",
+      "android_verified": false
+    },
+    {
+      "id": "mapbox/pixelmatch",
+      "url": "https://github.com/mapbox/pixelmatch",
+      "status": "candidate",
+      "license": "ISC",
+      "version": "40558aa7a835ce822771b564c88b644b455627df",
+      "android_verified": false
+    },
+    {
+      "id": "cashapp/paparazzi",
+      "url": "https://github.com/cashapp/paparazzi",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "adcf624ea83416dd282f81d9390bed6778c5d9c7",
+      "android_verified": false
+    },
+    {
+      "id": "takahirom/roborazzi",
+      "url": "https://github.com/takahirom/roborazzi",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "2ec73efb4f005dbe938925501c35c96216c8b769",
+      "android_verified": false
+    },
+    {
+      "id": "google/agi",
+      "url": "https://github.com/google/agi",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "d08ae4f58566327881a8faf51758b8a2cc9ebfbe",
+      "android_verified": false
+    },
+    {
+      "id": "google/perfetto",
+      "url": "https://github.com/google/perfetto",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "da20a771b1383c926a598cb1f16f10a1f7543654",
+      "android_verified": false
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "b2f6600b80d2763e67901dc84b5a028efc8f6d65",
+      "android_verified": false
+    },
+    {
+      "id": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+      "android_verified": false
+    },
+    {
+      "id": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "status": "candidate",
+      "license": "Apache-2.0",
+      "version": "758d2a26ba923120bd214c04d7f626183bdbaa05",
+      "android_verified": false
     }
   ],
   "modules": [

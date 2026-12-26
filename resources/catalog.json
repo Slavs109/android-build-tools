@@ -1200,6 +1200,146 @@
           "usage": "Official repository for existing mandatory Maestro gate; evaluate pinned versions and game-specific touch smoke/regression flows."
         }
       ]
+    },
+    {
+      "category": "Studio: build review and continuous improvement",
+      "resources": [
+        {
+          "name": "PR-Agent",
+          "url": "https://github.com/The-PR-Agent/pr-agent",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P1",
+          "review_commit": "7d2f080b63e2cd0d8f783491baac9e6b89b834e2",
+          "usage": "AI PR diff reviewer; use reviewed local/existing model configuration, sanitize code, verify model costs and provider data terms. Suggestions require validation, never auto-merge."
+        },
+        {
+          "name": "Reviewdog",
+          "url": "https://github.com/reviewdog/reviewdog",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P1",
+          "review_commit": "a10db3fbdf37b6035011e757df4fb6517e76ba1c",
+          "usage": "Attach lint and static-analysis findings to changed lines; keep standard reports and enforce real failing gates."
+        },
+        {
+          "name": "Danger JS",
+          "url": "https://github.com/danger/danger-js",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "d68632c882461112ab07f8b95878c46b6dea0a4d",
+          "usage": "Deterministic PR checks: changelog, test evidence, size reports and required files; no autonomous AI."
+        },
+        {
+          "name": "Semgrep",
+          "url": "https://github.com/semgrep/semgrep",
+          "status": "candidate",
+          "license": "LGPL-2.1",
+          "priority": "P1",
+          "review_commit": "1ddf67633d7d8330ca701918e1904a750772017c",
+          "usage": "Source pattern analysis for supported languages; verify LGPL core and separate rules or hosted service terms."
+        },
+        {
+          "name": "Mobile MCP",
+          "url": "https://github.com/mobile-next/mobile-mcp",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P1",
+          "review_commit": "20075509ce2717af1d8a2ea545511ec1fcd519dc",
+          "usage": "Agent-driven test-device launch, screenshot, inspection and input; only isolated emulator/test device, review permissions and sanitize data."
+        },
+        {
+          "name": "Appium",
+          "url": "https://github.com/appium/appium",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "81cd67664c3b6c4a645d48a3f01118f58a06d35f",
+          "usage": "Cross-platform device automation; use only if additional coverage beyond Maestro is needed; custom game canvases may require coordinate/image checks."
+        },
+        {
+          "name": "Airtest",
+          "url": "https://github.com/AirtestProject/Airtest",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P1",
+          "review_commit": "d729c631d2032521be1e2168a249a2a89d79af2a",
+          "usage": "Screenshot-based game UI automation for rendered canvases; use reproducible visual anchors and actual gameplay assertions."
+        },
+        {
+          "name": "pixelmatch",
+          "url": "https://github.com/mapbox/pixelmatch",
+          "status": "candidate",
+          "license": "ISC",
+          "priority": "P1",
+          "review_commit": "40558aa7a835ce822771b564c88b644b455627df",
+          "usage": "Offline pixel diffs against approved equivalent captures; mask dynamic regions, require human/agent visual interpretation."
+        },
+        {
+          "name": "Paparazzi",
+          "url": "https://github.com/cashapp/paparazzi",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "adcf624ea83416dd282f81d9390bed6778c5d9c7",
+          "usage": "Android JVM screenshot tests for compatible native UI, not evidence of Godot or actual GPU gameplay."
+        },
+        {
+          "name": "Roborazzi",
+          "url": "https://github.com/takahirom/roborazzi",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "2ec73efb4f005dbe938925501c35c96216c8b769",
+          "usage": "Screenshot regression for compatible JVM UI tests; not a replacement for Android device rendering."
+        },
+        {
+          "name": "Android GPU Inspector",
+          "url": "https://github.com/google/agi",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "d08ae4f58566327881a8faf51758b8a2cc9ebfbe",
+          "usage": "Profile supported Android devices and graphics APIs; verify current host/device support."
+        },
+        {
+          "name": "Perfetto",
+          "url": "https://github.com/google/perfetto",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P1",
+          "review_commit": "da20a771b1383c926a598cb1f16f10a1f7543654",
+          "usage": "Capture and analyze local performance traces; compare frame times, scheduling and memory with controlled runs."
+        },
+        {
+          "name": "Trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "b2f6600b80d2763e67901dc84b5a028efc8f6d65",
+          "usage": "Dependency, config and SBOM scan when appropriate; examine findings and avoid duplicate security tooling."
+        },
+        {
+          "name": "Gitleaks",
+          "url": "https://github.com/gitleaks/gitleaks",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P1",
+          "review_commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+          "usage": "Scan repository changes for secrets without printing raw secrets; preserve least-privilege access."
+        },
+        {
+          "name": "Playwright upstream",
+          "url": "https://github.com/microsoft/playwright",
+          "status": "candidate",
+          "license": "Apache-2.0",
+          "priority": "P2",
+          "review_commit": "758d2a26ba923120bd214c04d7f626183bdbaa05",
+          "usage": "Browser/web game regression and screenshot tests, not a native Android or Godot emulator substitute."
+        }
+      ]
     }
   ]
 }
