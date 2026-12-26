@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "central_review_workflow_commit": "a26aecbfd8e5e0eae6831cf31f122f2c8076ba2f",
+  "script_commit": "a982c8928691b8484051faf2eefa4886d0e67026",
+  "targets": [
+    {
+      "repository": "Slavs109/tiny-kingdom",
+      "branch": "godot-rebuild",
+      "commit": "557d345f98207ba9946664230ac69d32c7b3046b",
+      "verified_workflow_files": 3,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/wizard-chess-shattered-kingdoms",
+      "branch": "android-preview-shared-pipeline",
+      "commit": "93e929aeef515428ae8216bac1e0a41770068a40",
+      "verified_workflow_files": 2,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/Sodoku",
+      "branch": "puzzle-arcade",
+      "commit": "1b9c67e441104f57622cc8baef35f7169a4d3162",
+      "verified_workflow_files": 1,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/Mordoku",
+      "branch": "main",
+      "commit": "c44ecf02af6146764d3ed6ea1f17831ce7ecde45",
+      "verified_workflow_files": 2,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/Mordoku",
+      "branch": "mordoku-2.0",
+      "commit": "4607d2257e8b0e1440e5cd1d81572ffdd6ffd2c0",
+      "verified_workflow_files": 2,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/little-blacksmith",
+      "branch": "main",
+      "commit": "ef640f5595e8668fe036ee6907bb5e92dd35f91d",
+      "verified_workflow_files": 2,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/little-blacksmith",
+      "branch": "cursor/crownfall-kingdom-builder-9507",
+      "commit": "d9705e7602d3d942a55f913a1e2b5cd9450c320d",
+      "verified_workflow_files": 1,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/poke-pet",
+      "branch": "main",
+      "commit": "1e16c41dbcf2d4b29bd54f46a808555543587cf8",
+      "verified_workflow_files": 1,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "branch": "main",
+      "commit": "5ed17515fcf0354876bc31cddf546cadf0146ed8",
+      "verified_workflow_files": 2,
+      "verified_deployment": true
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "branch": "peasant-motion-demo",
+      "commit": "9cccc1c4bbde8ec091c9f02c4555e9ed6412e490",
+      "verified_workflow_files": 2,
+      "verified_deployment": true
+    }
+  ],
+  "verified_runs": [
+    {
+      "repository": "Slavs109/android-build-tools",
+      "run_id": 52000739660,
+      "conclusion": "success",
+      "artifact": "studio-build-review-1",
+      "scope": "shared script tests and reusable workflow evidence collection; hosted provider jobs skipped"
+    },
+    {
+      "repository": "Slavs109/poke-pet",
+      "run_id": 52001081767,
+      "conclusion": "success",
+      "artifact": "studio-build-review-1",
+      "scope": "actual static HTML/JS checks, uploaded test report and automatic review packet; browser interaction and hosted provider jobs not run"
+    }
+  ],
+  "open_initial_findings": [
+    {
+      "repo": "Slavs109/tiny-kingdom",
+      "error": false,
+      "url": "https://github.com/Slavs109/tiny-kingdom/issues/4"
+    },
+    {
+      "repo": "Slavs109/wizard-chess-shattered-kingdoms",
+      "error": false,
+      "url": "https://github.com/Slavs109/wizard-chess-shattered-kingdoms/issues/1"
+    },
+    {
+      "repo": "Slavs109/little-blacksmith",
+      "error": false,
+      "url": "https://github.com/Slavs109/little-blacksmith/issues/2"
+    }
+  ],
+  "limits": [
+    "Game build workflows run post-build collection after original source jobs, which sometimes include publishing. This does not add a pre-publication AI/visual release gate to existing workflows.",
+    "Deployment commits included [skip ci] to avoid unwanted public APK versions, except validated web-only Pocket Pet check.",
+    "Hosted AI provider jobs are explicitly opt-in; no credential setup, paid usage or provider run claimed.",
+    "No Android emulator or signed APK built in this rollout; original mandatory per-game quality requirements remain."
+  ]
+}

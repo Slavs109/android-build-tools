@@ -14,3 +14,6 @@ For hosted Codex/Claude reviews, authorize the corresponding API service and bud
 
 ## Test evidence
 The deterministic packet generator is tested against missing artifacts, failed source jobs, possible error markers from otherwise successful job logs, redaction of raw log strings, and run-attempt identity. Tests do not prove a hosted GitHub job has executed nor any game build has passed.
+
+## Rollout evidence
+See [rollout state](../studio-runtime/rollout-state.json) for verified caller commits, test run links by ID and existing repair tickets. Shared CI self-test and Pocket Pet actual static test/review both succeeded. The deterministic review runs after all original jobs (which can include existing publication jobs); it is not a newly enforced visual/AI pre-publication gate. During agent-driven release preparation, do not publish before completing the existing required actual visual and release review. Existing signing, testing and release logic was not modified. Hosted providers were skipped because authorization was not enabled in test runs.
