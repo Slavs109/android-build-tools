@@ -56,6 +56,21 @@
       "path": "assets/3d/reference-pilot/clean-v1.3/",
       "status": "legacy_candidate_requires_redesign",
       "review_note": "Independent visual inspection: about 2 heads tall and simplified facial features/materials, reject unchanged for new direction."
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "branch": "frontier-chibi-fantasy",
+      "commit": "2193d7f7e3cfb2335cb11ccd5d44c234b635aec5",
+      "path": "assets/3d/frontier-lookdev",
+      "asset": "frontier-citizen.glb",
+      "asset_sha256": "f06d915a5c0804ded188434b861561262a9bd41dba5ecdde0543f24480369e88",
+      "editable_source": "authoring/frontier-citizen.blend",
+      "engine": "Godot 4",
+      "verification": "headless Godot import/start passed; rendered CI and visual approval pending",
+      "triangle_count": 39104,
+      "status": "candidate_over_budget_not_approved",
+      "owner_visual_approval": false,
+      "mobile_verified": false
     }
   ],
   "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
