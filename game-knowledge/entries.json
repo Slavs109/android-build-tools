@@ -1,8 +1,132 @@
 [
- {"id":"codex-agents-truncation","kind":"failure","title":"Codex silently truncates a long AGENTS.md","tags":["codex","agents","context"],"status":"verified","symptoms":"Sections near the end of AGENTS.md never reach Codex","cause":"project_doc_max_bytes defaults to 32 KiB","solution":"Keep AGENTS.md under 32 KiB and set project_doc_max_bytes=65536","check":"codex debug prompt-input showed the last section missing before and present after","prevent":"tests/test_studio_tools.py fails when AGENTS.md reaches 32 KiB","source":"android-build-tools PR #2"},
- {"id":"godot-json-parse-logs-error","kind":"failure","title":"JSON.parse_string logs an engine ERROR on damaged input","tags":["godot","save","ci"],"status":"verified","symptoms":"CI fails on ERROR lines although tests report 0 failures","cause":"parse_string prints an engine error","solution":"Use JSON.new().parse for input that may be damaged","check":"CI run passed after the change","prevent":"CI treats SCRIPT ERROR, Parse Error and ERROR lines as failures","source":"game-templates/godot-starter/save_store.gd"},
- {"id":"codex-doctor-silent-when-clean","kind":"failure","title":"codex doctor prints no warnings line when config is clean","tags":["codex","verification"],"status":"verified","symptoms":"A check that required the words 'startup warnings' failed on a healthy repo","cause":"The line only appears when there is a warning","solution":"Fail on the specific warning and prove detection with a planted broken agent file","check":"studio/verify_runtimes.py passes with the canary","prevent":"Every absence-of-error check needs a positive control","source":"studio/verify_runtimes.py"},
- {"id":"godot-source-build-zstandard","kind":"failure","title":"Godot source build needs the zstandard module for scons' Python","tags":["godot","build"],"status":"verified","symptoms":"certs_compressed.gen.h fails: zstandard module is needed","cause":"Distribution scons used a Python without a working zstandard","solution":"Install scons and zstandard together in one venv","check":"Build proceeded past code generation","source":"session 2026-12-26"},
- {"id":"lowpoly-animal-anatomy","kind":"lesson","title":"Primitive-built animals need a neck, tapered legs and feet inside the body","tags":["blender","animals","art"],"status":"verified","solution":"Data-driven ANATOMY table with tapered limbs that start inside the torso","check":"Cycles renders before and after were inspected","source":"studio/blender/pipeline.py"},
- {"id":"kotlin-games-cannot-take-godot-modules","kind":"lesson","title":"Tiny Kingdom and Sudoku are native Android, not Godot","tags":["architecture","reuse","tiny-kingdom","sudoku"],"status":"observed","solution":"Share tools, tests, assets and designs with them; do not plan drop-in GDScript modules","source":"repository audit 2026-12-26"}
+ {
+  "id": "codex-agents-truncation",
+  "kind": "failure",
+  "title": "Codex silently truncates a long AGENTS.md",
+  "tags": [
+   "codex",
+   "agents",
+   "context"
+  ],
+  "status": "verified",
+  "symptoms": "Sections near the end of AGENTS.md never reach Codex",
+  "cause": "project_doc_max_bytes defaults to 32 KiB",
+  "solution": "Keep AGENTS.md under 32 KiB and set project_doc_max_bytes=65536",
+  "check": "codex debug prompt-input showed the last section missing before and present after",
+  "prevent": "tests/test_studio_tools.py fails when AGENTS.md reaches 32 KiB",
+  "source": "android-build-tools PR #2"
+ },
+ {
+  "id": "godot-json-parse-logs-error",
+  "kind": "failure",
+  "title": "JSON.parse_string logs an engine ERROR on damaged input",
+  "tags": [
+   "godot",
+   "save",
+   "ci"
+  ],
+  "status": "verified",
+  "symptoms": "CI fails on ERROR lines although tests report 0 failures",
+  "cause": "parse_string prints an engine error",
+  "solution": "Use JSON.new().parse for input that may be damaged",
+  "check": "CI run passed after the change",
+  "prevent": "CI treats SCRIPT ERROR, Parse Error and ERROR lines as failures",
+  "source": "game-templates/godot-starter/save_store.gd"
+ },
+ {
+  "id": "codex-doctor-silent-when-clean",
+  "kind": "failure",
+  "title": "codex doctor prints no warnings line when config is clean",
+  "tags": [
+   "codex",
+   "verification"
+  ],
+  "status": "verified",
+  "symptoms": "A check that required the words 'startup warnings' failed on a healthy repo",
+  "cause": "The line only appears when there is a warning",
+  "solution": "Fail on the specific warning and prove detection with a planted broken agent file",
+  "check": "studio/verify_runtimes.py passes with the canary",
+  "prevent": "Every absence-of-error check needs a positive control",
+  "source": "studio/verify_runtimes.py"
+ },
+ {
+  "id": "godot-source-build-zstandard",
+  "kind": "failure",
+  "title": "Godot source build needs the zstandard module for scons' Python",
+  "tags": [
+   "godot",
+   "build"
+  ],
+  "status": "verified",
+  "symptoms": "certs_compressed.gen.h fails: zstandard module is needed",
+  "cause": "Distribution scons used a Python without a working zstandard",
+  "solution": "Install scons and zstandard together in one venv",
+  "check": "Build proceeded past code generation",
+  "source": "session 2026-12-26"
+ },
+ {
+  "id": "lowpoly-animal-anatomy",
+  "kind": "lesson",
+  "title": "Primitive-built animals need a neck, tapered legs and feet inside the body",
+  "tags": [
+   "blender",
+   "animals",
+   "art"
+  ],
+  "status": "verified",
+  "solution": "Data-driven ANATOMY table with tapered limbs that start inside the torso",
+  "check": "Cycles renders before and after were inspected",
+  "source": "studio/blender/pipeline.py"
+ },
+ {
+  "id": "kotlin-games-cannot-take-godot-modules",
+  "kind": "lesson",
+  "title": "Tiny Kingdom and Sudoku are native Android, not Godot",
+  "tags": [
+   "architecture",
+   "reuse",
+   "tiny-kingdom",
+   "sudoku"
+  ],
+  "status": "observed",
+  "solution": "Share tools, tests, assets and designs with them; do not plan drop-in GDScript modules",
+  "source": "repository audit 2026-12-26"
+ },
+ {
+  "id": "godot-wav-loop-end-crash",
+  "kind": "failure",
+  "title": "AudioStreamWAV loop_end equal to the frame count crashes Android",
+  "tags": [
+   "godot",
+   "audio",
+   "android",
+   "crash"
+  ],
+  "status": "verified",
+  "symptoms": "SIGSEGV SEGV_ACCERR in the audio thread of libgodot_android.so about one loop length after launch; headless tests and desktop runs pass",
+  "cause": "loop_end is inclusive and the mixer does not bounds-check, so frames reads one sample past the data",
+  "solution": "Set loop_end to the frame count minus 1",
+  "check": "Emulator smoke run stayed alive after the fix; before it, three runs crashed",
+  "prevent": "feel_test.gd asserts loop_end is the last frame",
+  "source": "android-build-tools PR #2"
+ },
+ {
+  "id": "emulator-swiftshader-uniform-limit",
+  "kind": "failure",
+  "title": "Godot 4.8 lit scenes fail to link on the emulator's swiftshader_indirect mode",
+  "tags": [
+   "godot",
+   "android",
+   "emulator",
+   "ci",
+   "shader"
+  ],
+  "status": "verified",
+  "symptoms": "Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)",
+  "cause": "That emulator mode offers 261 fragment uniform vectors; a one-box scene with one light fails too. Lowering light limits did not help",
+  "solution": "Run the emulator with -gpu swangle_indirect and keep failing on shader errors. Low-limit physical devices remain untested",
+  "check": "Same APK smoke test passed with swangle_indirect",
+  "prevent": "android_smoke.sh fails on shader link errors",
+  "source": "android-build-tools PR #2"
+ }
 ]
