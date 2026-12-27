@@ -13,6 +13,12 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 studio/gen_agents.py --check
       - run: python3 -m unittest discover -s tests -v
+  runtimes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install -g @openai/codex@0.180.0 @anthropic-ai/claude-code@2.1.358
+      - run: python3 studio/verify_runtimes.py
   godot:
     runs-on: ubuntu-latest
     env:
