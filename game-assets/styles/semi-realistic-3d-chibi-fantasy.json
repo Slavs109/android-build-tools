@@ -209,5 +209,47 @@
       "load_seconds": 20,
       "download_mb_max_exclusive": 500
     }
-  }
+  },
+  "approved_visual_targets": [
+    {
+      "category": "characters",
+      "repository": "Slavs109/Sprite-studio",
+      "commit": "89ae7cc3d7c2f0bf50c2c85a849b8351b5e1c111",
+      "path": "assets/3d/frontier-visual-reference/Frontier-characters-reference.png",
+      "sha256": "0b7aa78e4a38c43e1dd9d500164154b19714995945bbf3c53e2cf46ae7d336cf",
+      "width": 1536,
+      "height": 1024,
+      "source_type": "original_ai_generated_concept_reference",
+      "status": "owner_approved_visual_target_only",
+      "production_asset": false,
+      "description": "Farmer, blacksmith, healer, ranger, knight, merchant; detailed anatomical face, hands, layered clothing and tactile material response."
+    },
+    {
+      "category": "fauna",
+      "repository": "Slavs109/Sprite-studio",
+      "commit": "89ae7cc3d7c2f0bf50c2c85a849b8351b5e1c111",
+      "path": "assets/3d/frontier-visual-reference/Frontier-fauna-reference.png",
+      "sha256": "6e8c81538e4cd2604f425644850de575b9b8cdfb8d1ae7349f7121cacc1a8f7d",
+      "width": 1536,
+      "height": 1024,
+      "source_type": "original_ai_generated_concept_reference",
+      "status": "owner_approved_visual_target_only",
+      "production_asset": false,
+      "description": "Fox, wolf, deer, horse, sheep and corgi; recognizable anatomy, directional fur, grounded paws and believable silhouettes."
+    },
+    {
+      "category": "environment",
+      "repository": "Slavs109/Sprite-studio",
+      "commit": "89ae7cc3d7c2f0bf50c2c85a849b8351b5e1c111",
+      "path": "assets/3d/frontier-visual-reference/Frontier-environment-reference.png",
+      "sha256": "a30fef1a50cf68bedf0376242397fc7f0bd1b3f060e493604d5003865e54bb51",
+      "width": 1536,
+      "height": 1024,
+      "source_type": "original_ai_generated_concept_reference",
+      "status": "owner_approved_visual_target_only",
+      "production_asset": false,
+      "description": "Farmhouse, forest/river, Remembered dusk, Hushed ruins; organic vegetation, weathered timber/stone and atmospheric depth."
+    }
+  ],
+  "visual_target_policy": "Use these immutable concept references to judge original 3D renders at comparable angles and lighting. Owner approved visual target only, not in-engine sample or production approval. No image projection substitute; preserve three-dimensionality, actual PBR, rigging and mobile gates."
 }
