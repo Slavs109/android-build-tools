@@ -9,10 +9,6 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        variant: [noaudio, audio-device, dummy-driver]  # temporary: isolating an OpenSL crash
     env:
       VERSION: 4.8-stable
     steps:
@@ -47,9 +43,6 @@ jobs:
               "$ANDROID_HOME" "$JAVA_HOME" > ~/.config/godot/editor_settings-$v.tres
           done
           python3 studio/build_demo.py
-          if [ "${{ matrix.variant }}" = dummy-driver ]; then
-            printf '\n[audio]\n\ndriver/driver="Dummy"\n' >> build/medieval-village/project.godot
-          fi
           "$GODOT" --headless --path build/medieval-village --import >/dev/null 2>&1 || true
           "$GODOT" --headless --path build/medieval-village --export-debug Android "$RUNNER_TEMP/Hollowmere-0.1.0-preview.apk" 2>&1 | tee "$RUNNER_TEMP/export.log"
           test -s "$RUNNER_TEMP/Hollowmere-0.1.0-preview.apk"
@@ -69,12 +62,11 @@ jobs:
           target: google_apis
           profile: pixel_6
           emulator-boot-timeout: 900
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim ${{ matrix.variant != 'audio-device' && '-noaudio' || '' }}
           script: studio/android_smoke.sh ${{ runner.temp }}/Hollowmere-0.1.0-preview.apk com.slavs109.hollowmere ${{ runner.temp }}/device
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: village-apk-and-evidence-${{ matrix.variant }}
+          name: village-apk-and-evidence
           path: |
             ${{ runner.temp }}/*.apk
             ${{ runner.temp }}/device/

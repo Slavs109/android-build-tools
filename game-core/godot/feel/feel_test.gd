@@ -81,6 +81,9 @@ func _test_sfx(sfx) -> void:
 		ok(peak > 1000 and peak < 32000, "%s audible without clipping (peak %d)" % [sound, peak])
 		var looped := wav.loop_mode == AudioStreamWAV.LOOP_FORWARD
 		ok(looped == Sfx.LOOPS.has(sound), "loop flag " + sound)
+		if looped:
+			# An inclusive loop_end equal to the frame count crashes Android.
+			ok(wav.loop_end == wav.data.size() / 2 - 1, "loop stays inside the data: " + sound)
 	ok(sfx.stream("nothing") == null, "unknown sound")
 	sfx.play("nothing")
 	sfx.play("coin")

@@ -314,7 +314,8 @@ func _wav(data: PackedFloat32Array, loop: bool) -> AudioStreamWAV:
 	wav.data = bytes
 	if loop:
 		wav.loop_mode = AudioStreamWAV.LOOP_FORWARD
-		wav.loop_end = data.size()
+		# loop_end is inclusive: the mixer reads that frame, so it must be the last one.
+		wav.loop_end = data.size() - 1
 	return wav
 
 
