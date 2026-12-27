@@ -1,0 +1,63 @@
+{
+  "style_id": "semi-realistic-3d-chibi-fantasy",
+  "style_version": 1,
+  "asset_id": "",
+  "category": "humanoid",
+  "source": {
+    "repository": "",
+    "commit": "",
+    "path": "",
+    "sha256": "",
+    "license": ""
+  },
+  "metrics": {
+    "head_ratio": null,
+    "standard_triangles": null,
+    "close_triangles": null
+  },
+  "evidence": {
+    "engine_import": "",
+    "game_camera_capture": "",
+    "capture_sha256": "",
+    "rig_deformation": "",
+    "material_check": "",
+    "mobile_profile": ""
+  },
+  "builder": "",
+  "reviewer": "",
+  "scores": {
+    "anatomy": {
+      "score": null,
+      "evidence": ""
+    },
+    "material": {
+      "score": null,
+      "evidence": ""
+    },
+    "silhouette": {
+      "score": null,
+      "evidence": ""
+    },
+    "deformation": {
+      "score": null,
+      "evidence": ""
+    },
+    "environment_coherence": {
+      "score": null,
+      "evidence": ""
+    },
+    "readability": {
+      "score": null,
+      "evidence": ""
+    },
+    "polish": {
+      "score": null,
+      "evidence": ""
+    }
+  },
+  "blocking_findings": [],
+  "owner_approval": {
+    "decision": "pending",
+    "evidence": ""
+  }
+}
