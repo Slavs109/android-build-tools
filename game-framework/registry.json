@@ -1170,6 +1170,22 @@
       "license": "MIT code; README identifies bundled models/SFX as CC0; verify file provenance",
       "version": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
       "android_verified": false
+    },
+    {
+      "id": "tech-leads-club/nj-mmo",
+      "url": "https://github.com/tech-leads-club/nj-mmo",
+      "status": "candidate",
+      "license": "MIT root software license; third-party game-derived data, assets and dependencies not cleared",
+      "version": "7bba7272386357b8d5c19dd82906d13bd49f1bb9",
+      "android_verified": false
+    },
+    {
+      "id": "dreamteam-hq/brigid",
+      "url": "https://github.com/dreamteam-hq/brigid",
+      "status": "candidate",
+      "license": null,
+      "version": "f0c05e8346b570e8d307e9d95c5d45cde5ba13fc",
+      "android_verified": false
     }
   ],
   "modules": [
