@@ -51,6 +51,27 @@ jobs:
           mkdir -p "$RUNNER_TEMP/chess" && cp game-core/godot/chess/*.gd "$RUNNER_TEMP/chess/"
           printf 'config_version=5\n[application]\nconfig/name="chess"\n' > "$RUNNER_TEMP/chess/project.godot"
           run "$RUNNER_TEMP/chess" res://chess_test.gd
+          python3 studio/build_demo.py
+          for t in framework/framework_test.gd procgen/world_gen_test.gd fx/feel_test.gd; do
+            run build/medieval-village "res://$t"
+          done
+      - name: Village demo - automated playtest on three seeds
+        run: |
+          set -uo pipefail
+          for seed in 7 11 23; do
+            out="$(timeout 900 "$GODOT" --headless --path build/medieval-village --fixed-fps 60 -- --bot --seed=$seed 2>&1)"; code=$?
+            grep -E '^BOT |ERROR|at:' <<< "$out" | head -60
+            if [[ $code -ne 0 ]] || grep -qE 'SCRIPT ERROR|Parse Error|^ERROR' <<< "$out"; then echo "FAILED seed $seed"; exit 1; fi
+          done
+      - name: Village demo - screenshots
+        run: |
+          set -euo pipefail
+          timeout 600 xvfb-run -a -s "-screen 0 1280x720x24" "$GODOT" --path build/medieval-village --rendering-driver opengl3 --audio-driver Dummy --resolution 1280x720 -- --shots="$RUNNER_TEMP/shots"
+          ls -la "$RUNNER_TEMP/shots"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: village-screenshots
+          path: ${{ runner.temp }}/shots
       - name: Launch the starter game and capture it
         run: |
           set -euo pipefail
