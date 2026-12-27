@@ -447,7 +447,7 @@
       "commit": "10bfdce81b11db3f4dbc3df437c11675bb41bc9d",
       "path": "assets/3d/frontier-environment-refined",
       "asset_id": "frontier-environment-reference-v2-shell-fix",
-      "status": "candidate_wall_shell_capture_pass_visual_review_pending_not_approved",
+      "status": "independent_narrow_wall_opacity_regression_pass_overall_revise",
       "reference_sha256": "a30fef1a50cf68bedf0376242397fc7f0bd1b3f060e493604d5003865e54bb51",
       "source_provenance": "Original authored modules with CC0 ambientCG/Poly Haven scans; exact source URLs and checksums in sources/source-manifest.json.",
       "raw_module_triangles": 130771,
@@ -463,7 +463,7 @@
       },
       "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52039042380",
       "verification": "Blender repaired source opaque plaster/gable/roof backing/glass. Exact Godot CI passed 4 LOD checks, five 1280x800 main captures and Farmhouse front/side/rear and mature oak front LOD renders; no parser or GL leak errors in captures. Desktop scene caps pass.",
-      "review_note": "Previous V2 independent REVISE due missing opaque skin in simplified farmhouse. Exact repair captures generated, independent visual confirmation pending; no mobile claim.",
+      "review_note": "Independent actual Godot fixed farmhouse front/3Q/rear review passed narrow opaque wall/gable regression: pale walls, gables, roof and rear mass intact. Door arch still jagged, detail loss; overall artwork remains REVISE. Desktop scene caps pass, physical phone unverified, no owner approval.",
       "visible_triangles_range": [
         90731,
         217695
