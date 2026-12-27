@@ -938,6 +938,62 @@
       "version": "1",
       "android_verified": false,
       "asset_profile": "game-assets/styles/semi-realistic-3d-chibi-fantasy.json"
+    },
+    {
+      "id": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "status": "candidate",
+      "license": "MIT code; CC BY-NC 4.0 docs with film-production permission; CC BY 4.0 eligible demos; third-party exclusions",
+      "version": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "android_verified": false
+    },
+    {
+      "id": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "status": "candidate",
+      "license": "Apache-2.0 code/docs; separate media licenses",
+      "version": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+      "android_verified": false
+    },
+    {
+      "id": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "status": "candidate",
+      "license": "GPL-3.0 (GitHub metadata); separate privacy/service terms",
+      "version": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "android_verified": false
+    },
+    {
+      "id": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "status": "candidate",
+      "license": "MIT",
+      "version": "7c11535be64c452971bb05706e64eaa3f23dde8f",
+      "android_verified": false
+    },
+    {
+      "id": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "status": "candidate",
+      "license": "MIT code/effects; font excluded",
+      "version": "5294518ce7c72e48b6100a744596e0acf57f2826",
+      "android_verified": false
+    },
+    {
+      "id": "librosa/librosa",
+      "url": "https://github.com/librosa/librosa",
+      "status": "candidate",
+      "license": "ISC",
+      "version": "052e15f59e858bc32effb31323284a73314eb0c3",
+      "android_verified": false
+    },
+    {
+      "id": "pmndrs/react-three-rapier",
+      "url": "https://github.com/pmndrs/react-three-rapier",
+      "status": "candidate",
+      "license": "MIT wrapper; verify Rapier/WASM dependencies separately",
+      "version": "ae5c3fede5ca489fd7eaa8271e9d9c5eabc88e98",
+      "android_verified": false
     }
   ],
   "modules": [

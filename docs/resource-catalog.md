@@ -263,3 +263,15 @@ See [build review pipeline and tool selection](build-review-and-improvement.md).
 - [Trivy](https://github.com/aquasecurity/trivy) — P2; Dependency, config and SBOM scan when appropriate; examine findings and avoid duplicate security tooling.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) — P1; Scan repository changes for secrets without printing raw secrets; preserve least-privilege access.
 - [Playwright upstream](https://github.com/microsoft/playwright) — P2; Browser/web game regression and screenshot tests, not a native Android or Godot emulator substitute.
+
+## Studio motion, cinematics, audio and VFX
+
+See [canonical upstream snapshots, licenses, provider parity and project pilots](studio-motion-and-cinematics.md).
+
+- [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) — P2; Desktop cinematic authoring.
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — P2; Desktop marketing video authoring.
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — P1; Desktop Blender authoring / MCP.
+- [Manim Community](https://github.com/ManimCommunity/manim) — P2; Desktop procedural animation.
+- [PixelFX](https://github.com/patch-gg/pixelfx) — P1; Desktop VFX export / compatible 2D runtime.
+- [librosa](https://github.com/librosa/librosa) — P2; Offline audio analysis.
+- [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — P2; React Three Fiber / web prototyping.
