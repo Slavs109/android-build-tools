@@ -143,11 +143,11 @@
       "commit": "77b501915cc74a88453f41f4547116f11f4b420e",
       "path": "assets/3d/frontier-fauna-lookdev",
       "asset_id": "frontier-fox-candidate-02",
-      "status": "builder_revise_visual_pending",
+      "status": "independent_revise_not_approved",
       "triangle_count": 3058,
       "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035078821",
       "verification": "Godot headless import and clips passed; capture job completed with evidence artifact 17946022532",
-      "review_note": "Builder REVISE: visible low-poly features, stripy fur and grounding gap; source anatomy needs revision. Independent engine visual review and mobile profile pending."
+      "review_note": "Independent actual Godot REVISE: fuller tail and markings improved; repeating diagonal stripes, pointed feet, hard seams/apparent lack of foot contact remain. Mobile profile still pending."
     }
   ],
   "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
