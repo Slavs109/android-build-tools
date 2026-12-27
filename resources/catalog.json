@@ -112,7 +112,12 @@
         {
           "name": "Jolt",
           "url": "https://github.com/jrouwe/JoltPhysics",
-          "status": "candidate"
+          "status": "candidate",
+          "license": "MIT code; verify dependencies",
+          "priority": "P1",
+          "review_commit": "71ce8f55cefc1abcbbf12b14cba87492583fcc2c",
+          "scope": "Native rigid-body physics library and Godot engine reference",
+          "usage": "Use engine-provided Jolt and already compatible native physics first; no new native APK library without ABI, deterministic simulation, collision and performance tests."
         },
         {
           "name": "EnTT",
@@ -346,8 +351,14 @@
         },
         {
           "name": "Three.js",
-          "url": "https://threejs.org/",
-          "status": "candidate"
+          "url": "https://github.com/mrdoob/three.js",
+          "status": "candidate",
+          "license": "MIT code; verify examples/assets",
+          "priority": "P2",
+          "review_commit": "66e8c9b1d96946332886b8d14f13aff911b8efc1",
+          "scope": "Web 3D rendering and prototype library",
+          "usage": "Use for standalone approved browser previews and web apps, not a replacement for native Godot Android. Pin stable version; no remote CDN in offline games.",
+          "homepage": "https://threejs.org/"
         },
         {
           "name": "MapLibre",
@@ -507,7 +518,12 @@
         {
           "name": "Godot terrain Terrain3D",
           "url": "https://github.com/TokisanGames/Terrain3D",
-          "status": "candidate"
+          "status": "candidate",
+          "license": "MIT code; review assets/dependencies",
+          "priority": "P1",
+          "review_commit": "ea9067bfcecf8f91d2db0cf96697b4ff7010f5a7",
+          "scope": "Godot high-performance terrain GDExtension",
+          "usage": "Pilot same seeded landscape with native collision/navigation and terrain streaming; compare APK architecture/ABI, render compatibility and frame time before promotion."
         },
         {
           "name": "Godot voxel tools",
@@ -531,8 +547,14 @@
         },
         {
           "name": "Rapier physics",
-          "url": "https://rapier.rs/",
-          "status": "candidate"
+          "url": "https://github.com/dimforge/rapier",
+          "status": "candidate",
+          "license": "Apache-2.0 code; verify dependencies",
+          "priority": "P2",
+          "review_commit": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+          "scope": "Rust 2D/3D physics and WASM reference",
+          "usage": "Use existing native engine physics for Android; evaluate Rapier only in a compatible Rust/web or approved GDExtension pilot, verify stable solver and ABI.",
+          "homepage": "https://rapier.rs/"
         },
         {
           "name": "Aseprite file specification",
@@ -1486,6 +1508,161 @@
           "review_commit": "2edd54a2af7234030770e862b155057df79988be",
           "scope": "Portable Agent Skills for Claude Code and Codex; engine-aware routing and iterative playable-build improvement",
           "usage": "Review the pinned router and specialist skills; load only matching engine/version and discipline; evaluate Game Loop with approved bounded milestones and existing studio QA/release gates. No automatic installation or engine migration."
+        }
+      ]
+    },
+    {
+      "category": "Studio: 3D world building, physics, geometry and engine references",
+      "resources": [
+        {
+          "name": "Kenney Starter Kit 3D Platformer",
+          "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+          "status": "candidate",
+          "license": "MIT code; README identifies bundled sprites/models/SFX as CC0; verify file provenance",
+          "priority": "P1",
+          "review_commit": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+          "scope": "Godot starter mechanics reference",
+          "usage": "Study original movement, jump, camera and collectible patterns; adapt to touch controls and approved art, do not copy demo levels or substitute a kit for the full original game."
+        },
+        {
+          "name": "Godot Engine",
+          "url": "https://github.com/godotengine/godot",
+          "status": "candidate",
+          "license": "MIT code; retain third-party notices",
+          "priority": "P1",
+          "review_commit": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+          "scope": "Official Godot source, engine reference",
+          "usage": "Use matching version/tag for each project, engine docs and existing binaries; do not build from moving master or migrate game engine just because this reference was added."
+        },
+        {
+          "name": "ProtonScatter",
+          "url": "https://github.com/HungryProton/scatter",
+          "status": "candidate",
+          "license": "MIT addon; bundled textures may carry separate Textures.com terms",
+          "priority": "P1",
+          "review_commit": "7198cc00078ebde61307578137c3f35223c6e438",
+          "scope": "Godot procedural scene scattering addon (GitHub mirror)",
+          "usage": "Use seed-controlled vegetation and props, density and distance limits; verify navmesh and draw/instance counts; do not redistribute restricted source textures separately."
+        },
+        {
+          "name": "Material Maker",
+          "url": "https://github.com/RodZill4/material-maker",
+          "status": "candidate",
+          "license": "MIT unless otherwise specified; verify per-file materials/assets",
+          "priority": "P1",
+          "review_commit": "bc8ed144edba4229d50913ad485664b7bc40b6af",
+          "scope": "Desktop procedural material and texture authoring",
+          "usage": "Create original node graphs and calibrated PBR maps, bake mobile-friendly texture atlases and compare under approved lighting; verify downloaded graph and source image rights."
+        },
+        {
+          "name": "Kenney Starter Kit City Builder",
+          "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+          "status": "candidate",
+          "license": "MIT code; README identifies bundled assets as CC0; verify file provenance",
+          "priority": "P1",
+          "review_commit": "4535092b740b378b700efd9df9e27a631815b84a",
+          "scope": "Godot building and persistence mechanics reference",
+          "usage": "Review placement/removal, grid, camera, MeshLibrary and save/load; adapt mechanics to original Frontier buildings, test invalid placement, rollback and saves on Android."
+        },
+        {
+          "name": "gsplat",
+          "url": "https://github.com/nerfstudio-project/gsplat",
+          "status": "candidate",
+          "license": "Apache-2.0 code; separately verify captures, data and dependencies",
+          "priority": "P3",
+          "review_commit": "512d366b67073d77ca099ede742683c165dfc23b",
+          "scope": "CUDA Gaussian-splatting research/desktop authoring",
+          "usage": "Optional licensed capture and offline desktop evaluation; not a production mobile environment pipeline. Profile size and convert to optimized native geometry if appropriate."
+        },
+        {
+          "name": "Nerfstudio",
+          "url": "https://github.com/nerfstudio-project/nerfstudio",
+          "status": "candidate",
+          "license": "Apache-2.0 code; verify models/data/dependencies",
+          "priority": "P3",
+          "review_commit": "50e0e3c70c775e89333256213363badbf074f29d",
+          "scope": "Desktop NVIDIA/CUDA neural scene reconstruction",
+          "usage": "Test rights-cleared local images for geometry/reference only; avoid remote hosts and mobile runtime training; validate reconstruction and export provenance."
+        },
+        {
+          "name": "Open3D-ML",
+          "url": "https://github.com/isl-org/Open3D-ML",
+          "status": "candidate",
+          "license": "MIT license file; GitHub metadata NOASSERTION; verify all files/models/data",
+          "priority": "P3",
+          "review_commit": "a3d0f7a51d4eef0b94b9000a7d74af05e2d54c4f",
+          "scope": "Research point-cloud processing and segmentation",
+          "usage": "Use only when specific original point-cloud/asset processing need is proven; no automatic dataset downloads, training, or Android runtime. Prefer simpler offline geometry tools."
+        },
+        {
+          "name": "TripoSR",
+          "url": "https://github.com/VAST-AI-Research/TripoSR",
+          "status": "candidate",
+          "license": "MIT per upstream code/model statement; verify weights, dependencies and inputs",
+          "priority": "P1",
+          "review_commit": "107cefdc244c39106fa830359024f6a2f1c78871",
+          "scope": "Local single-image 3D reconstruction candidate",
+          "usage": "Use authorized original art inputs for rough meshes, then retopology, clean normals, UVs, materials, LOD, rigging and visual acceptance; no default external generator or cloud."
+        },
+        {
+          "name": "InstantMesh",
+          "url": "https://github.com/TencentARC/InstantMesh",
+          "status": "candidate",
+          "license": "Apache-2.0 code metadata; verify pretrained weights and dependencies separately",
+          "priority": "P2",
+          "review_commit": "08822c52fdc399b93ea00e4fa9e596344ed52ccc",
+          "scope": "GPU single-image multi-view mesh reconstruction",
+          "usage": "Pilot rights-cleared original character/prop images locally on supported GPU; inspect silhouette/multi-view consistency, texture and topology; optimize and rig for mobile."
+        },
+        {
+          "name": "TRELLIS",
+          "url": "https://github.com/microsoft/TRELLIS",
+          "status": "candidate",
+          "license": "MIT code; verify weights, submodules, dependencies and outputs separately",
+          "priority": "P1",
+          "review_commit": "193e0502b5cb3eb5997ec457d5340e95d09b158e",
+          "scope": "GPU 3D generation/reconstruction authoring candidate",
+          "usage": "Local pilot with supporting NVIDIA GPU (upstream specifies >=16 GB VRAM); export/edit original GLB or mesh, compare against immutable art target, rig/retopologize/LOD and test device. No training stack in APK."
+        },
+        {
+          "name": "Unity MCP",
+          "url": "https://github.com/CoplayDev/unity-mcp",
+          "status": "candidate",
+          "license": "MIT code metadata; verify plugins/services separately",
+          "priority": "P2",
+          "review_commit": "0572c1f659fbebbb2712f71bc5ce29ad39d2f244",
+          "scope": "Editor bridge for already-approved Unity projects",
+          "usage": "Review stable compatible release rather than blindly using beta; use only in isolated Unity project, least-privilege local tools, no external transmission or auto-install. No Godot migration."
+        },
+        {
+          "name": "Babylon.js",
+          "url": "https://github.com/BabylonJS/Babylon.js",
+          "status": "candidate",
+          "license": "Apache-2.0 code; verify dependencies/examples/assets",
+          "priority": "P2",
+          "review_commit": "7a9e88ed79c0498225f288a0d314a6b382a84fed",
+          "scope": "Browser 3D game/rendering engine",
+          "usage": "Use for standalone web prototype and asset previews if already appropriate; pin compatible stable release and bundle offline assets; do not migrate native projects."
+        },
+        {
+          "name": "Godogen",
+          "url": "https://github.com/htdt/godogen",
+          "status": "candidate",
+          "license": "MIT code; verify separate asset generation dependencies, models and outputs",
+          "priority": "P1",
+          "review_commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+          "scope": "Cross-engine agent skills and asset authoring guidance",
+          "usage": "Review selected engine-guide and asset-gen files as references; prefer local existing assets and approved tooling. Paid image/API services, local GPU downloads and provider calls require separate authorization; no auto-install."
+        },
+        {
+          "name": "Kenney Starter Kit Racing",
+          "url": "https://github.com/KenneyNL/Starter-Kit-Racing",
+          "status": "candidate",
+          "license": "MIT code; README identifies bundled models/SFX as CC0; verify file provenance",
+          "priority": "P2",
+          "review_commit": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
+          "scope": "Godot vehicle-control and track-building mechanics reference",
+          "usage": "Use only for original vehicle/racing features; investigate controls, camera, GridMap and particles with touch and performance gates. Do not reuse demo layout or visual identity."
         }
       ]
     }

@@ -134,8 +134,8 @@
       "id": "HungryProton/scatter",
       "url": "https://github.com/HungryProton/scatter",
       "status": "candidate",
-      "license": null,
-      "version": null,
+      "license": "MIT addon; bundled textures may carry separate Textures.com terms",
+      "version": "7198cc00078ebde61307578137c3f35223c6e438",
       "android_verified": false
     },
     {
@@ -462,8 +462,8 @@
       "id": "RodZill4/material-maker",
       "url": "https://github.com/RodZill4/material-maker",
       "status": "candidate",
-      "license": null,
-      "version": null,
+      "license": "MIT unless otherwise specified; verify per-file materials/assets",
+      "version": "bc8ed144edba4229d50913ad485664b7bc40b6af",
       "android_verified": false
     },
     {
@@ -1033,6 +1033,142 @@
       "status": "candidate",
       "license": "Apache-2.0 code/skills; review bundled materials and references separately",
       "version": "2edd54a2af7234030770e862b155057df79988be",
+      "android_verified": false
+    },
+    {
+      "id": "jrouwe/JoltPhysics",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "status": "candidate",
+      "license": "MIT code; verify dependencies",
+      "version": "71ce8f55cefc1abcbbf12b14cba87492583fcc2c",
+      "android_verified": false
+    },
+    {
+      "id": "dimforge/rapier",
+      "url": "https://github.com/dimforge/rapier",
+      "status": "candidate",
+      "license": "Apache-2.0 code; verify dependencies",
+      "version": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+      "android_verified": false
+    },
+    {
+      "id": "KenneyNL/Starter-Kit-3D-Platformer",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "status": "candidate",
+      "license": "MIT code; README identifies bundled sprites/models/SFX as CC0; verify file provenance",
+      "version": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+      "android_verified": false
+    },
+    {
+      "id": "godotengine/godot",
+      "url": "https://github.com/godotengine/godot",
+      "status": "candidate",
+      "license": "MIT code; retain third-party notices",
+      "version": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+      "android_verified": false
+    },
+    {
+      "id": "TokisanGames/Terrain3D",
+      "url": "https://github.com/TokisanGames/Terrain3D",
+      "status": "candidate",
+      "license": "MIT code; review assets/dependencies",
+      "version": "ea9067bfcecf8f91d2db0cf96697b4ff7010f5a7",
+      "android_verified": false
+    },
+    {
+      "id": "KenneyNL/Starter-Kit-City-Builder",
+      "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+      "status": "candidate",
+      "license": "MIT code; README identifies bundled assets as CC0; verify file provenance",
+      "version": "4535092b740b378b700efd9df9e27a631815b84a",
+      "android_verified": false
+    },
+    {
+      "id": "nerfstudio-project/gsplat",
+      "url": "https://github.com/nerfstudio-project/gsplat",
+      "status": "candidate",
+      "license": "Apache-2.0 code; separately verify captures, data and dependencies",
+      "version": "512d366b67073d77ca099ede742683c165dfc23b",
+      "android_verified": false
+    },
+    {
+      "id": "nerfstudio-project/nerfstudio",
+      "url": "https://github.com/nerfstudio-project/nerfstudio",
+      "status": "candidate",
+      "license": "Apache-2.0 code; verify models/data/dependencies",
+      "version": "50e0e3c70c775e89333256213363badbf074f29d",
+      "android_verified": false
+    },
+    {
+      "id": "isl-org/Open3D-ML",
+      "url": "https://github.com/isl-org/Open3D-ML",
+      "status": "candidate",
+      "license": "MIT license file; GitHub metadata NOASSERTION; verify all files/models/data",
+      "version": "a3d0f7a51d4eef0b94b9000a7d74af05e2d54c4f",
+      "android_verified": false
+    },
+    {
+      "id": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "status": "candidate",
+      "license": "MIT code; verify examples/assets",
+      "version": "66e8c9b1d96946332886b8d14f13aff911b8efc1",
+      "android_verified": false
+    },
+    {
+      "id": "VAST-AI-Research/TripoSR",
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "status": "candidate",
+      "license": "MIT per upstream code/model statement; verify weights, dependencies and inputs",
+      "version": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "android_verified": false
+    },
+    {
+      "id": "TencentARC/InstantMesh",
+      "url": "https://github.com/TencentARC/InstantMesh",
+      "status": "candidate",
+      "license": "Apache-2.0 code metadata; verify pretrained weights and dependencies separately",
+      "version": "08822c52fdc399b93ea00e4fa9e596344ed52ccc",
+      "android_verified": false
+    },
+    {
+      "id": "microsoft/TRELLIS",
+      "url": "https://github.com/microsoft/TRELLIS",
+      "status": "candidate",
+      "license": "MIT code; verify weights, submodules, dependencies and outputs separately",
+      "version": "193e0502b5cb3eb5997ec457d5340e95d09b158e",
+      "android_verified": false
+    },
+    {
+      "id": "CoplayDev/unity-mcp",
+      "url": "https://github.com/CoplayDev/unity-mcp",
+      "status": "candidate",
+      "license": "MIT code metadata; verify plugins/services separately",
+      "version": "0572c1f659fbebbb2712f71bc5ce29ad39d2f244",
+      "android_verified": false
+    },
+    {
+      "id": "BabylonJS/Babylon.js",
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "status": "candidate",
+      "license": "Apache-2.0 code; verify dependencies/examples/assets",
+      "version": "7a9e88ed79c0498225f288a0d314a6b382a84fed",
+      "android_verified": false
+    },
+    {
+      "id": "htdt/godogen",
+      "url": "https://github.com/htdt/godogen",
+      "status": "candidate",
+      "license": "MIT code; verify separate asset generation dependencies, models and outputs",
+      "version": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "android_verified": false
+    },
+    {
+      "id": "KenneyNL/Starter-Kit-Racing",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Racing",
+      "status": "candidate",
+      "license": "MIT code; README identifies bundled models/SFX as CC0; verify file provenance",
+      "version": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
       "android_verified": false
     }
   ],
