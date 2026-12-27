@@ -263,3 +263,53 @@ See [build review pipeline and tool selection](build-review-and-improvement.md).
 - [Trivy](https://github.com/aquasecurity/trivy) — P2; Dependency, config and SBOM scan when appropriate; examine findings and avoid duplicate security tooling.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) — P1; Scan repository changes for secrets without printing raw secrets; preserve least-privilege access.
 - [Playwright upstream](https://github.com/microsoft/playwright) — P2; Browser/web game regression and screenshot tests, not a native Android or Godot emulator substitute.
+
+## Studio motion, cinematics, audio and VFX
+
+See [canonical upstream snapshots, licenses, provider parity and project pilots](studio-motion-and-cinematics.md).
+
+- [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) — P2; Desktop cinematic authoring.
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — P2; Desktop marketing video authoring.
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — P1; Desktop Blender authoring / MCP.
+- [Manim Community](https://github.com/ManimCommunity/manim) — P2; Desktop procedural animation.
+- [PixelFX](https://github.com/patch-gg/pixelfx) — P1; Desktop VFX export / compatible 2D runtime.
+- [librosa](https://github.com/librosa/librosa) — P2; Offline audio analysis.
+- [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — P2; React Three Fiber / web prototyping.
+
+## Studio motion capture, game rigs, cloth and terrain
+
+See [follow-up pilots and reel-inspired shared workflows](studio-motion-and-cinematics.md#follow-up-resource-discovery-game-rigs-creature-motion-cloth-and-terrain-2026-12-26).
+
+- [Video2Rig](https://github.com/canitcode/video2rig) — P1; Offline Blender motion authoring; GPU-assisted per-character training.
+- [GameRig](https://github.com/Arminando/GameRig) — P1; Desktop Blender Rigify feature set.
+- [ZOZO Contact Solver](https://github.com/st-tech/ppf-contact-solver) — P2; Experimental offline cloth/contact simulation.
+- [Cartoon Terrain Studio](https://github.com/idlerunner00/cartoon-terrain-studio) — P2; Desktop standalone Godot .NET 2.5D terrain authoring/reference.
+
+## Studio engine-aware agent skills and playtest loops
+
+- [Awesome GameDev Agent Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — P1; Portable skills/router and bounded Game Loop for Claude Code and Codex. [Review and usage](studio-motion-and-cinematics.md#engine-aware-gamedev-agent-skills).
+
+## Studio 3D world building, physics, geometry and engine references
+
+See the [20-repository review, pinned snapshots and shared adoption guidance](studio-world-building-resources.md).
+
+- [Jolt Physics](https://github.com/jrouwe/JoltPhysics) — P1; Native rigid-body physics library and Godot engine reference.
+- [Rapier](https://github.com/dimforge/rapier) — P2; Rust 2D/3D physics and WASM reference.
+- [Kenney Starter Kit 3D Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer) — P1; Godot starter mechanics reference.
+- [Godot Engine](https://github.com/godotengine/godot) — P1; Official Godot source, engine reference.
+- [Terrain3D](https://github.com/TokisanGames/Terrain3D) — P1; Godot high-performance terrain GDExtension.
+- [ProtonScatter](https://github.com/HungryProton/scatter) — P1; Godot procedural scene scattering addon (GitHub mirror).
+- [Material Maker](https://github.com/RodZill4/material-maker) — P1; Desktop procedural material and texture authoring.
+- [Kenney Starter Kit City Builder](https://github.com/KenneyNL/Starter-Kit-City-Builder) — P1; Godot building and persistence mechanics reference.
+- [gsplat](https://github.com/nerfstudio-project/gsplat) — P3; CUDA Gaussian-splatting research/desktop authoring.
+- [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio) — P3; Desktop NVIDIA/CUDA neural scene reconstruction.
+- [Open3D-ML](https://github.com/isl-org/Open3D-ML) — P3; Research point-cloud processing and segmentation.
+- [Three.js](https://github.com/mrdoob/three.js) — P2; Web 3D rendering and prototype library.
+- [TripoSR](https://github.com/VAST-AI-Research/TripoSR) — P1; Local single-image 3D reconstruction candidate.
+- [InstantMesh](https://github.com/TencentARC/InstantMesh) — P2; GPU single-image multi-view mesh reconstruction.
+- [TRELLIS](https://github.com/microsoft/TRELLIS) — P1; GPU 3D generation/reconstruction authoring candidate.
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — P1; Existing reviewed desktop authoring candidate.
+- [Unity MCP](https://github.com/CoplayDev/unity-mcp) — P2; Editor bridge for already-approved Unity projects.
+- [Babylon.js](https://github.com/BabylonJS/Babylon.js) — P2; Browser 3D game/rendering engine.
+- [Godogen](https://github.com/htdt/godogen) — P1; Cross-engine agent skills and asset authoring guidance.
+- [Kenney Starter Kit Racing](https://github.com/KenneyNL/Starter-Kit-Racing) — P2; Godot vehicle-control and track-building mechanics reference.

@@ -54,5 +54,18 @@ class VisualReviewTests(unittest.TestCase):
         self.assertTrue(any(x.get("id")==PROFILE["id"] for x in registry["resources"]))
 
 
+    def test_reference_targets_are_immutable_and_not_production_assets(self):
+        refs = PROFILE["approved_visual_targets"]
+        self.assertEqual({r["category"] for r in refs}, {"characters", "fauna", "environment"})
+        self.assertEqual(len(refs), 3)
+        self.assertEqual(len({r["sha256"] for r in refs}), 3)
+        for ref in refs:
+            self.assertRegex(ref["commit"], r"^[a-f0-9]{40}$")
+            self.assertRegex(ref["sha256"], r"^[a-f0-9]{64}$")
+            self.assertEqual(ref["status"], "owner_approved_visual_target_only")
+            self.assertIs(ref["production_asset"], False)
+            self.assertTrue(ref["path"].endswith(".png"))
+
+
 if __name__ == "__main__":
     unittest.main()
