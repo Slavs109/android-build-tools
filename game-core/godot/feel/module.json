@@ -1,0 +1,23 @@
+{
+  "name": "feel",
+  "version": "1.0.0",
+  "files": ["game_feel.gd", "sfx.gd", "hud.gd", "feel_test.gd", "module.json"],
+  "depends": [],
+  "engine": "Godot 4.8 (gl_compatibility)",
+  "platforms": ["android", "linux", "windows"],
+  "config": {
+    "game_feel": {"reduced_motion": false, "vibration": true},
+    "sfx": {"muted": false},
+    "hud": {"reduced_motion": false}
+  },
+  "interface": {
+    "game_feel.gd": ["reduced_motion", "vibration", "hit_stop(s)", "shake(strength)", "camera_offset()", "burst(parent, at, color, amount)", "popup(parent, at, text, color)", "haptic(ms)"],
+    "sfx.gd": ["play(name)", "set_night(on)", "muted", "stream(name)"],
+    "hud.gd": ["signals attack_pressed interact_pressed inventory_pressed dodge_pressed save_pressed", "move_vector()", "set_health(hp, max)", "set_coins(n)", "set_quests(list)", "set_clock(hour, day)", "toast(text)", "show_dialog(who, text)", "hide_dialog()", "set_prompt(text)", "toggle_inventory(items)", "show_banner(title, text)", "layout(view, insets)"]
+  },
+  "performance": "Effects are pooled (12 particle emitters, 16 popups). Audio is synthesized once at startup on the main thread; startup cost is not yet measured on a device.",
+  "limitations": "Haptics need the Android VIBRATE permission. HUD layout assumes a landscape viewport at least 1280x720 units (stretch aspect expand). Not yet reviewed on a rendered screen or a phone.",
+  "license": "MIT-studio",
+  "tests": ["feel_test.gd"],
+  "compatible": "Godot 4.8"
+}
