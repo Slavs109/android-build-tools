@@ -2,3 +2,4 @@ __pycache__/
 *.jks
 *.keystore
 studio-tasks.json.lock
+build/

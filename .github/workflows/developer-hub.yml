@@ -17,6 +17,10 @@ jobs:
         with:
           name: developer-hub
           path: hub/
+      - run: python3 studio/monitor.py --out hub
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: cat hub/monitor.md >> "$GITHUB_STEP_SUMMARY"
       - run: python3 studio/dashboard.py --status hub/status.json --out hub
       - uses: actions/upload-artifact@v4
         with:

@@ -1,0 +1,7 @@
+[
+ {"repo":"Slavs109/tiny-kingdom","engine":"native Android (Java)","priority":1,"state":"No verified release yet"},
+ {"repo":"Slavs109/wizard-chess-shattered-kingdoms","engine":"Godot","priority":2,"state":"Foundation; chess core extracted to game-core"},
+ {"repo":"Slavs109/Sodoku","engine":"native Android + WebView","priority":3,"state":"Puzzle arcade; preview builds only"},
+ {"repo":"Slavs109/little-blacksmith","engine":"unchecked","priority":4,"state":"Not audited"},
+ {"repo":"Slavs109/android-build-tools","engine":"studio","priority":0,"state":"Shared infrastructure"}
+]
