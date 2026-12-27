@@ -1428,6 +1428,66 @@
           "usage": "Prototype interactions, physics and collisions for web previews only; keep Godot/native physics for Android games unless architecture and benchmarks justify a change."
         }
       ]
+    },
+    {
+      "category": "Studio: Motion capture, game rigs, cloth and terrain",
+      "resources": [
+        {
+          "name": "Video2Rig",
+          "url": "https://github.com/canitcode/video2rig",
+          "status": "candidate",
+          "license": "AGPL-3.0 tool; separate model/dependency terms",
+          "priority": "P1",
+          "review_commit": "2b94937fb532942ad8c54958d4263fcbf87d44da",
+          "scope": "Offline Blender motion authoring; GPU-assisted per-character training",
+          "usage": "Retarget rights-cleared first-frame motion video to original creature rigs, review and export editable Blender Actions; no hosted API or Android runtime implied."
+        },
+        {
+          "name": "GameRig",
+          "url": "https://github.com/Arminando/GameRig",
+          "status": "candidate",
+          "license": "GPL-2.0 (GitHub metadata); separate Rigify and asset terms",
+          "priority": "P1",
+          "review_commit": "f5529583aae75c304f70cc258a341fa1e51cea6b",
+          "scope": "Desktop Blender Rigify feature set",
+          "usage": "Evaluate game-friendly deformation bone hierarchy, rig variants and exports against existing citizen and fauna rigs; preserve approved skeleton and retarget compatibility."
+        },
+        {
+          "name": "ZOZO Contact Solver",
+          "url": "https://github.com/st-tech/ppf-contact-solver",
+          "status": "candidate",
+          "license": "Apache-2.0 code; verify dependencies/assets separately",
+          "priority": "P2",
+          "review_commit": "b015a3936bc493aa2b8669d573ef27a701476ffb",
+          "scope": "Experimental offline cloth/contact simulation",
+          "usage": "Evaluate local Blender cloth and contact caches for capes, robes, flags and outfits; no real-time mobile solver, remote compute or production adoption without validation."
+        },
+        {
+          "name": "Cartoon Terrain Studio",
+          "url": "https://github.com/idlerunner00/cartoon-terrain-studio",
+          "status": "candidate",
+          "license": "MIT code; review THIRD_PARTY_NOTICES.md",
+          "priority": "P2",
+          "review_commit": "7aa76ad58d4a31c4a9441f5718e8c3a31d6349a1",
+          "scope": "Desktop standalone Godot .NET 2.5D terrain authoring/reference",
+          "usage": "Evaluate seeded generation, map editing, terrain/river/vegetation techniques and exported map data where compatible; do not port its cartoon visual style or C# stack wholesale."
+        }
+      ]
+    },
+    {
+      "category": "Studio: Engine-aware agent skills and playtest loops",
+      "resources": [
+        {
+          "name": "Awesome GameDev Agent Skills",
+          "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+          "status": "candidate",
+          "license": "Apache-2.0 code/skills; review bundled materials and references separately",
+          "priority": "P1",
+          "review_commit": "2edd54a2af7234030770e862b155057df79988be",
+          "scope": "Portable Agent Skills for Claude Code and Codex; engine-aware routing and iterative playable-build improvement",
+          "usage": "Review the pinned router and specialist skills; load only matching engine/version and discipline; evaluate Game Loop with approved bounded milestones and existing studio QA/release gates. No automatic installation or engine migration."
+        }
+      ]
     }
   ]
 }

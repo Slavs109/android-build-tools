@@ -994,6 +994,46 @@
       "license": "MIT wrapper; verify Rapier/WASM dependencies separately",
       "version": "ae5c3fede5ca489fd7eaa8271e9d9c5eabc88e98",
       "android_verified": false
+    },
+    {
+      "id": "canitcode/video2rig",
+      "url": "https://github.com/canitcode/video2rig",
+      "status": "candidate",
+      "license": "AGPL-3.0 tool; separate model/dependency terms",
+      "version": "2b94937fb532942ad8c54958d4263fcbf87d44da",
+      "android_verified": false
+    },
+    {
+      "id": "Arminando/GameRig",
+      "url": "https://github.com/Arminando/GameRig",
+      "status": "candidate",
+      "license": "GPL-2.0 (GitHub metadata); separate Rigify and asset terms",
+      "version": "f5529583aae75c304f70cc258a341fa1e51cea6b",
+      "android_verified": false
+    },
+    {
+      "id": "st-tech/ppf-contact-solver",
+      "url": "https://github.com/st-tech/ppf-contact-solver",
+      "status": "candidate",
+      "license": "Apache-2.0 code; verify dependencies/assets separately",
+      "version": "b015a3936bc493aa2b8669d573ef27a701476ffb",
+      "android_verified": false
+    },
+    {
+      "id": "idlerunner00/cartoon-terrain-studio",
+      "url": "https://github.com/idlerunner00/cartoon-terrain-studio",
+      "status": "candidate",
+      "license": "MIT code; review THIRD_PARTY_NOTICES.md",
+      "version": "7aa76ad58d4a31c4a9441f5718e8c3a31d6349a1",
+      "android_verified": false
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "status": "candidate",
+      "license": "Apache-2.0 code/skills; review bundled materials and references separately",
+      "version": "2edd54a2af7234030770e862b155057df79988be",
+      "android_verified": false
     }
   ],
   "modules": [

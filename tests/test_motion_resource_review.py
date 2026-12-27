@@ -1,4 +1,4 @@
-"""Ensure the seven motion resource registrations remain aligned."""
+"""Ensure motion and related resource registrations remain aligned."""
 import json
 import unittest
 from pathlib import Path
@@ -11,7 +11,12 @@ IDS = [
     "ManimCommunity/manim",
     "patch-gg/pixelfx",
     "librosa/librosa",
-    "pmndrs/react-three-rapier"
+    "pmndrs/react-three-rapier",
+    "canitcode/video2rig",
+    "Arminando/GameRig",
+    "st-tech/ppf-contact-solver",
+    "idlerunner00/cartoon-terrain-studio",
+    "gamedev-skills/awesome-gamedev-agent-skills",
 ]
 
 class MotionResourceReviewTest(unittest.TestCase):
@@ -40,7 +45,16 @@ class MotionResourceReviewTest(unittest.TestCase):
         self.assertTrue((ROOT / guide).is_file())
         for name in ("AGENTS.md", "CLAUDE.md"):
             self.assertIn(guide, (ROOT / name).read_text())
+            self.assertIn("Reel-inspired rig, cloth, terrain and iterative review workflows", (ROOT / name).read_text())
         content = (ROOT / guide).read_text()
+        self.assertIn("Timestamped gameplay and animation review", content)
+        self.assertIn("Model-version prompt and skill audit", content)
+        self.assertIn("Reference-driven animation iteration", content)
+        self.assertIn("Quantified animation direction", content)
+        self.assertIn("Controlled visual upgrade pass", content)
+        self.assertIn("Engine-aware GameDev Agent Skills", content)
+        for name in ("AGENTS.md", "CLAUDE.md"):
+            self.assertIn("Quantified animation, controlled visual polish and game skill routing", (ROOT / name).read_text())
         for id_ in IDS:
             self.assertIn("https://github.com/" + id_, content)
 
