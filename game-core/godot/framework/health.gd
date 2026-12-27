@@ -55,3 +55,8 @@ func _int(d: Dictionary, key: String, fallback: int) -> int:
 	if v is int or (v is float and is_finite(v)):
 		return int(v)
 	return fallback
+
+
+## Brings a dead actor back at full health; heal() deliberately refuses to.
+func revive() -> void:
+	hp = max_hp

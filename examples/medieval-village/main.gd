@@ -75,6 +75,13 @@ func _ready() -> void:
 		_load()
 	_refresh_hud()
 
+## Save when Android backgrounds or closes the app, so progress is never lost.
+func _notification(what: int) -> void:
+	if bot or player == null:
+		return
+	if what in [NOTIFICATION_APPLICATION_PAUSED, NOTIFICATION_WM_GO_BACK_REQUEST, NOTIFICATION_WM_CLOSE_REQUEST]:
+		save_game()
+
 # ---------- world construction ----------
 
 func _environment() -> void:
@@ -181,6 +188,9 @@ func place(asset: String, at: Vector3, rot: float, size: float, radius: float) -
 	node.rotation.y = rot
 	node.scale = Vector3.ONE * size
 	add_child(node)
+	if not asset.begins_with("building"):
+		for mi: MeshInstance3D in node.find_children("*", "MeshInstance3D", true, false):
+			mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	if asset.begins_with("tree") or asset.begins_with("hills") or asset.begins_with("mountain") or asset == "tent":
 		_tint(node, FOLIAGE_TINT)
 	if radius > 0.0:
@@ -410,6 +420,8 @@ func nearest_talker() -> Actor:
 	return best
 
 func interact() -> void:
+	if health.is_dead():
+		return
 	if chest and not chest_open and player.position.distance_to(world.chest.pos) < 2.6:
 		chest_open = true
 		player.act("Interact")
@@ -464,7 +476,7 @@ func _refresh_hud() -> void:
 
 func save_game() -> void:
 	var data := {"seed": seed_value, "coins": coins, "inventory": inventory.to_dict(), "health": health.to_dict(),
-		"quests": quests.to_dict(), "chest": chest_open, "hour": day.hour, "won": won,
+		"quests": quests.to_dict(), "chest": chest_open, "hour": day.hour, "day": day.day, "won": won,
 		"pos": [player.position.x, player.position.z],
 		"loot": loot.map(func(l): return l.data.id),
 		"dead": enemies.filter(func(e): return e.data.health.is_dead()).map(func(e): return e.data.id)}
@@ -480,10 +492,12 @@ func _load() -> void:
 	day.hour = data.hour
 	inventory.from_dict(data.inventory)
 	health.from_dict(data.health)
-	if health.is_dead():
-		health.heal(health.max_hp)
 	quests.from_dict(data.quests)
 	player.position = Vector3(data.pos[0], 0, data.pos[1])
+	day.day = int(data.get("day", 1))
+	if health.is_dead():  # saved while down: wake in the square
+		health.revive()
+		player.position = nav_point(world.spawn)
 	chest_open = data.chest
 	if chest_open and chest:
 		chest.scale.y *= 0.8
@@ -501,6 +515,8 @@ func _load() -> void:
 # ---------- simulation ----------
 
 func _physics_process(delta: float) -> void:
+	if hud.inventory_open():  # the world waits while the bag is open
+		return
 	attack_cd.tick(delta)
 	dodge_cd.tick(delta)
 	day.advance(delta)
@@ -560,6 +576,8 @@ func _player(delta: float) -> void:
 	hud.set_prompt(prompt)
 
 func _visits() -> void:
+	if health.is_dead():
+		return
 	if player.position.distance_to(world.camp.pos) < 8.0:
 		_progress("visit", "camp")
 	for b in world.buildings:
@@ -645,17 +663,20 @@ func _strike_later(e: Actor) -> void:
 	feel.popup(self, player.position + Vector3(0, 2.3, 0), str(dealt), Color(1.0, 0.3, 0.3))
 	_refresh_hud()
 	if health.is_dead():
-		player.busy = 0.0
-		player.act("Death_A")
-		player.busy = 9999.0
-		hud.show_banner("You fell", "You wake in the village square.")
-		await get_tree().create_timer(3.0).timeout
-		player.busy = 0.0
-		player.position = nav_point(world.spawn)
-		health.heal(health.max_hp)
-		_refresh_hud()
+		die()
 	else:
 		player.act("Hit_A", 1.6)
+
+func die() -> void:
+	player.busy = 0.0
+	player.act("Death_A")
+	player.busy = 9999.0
+	hud.show_banner("You fell", "You wake in the village square.")
+	await get_tree().create_timer(3.0).timeout
+	player.busy = 0.0
+	player.position = nav_point(world.spawn)
+	health.revive()
+	_refresh_hud()
 
 func _process(delta: float) -> void:
 	_guide()

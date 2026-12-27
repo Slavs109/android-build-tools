@@ -71,6 +71,11 @@ func _fight_nearby() -> bool:
 func _play() -> void:
 	var log: Array = []
 	var world: Dictionary = game.world
+	# Die once first: the player must come back and be able to play.
+	game.health.damage(100000)
+	game.die()
+	await get_tree().create_timer(4.0, false, true).timeout
+	var respawned: bool = not game.health.is_dead()
 	if await _walk_to(game.nav_point(world.chest.pos), 2.2):
 		game.interact()
 	for q in game.quests.all():
@@ -129,7 +134,8 @@ func _play() -> void:
 	var report := {"seed": game.seed_value, "game_seconds": snappedf(elapsed, 0.1), "quests": log,
 		"all_done": game.quests.all().all(func(q): return q.done), "save_roundtrip": game.coins == before,
 		"stuck": stuck, "hp": game.health.hp}
-	var passed: bool = not log.is_empty() and log.all(func(q): return q.done) and report.save_roundtrip
+	report.respawned = respawned
+	var passed: bool = respawned and not log.is_empty() and log.all(func(q): return q.done) and report.save_roundtrip
 	report.passed = passed
 	print("BOT " + JSON.stringify(report))
 	get_tree().quit(0 if passed else 1)
