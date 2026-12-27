@@ -128,5 +128,23 @@
   "check": "Same APK smoke test passed with swangle_indirect",
   "prevent": "android_smoke.sh fails on shader link errors",
   "source": "android-build-tools PR #2"
+ },
+ {
+  "id": "godot-bake-lowpoly-models",
+  "kind": "success",
+  "title": "Bake primitive-built models into one vertex-coloured mesh each",
+  "tags": [
+   "godot",
+   "android",
+   "performance",
+   "art"
+  ],
+  "status": "verified",
+  "symptoms": "Scenery built from many MeshInstance3D primitives costs one draw call per part",
+  "cause": "Each part is drawn separately",
+  "solution": "Collect primitive mesh arrays with per-vertex colour into one ArrayMesh per model; use MultiMesh for ground clutter",
+  "check": "Desktop Godot 4.8 build, grown village: draw calls 1329 to 499, triangles 145k to 220k. Godot 4.5.1 CI emulator run passed. Not measured on a phone",
+  "prevent": "Print RenderingServer draw calls in capture scripts and compare against a baseline",
+  "source": "Slavs109/tiny-kingdom@8128c71 scripts/art.gd (owner-project code, immutable reference)"
  }
 ]
