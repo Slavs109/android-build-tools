@@ -21,6 +21,7 @@ def collect(status=None):
         "agents": {"claude": len(list((ROOT / ".claude/agents").glob("*.md"))),
                    "codex": len(list((ROOT / ".codex/agents").glob("*.toml"))), "generated_roles": len(roles)},
         "skills": sorted(p.parent.name for p in (ROOT / ".claude/skills").glob("*/SKILL.md")),
+        "capabilities": json.loads((ROOT / "studio/capabilities.json").read_text()),
         "projects": json.loads(status.read_text()) if status and status.exists() else [],
         "commit": subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"],
                                  capture_output=True, text=True).stdout.strip(),
@@ -42,6 +43,7 @@ def render(d):
             f"<h1>Studio dashboard</h1><p>Snapshot {html.escape(d['generated'])}, commit {html.escape(d['commit'])}</p>"
             f"<p>Agents: {d['agents']['claude']} Claude, {d['agents']['codex']} Codex. "
             f"Skills: {html.escape(', '.join(d['skills']))}</p>"
+            "<h2>Capabilities</h2>" + table(("Capability", "State", "Note"), d["capabilities"]) +
             "<h2>Projects and quality</h2>" + (table(("Project", "Latest workflow", "APK release", "Quality score"), projects)
                                                if projects else "<p>No project data in this snapshot.</p>")
             + "<h2>Tools on the machine that built this page</h2>"
