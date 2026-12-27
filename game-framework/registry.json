@@ -929,6 +929,15 @@
       "license": "Apache-2.0",
       "version": "758d2a26ba923120bd214c04d7f626183bdbaa05",
       "android_verified": false
+    },
+    {
+      "id": "semi-realistic-3d-chibi-fantasy",
+      "url": "https://github.com/Slavs109/android-build-tools/blob/main/docs/art/semi-realistic-3d-chibi-fantasy.md",
+      "status": "owner_approved_direction_samples_pending",
+      "license": null,
+      "version": "1",
+      "android_verified": false,
+      "asset_profile": "game-assets/styles/semi-realistic-3d-chibi-fantasy.json"
     }
   ],
   "modules": [
