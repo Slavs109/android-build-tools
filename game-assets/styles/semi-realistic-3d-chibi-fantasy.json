@@ -148,6 +148,52 @@
       "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035078821",
       "verification": "Godot headless import and clips passed; capture job completed with evidence artifact 17946022532",
       "review_note": "Independent actual Godot REVISE: fuller tail and markings improved; repeating diagonal stripes, pointed feet, hard seams/apparent lack of foot contact remain. Mobile profile still pending."
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "owner_visual_approval": false,
+      "mobile_verified": false,
+      "branch": "frontier-humanoid-alt-lookdev",
+      "commit": "32fa2a93ed94db3a6582df6c197054ae36586e6a",
+      "path": "assets/3d/frontier-humanoid-alt-lookdev",
+      "asset": "frontier-alt.glb",
+      "asset_sha256": "89f5af488bf246d7c45ff8fc176f0045e48403e6968960afa5281864e3550803",
+      "status": "independent_revise_alternative_base_not_approved",
+      "triangle_count": 37140,
+      "joints": 16,
+      "head_ratio": null,
+      "nominal_ratio_diagnostic": 3.67,
+      "source_asset": {
+        "url": "https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/3dobjs/base.obj",
+        "license": "CC0-1.0",
+        "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+        "license_evidence": "assets/3d/frontier-humanoid-alt-lookdev/README.md"
+      },
+      "verification": "Godot 4.8 headless import and instantiation; two Blender render attempts independently reviewed. No rendered Godot graphical evidence or animation clips. Procedural bump not baked/exported.",
+      "review_note": "REVISE: improved anatomical nose, lips, jaw and fingers, but protruding eyes, scalp intersection, floating belt, clipping boots/garments, plain materials; geometry over close and standard budgets. Anatomical chin landmark not independently measured."
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "owner_visual_approval": false,
+      "mobile_verified": false,
+      "branch": "frontier-chibi-fantasy",
+      "commit": "b8b1e0a66a9b9420bf1b4f4c07da31ea7db2d4fe",
+      "path": "assets/3d/frontier-lookdev",
+      "status": "desktop_capture_leak_repaired_visual_revise_not_approved",
+      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035437780",
+      "evidence_artifact": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035437780/artifacts/17945787368",
+      "visible_triangles_range": [
+        203972,
+        225024
+      ],
+      "draw_calls_range": [
+        100,
+        110
+      ],
+      "head_ratio": null,
+      "verification": "Five software Compatibility game captures, 30 animation/PBR checks, capture logs zero GL texture leak errors. Exact desktop scene/no-capture and mutate+capture probes passed. Intentional legacy swap+capture reproducer retained two 349524-byte GL texture errors; isolated from repaired path.",
+      "diagnostic_run": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035273371",
+      "review_note": "Desktop capture leak repaired by retaining sky material and mutating values; old scenario reproduces underlying path. Applies only to verified desktop capture. Underlying C03 asset independent REVISE still applies; no graphic style, anatomy, deformation or mobile approval."
     }
   ],
   "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
