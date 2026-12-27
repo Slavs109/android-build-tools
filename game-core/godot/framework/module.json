@@ -1,0 +1,104 @@
+{
+ "name": "framework",
+ "version": "0.1.0",
+ "files": [
+  "cooldown.gd",
+  "day_night.gd",
+  "event_bus.gd",
+  "framework_test.gd",
+  "health.gd",
+  "inventory.gd",
+  "npc_brain.gd",
+  "object_pool.gd",
+  "quest_log.gd",
+  "state_machine.gd"
+ ],
+ "depends": [],
+ "engine": "Godot 4.8",
+ "platforms": [
+  "android",
+  "desktop"
+ ],
+ "config": {
+  "day_night.day_length": "seconds per game day (default 600)",
+  "health.BLOCK_FACTOR": 0.25
+ },
+ "interface": {
+  "event_bus.gd": [
+   "on(event,cb)",
+   "off(event,cb)",
+   "emit_event(event,data)"
+  ],
+  "state_machine.gd": [
+   "add_state(name,enter,update,exit)",
+   "go(name)->bool",
+   "update(dt)",
+   "state",
+   "time_in_state"
+  ],
+  "object_pool.gd": [
+   "_init(factory,reset)",
+   "acquire()",
+   "release(obj)",
+   "size() idle objects"
+  ],
+  "inventory.gd": [
+   "add(id,n)",
+   "remove(id,n)->bool",
+   "count(id)",
+   "items()",
+   "to_dict()",
+   "from_dict(d)"
+  ],
+  "health.gd": [
+   "_init(max_hp,armor)",
+   "hp",
+   "max_hp",
+   "damage(amount,blocking)->int",
+   "heal(n)->int",
+   "is_dead()",
+   "to_dict()",
+   "from_dict(d)"
+  ],
+  "cooldown.gd": [
+   "_init(seconds)",
+   "tick(dt)",
+   "ready()",
+   "use()"
+  ],
+  "npc_brain.gd": [
+   "static choose(hour,npc,ctx)->{action,target}"
+  ],
+  "day_night.gd": [
+   "hour",
+   "day",
+   "day_length",
+   "setup(sun,env)",
+   "advance(dt)",
+   "is_night()"
+  ],
+  "quest_log.gd": [
+   "setup(quests)",
+   "active()",
+   "all()",
+   "progress(type,target,n)->ids",
+   "to_dict()",
+   "from_dict(d)"
+  ]
+ },
+ "performance": "No per-frame allocation requirements measured. npc_brain is meant for periodic calls, not every frame.",
+ "limitations": [
+  "day_night does not advance itself; the owner calls advance(dt)",
+  "object_pool does not free idle nodes",
+  "npc_brain does no pathfinding",
+  "quest_log banks only collect and defeat progress for locked quests"
+ ],
+ "license": "MIT-studio",
+ "tests": [
+  "framework_test.gd"
+ ],
+ "compatible": [
+  "procgen",
+  "fx"
+ ]
+}
