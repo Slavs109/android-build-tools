@@ -1,0 +1,28 @@
+{
+  "name": "procgen",
+  "version": "0.1.0",
+  "files": ["world_gen.gd", "world_gen_test.gd", "module.json"],
+  "depends": [],
+  "engine": "Godot 4.8",
+  "platforms": ["android", "linux"],
+  "config": {
+    "size": "half extent in metres, default 42, clamped to 40..60",
+    "homes": "home count requested, clamped to 3..8, default random 5..7",
+    "enemies": "camp skeleton count, clamped to 1..10, default random 4..6"
+  },
+  "interface": [
+    "static generate(seed:int, config:={}) -> Dictionary",
+    "static validate(world) -> Array of problem strings, empty means valid"
+  ],
+  "performance": "Intended for level load, not per frame. validate() flood fills an 85x85 grid. Not measured on a device.",
+  "limitations": [
+    "Flat ground; reachability treats solids as circles on a 1 m grid.",
+    "Fences and mountains have radius 0 (no collision); the game must add its own if wanted.",
+    "rot_y is radians and assumes model fronts face +Z; not checked visually.",
+    "validate() expects the contract's value types; it reports missing top level keys but not missing nested ones.",
+    "Very unlucky seeds are retried with a derived sub-seed, up to 24 times."
+  ],
+  "license": "MIT-studio",
+  "tests": ["world_gen_test.gd"],
+  "compatible": ["gl_compatibility"]
+}
