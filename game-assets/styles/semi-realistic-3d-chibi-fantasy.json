@@ -99,7 +99,7 @@
       "branch": "frontier-chibi-fantasy",
       "commit": "a00a5e5485c7549637f93ba7aa875da4e6415490",
       "path": "assets/3d/frontier-lookdev",
-      "status": "candidate_desktop_scene_budget_pass_visual_pending",
+      "status": "independent_revise_desktop_scene_budget_pass_not_approved",
       "head_ratio": null,
       "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034986281",
       "verification": "Godot software Compatibility capture job completed; five 1280x800 frames, 30 animation tests, 3 PBR imports",
@@ -111,7 +111,16 @@
         100,
         110
       ],
-      "review_note": "Desktop capture triangle and draw-call caps passed, but two GL shutdown texture leak errors of 349524 bytes each remain. No independent visual approval; anatomical ratio and mobile profile still unverified."
+      "review_note": "Independent actual Godot REVISE: clay-like hair/materials, simplified eye/hand/face, fused garment, primitive leaf panels. Desktop capture triangle and draw-call caps passed, but two GL shutdown texture leak errors of 349524 bytes each remain. Anatomical ratio, animated deformation and mobile profile unverified; alternative detailed base in development, no promotion.",
+      "independent_visual_scores": {
+        "anatomy": 2,
+        "material": 2,
+        "environment_coherence": 2,
+        "polish": 2,
+        "silhouette": 3,
+        "readability": 3,
+        "deformation": null
+      }
     },
     {
       "repository": "Slavs109/Sprite-studio",
@@ -138,7 +147,7 @@
       "triangle_count": 3058,
       "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035078821",
       "verification": "Godot headless import and clips passed; capture job completed with evidence artifact 17946022532",
-      "review_note": "Builder identifies source anatomy in need of revision; independent engine visual review and mobile profile pending."
+      "review_note": "Builder REVISE: visible low-poly features, stripy fur and grounding gap; source anatomy needs revision. Independent engine visual review and mobile profile pending."
     }
   ],
   "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
