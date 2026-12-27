@@ -14,7 +14,10 @@ adb shell input tap 400 400
 sleep 5
 adb logcat -d > "$out/logcat.txt"
 grep -E 'TOTAL( PSS)?:' "$out/memory.txt" | head -2 || echo "no memory total reported"
-diagnose() { grep -E "godot|Godot|AndroidRuntime|DEBUG|libc|$pkg" "$out/logcat.txt" | tail -80; }
+diagnose() {
+  echo "--- crash buffer"; adb logcat -b crash -d | head -70
+  echo "--- first engine and fatal lines"; grep -E " godot *:|Godot|SCRIPT ERROR|USER ERROR|Fatal signal|FATAL EXCEPTION|has died" "$out/logcat.txt" | head -60
+}
 adb shell pidof "$pkg" >/dev/null || { echo "FAILED: app is not running"; diagnose; exit 1; }
 if grep -E "FATAL EXCEPTION|SCRIPT ERROR|Parse Error|Fatal signal" "$out/logcat.txt"; then echo "FAILED: errors in logcat"; diagnose; exit 1; fi
 # A black or single-colour screen means the game did not render.
