@@ -1353,6 +1353,81 @@
           "profile": "game-assets/styles/semi-realistic-3d-chibi-fantasy.json"
         }
       ]
+    },
+    {
+      "category": "Studio: Motion, cinematics, audio and VFX",
+      "resources": [
+        {
+          "name": "Lemo-Opuscar",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar",
+          "status": "candidate",
+          "license": "MIT code; CC BY-NC 4.0 docs with film-production permission; CC BY 4.0 eligible demos; third-party exclusions",
+          "priority": "P2",
+          "review_commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+          "scope": "Desktop cinematic authoring",
+          "usage": "Use reviewed style recipes only for original cutscenes, storyboards and trailers; do not redistribute upstream docs or demo assets indiscriminately."
+        },
+        {
+          "name": "Video Shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "status": "candidate",
+          "license": "Apache-2.0 code/docs; separate media licenses",
+          "priority": "P2",
+          "review_commit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+          "scope": "Desktop marketing video authoring",
+          "usage": "Produce editable game trailers, UI showcases and release reels from our own captured gameplay using Remotion."
+        },
+        {
+          "name": "MCP for Blender",
+          "url": "https://github.com/ahujasid/mcp-for-blender",
+          "status": "candidate",
+          "license": "GPL-3.0 (GitHub metadata); separate privacy/service terms",
+          "priority": "P1",
+          "review_commit": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+          "scope": "Desktop Blender authoring / MCP",
+          "usage": "Create and refine original meshes, materials, rigs and animation in isolated Blender scenes; disable telemetry and cloud/internet asset sourcing unless separately authorized."
+        },
+        {
+          "name": "Manim Community",
+          "url": "https://github.com/ManimCommunity/manim",
+          "status": "candidate",
+          "license": "MIT",
+          "priority": "P2",
+          "review_commit": "7c11535be64c452971bb05706e64eaa3f23dde8f",
+          "scope": "Desktop procedural animation",
+          "usage": "Render original animated tutorials, game rules, economy or skill-tree explainers; do not add Python runtime to Android."
+        },
+        {
+          "name": "PixelFX",
+          "url": "https://github.com/patch-gg/pixelfx",
+          "status": "candidate",
+          "license": "MIT code/effects; font excluded",
+          "priority": "P1",
+          "review_commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+          "scope": "Desktop VFX export / compatible 2D runtime",
+          "usage": "Evaluate spritesheet PNG/JSON VFX, impact timing, weather, pickups and spells for compatible 2D projects; use timing ideas and native 3D effects for semi-realistic art."
+        },
+        {
+          "name": "librosa",
+          "url": "https://github.com/librosa/librosa",
+          "status": "candidate",
+          "license": "ISC",
+          "priority": "P2",
+          "review_commit": "052e15f59e858bc32effb31323284a73314eb0c3",
+          "scope": "Offline audio analysis",
+          "usage": "Analyze beat, transient and onset timing of authorized audio; export timestamp metadata for animation, effects and trailers; keep Python tooling out of APKs."
+        },
+        {
+          "name": "React Three Rapier",
+          "url": "https://github.com/pmndrs/react-three-rapier",
+          "status": "candidate",
+          "license": "MIT wrapper; verify Rapier/WASM dependencies separately",
+          "priority": "P2",
+          "review_commit": "ae5c3fede5ca489fd7eaa8271e9d9c5eabc88e98",
+          "scope": "React Three Fiber / web prototyping",
+          "usage": "Prototype interactions, physics and collisions for web previews only; keep Godot/native physics for Android games unless architecture and benchmarks justify a change."
+        }
+      ]
     }
   ]
 }
