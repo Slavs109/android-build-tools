@@ -71,6 +71,74 @@
       "status": "candidate_over_budget_not_approved",
       "owner_visual_approval": false,
       "mobile_verified": false
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "owner_visual_approval": false,
+      "mobile_verified": false,
+      "branch": "frontier-chibi-fantasy",
+      "commit": "9697538918a82a56b88c556cf1314ab14723950c",
+      "path": "assets/3d/frontier-lookdev",
+      "asset": "frontier-citizen-close.glb",
+      "asset_sha256": "f16c3e8aab4d35cadd813b8630d79d978aa2396fe0740ee970b0b225b2ecb81f",
+      "standard_asset_sha256": "154d9f3566be84a725faee0aac357347e75461ecd973ceed0ce04796594515a6",
+      "high_asset_sha256": "b8d48cc97478c58e0b1f113e61fc185e20bd36bc2e668d3ad76882c32cd5f904",
+      "status": "independent_revise_not_approved",
+      "standard_triangles": 4412,
+      "close_triangles": 14156,
+      "head_ratio": null,
+      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034719230",
+      "review_commit": "a00a5e5485c7549637f93ba7aa875da4e6415490",
+      "review_path": "assets/3d/frontier-lookdev/reviews/candidate-02.json",
+      "review_note": "Independent REVISE: anatomical ratio and visual deformation unverified, face/clothing/foliage/material deficiencies. 431515–443223 triangle passes exceeded desktop scene budget; 95–114 draw calls passed. Two GL texture leaks. 30 skeletal clip checks, 95 bones, five PBR channels verified across three imports."
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "owner_visual_approval": false,
+      "mobile_verified": false,
+      "branch": "frontier-chibi-fantasy",
+      "commit": "a00a5e5485c7549637f93ba7aa875da4e6415490",
+      "path": "assets/3d/frontier-lookdev",
+      "status": "candidate_desktop_scene_budget_pass_visual_pending",
+      "head_ratio": null,
+      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034986281",
+      "verification": "Godot software Compatibility capture job completed; five 1280x800 frames, 30 animation tests, 3 PBR imports",
+      "visible_triangles_range": [
+        203972,
+        225024
+      ],
+      "draw_calls_range": [
+        100,
+        110
+      ],
+      "review_note": "Desktop capture triangle and draw-call caps passed, but two GL shutdown texture leak errors of 349524 bytes each remain. No independent visual approval; anatomical ratio and mobile profile still unverified."
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "owner_visual_approval": false,
+      "mobile_verified": false,
+      "commit": "73286c85a8b7daefd173c097e0424f4da719c0cb",
+      "path": "assets/3d/frontier-fauna-lookdev",
+      "asset_id": "frontier-fox-candidate-01",
+      "status": "independent_revise_not_approved",
+      "triangle_count": 2962,
+      "joints": 24,
+      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52034802880",
+      "verification": "Godot import and three animation tests; CI succeeded",
+      "review_note": "Independent Blender visual review REVISE; not approved."
+    },
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "owner_visual_approval": false,
+      "mobile_verified": false,
+      "commit": "77b501915cc74a88453f41f4547116f11f4b420e",
+      "path": "assets/3d/frontier-fauna-lookdev",
+      "asset_id": "frontier-fox-candidate-02",
+      "status": "builder_revise_visual_pending",
+      "triangle_count": 3058,
+      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52035078821",
+      "verification": "Godot headless import and clips passed; capture job completed with evidence artifact 17946022532",
+      "review_note": "Builder identifies source anatomy in need of revision; independent engine visual review and mobile profile pending."
     }
   ],
   "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
