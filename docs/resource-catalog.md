@@ -275,3 +275,16 @@ See [canonical upstream snapshots, licenses, provider parity and project pilots]
 - [PixelFX](https://github.com/patch-gg/pixelfx) — P1; Desktop VFX export / compatible 2D runtime.
 - [librosa](https://github.com/librosa/librosa) — P2; Offline audio analysis.
 - [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — P2; React Three Fiber / web prototyping.
+
+## Studio motion capture, game rigs, cloth and terrain
+
+See [follow-up pilots and reel-inspired shared workflows](studio-motion-and-cinematics.md#follow-up-resource-discovery-game-rigs-creature-motion-cloth-and-terrain-2026-12-26).
+
+- [Video2Rig](https://github.com/canitcode/video2rig) — P1; Offline Blender motion authoring; GPU-assisted per-character training.
+- [GameRig](https://github.com/Arminando/GameRig) — P1; Desktop Blender Rigify feature set.
+- [ZOZO Contact Solver](https://github.com/st-tech/ppf-contact-solver) — P2; Experimental offline cloth/contact simulation.
+- [Cartoon Terrain Studio](https://github.com/idlerunner00/cartoon-terrain-studio) — P2; Desktop standalone Godot .NET 2.5D terrain authoring/reference.
+
+## Studio engine-aware agent skills and playtest loops
+
+- [Awesome GameDev Agent Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — P1; Portable skills/router and bounded Game Loop for Claude Code and Codex. [Review and usage](studio-motion-and-cinematics.md#engine-aware-gamedev-agent-skills).
