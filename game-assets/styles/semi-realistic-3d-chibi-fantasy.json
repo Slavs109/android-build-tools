@@ -497,16 +497,19 @@
       "source_head_raw_sha256": "8e501f3eae1dc291db8f357ac1de6d7e2a6556b923968028fd33ac3c4c870861",
       "source_head_upright_sha256_reported": "710ebd74cab400a6b4e3b132e97edeb5d648de23cd39eef98c49fa637ea3539d",
       "source_head_archive_upright_sha256_documented": "fe63812de83113713bb7cf1eb2087c8f176240ddf2c6162aba96866f5877e89d",
-      "provenance_note": "Raw head SHA matches source archive. The consumed upright GLB hash in hybrid README differs from archived upright hash; reproducibility reconciliation pending. Verified exported hybrid GLB hashes unaffected.",
+      "provenance_note": "Reconciled: exact earlier orientation export 710ebd74... was consumed and archived at provenance commit 9db34785. Final source archive's later color-adjusted export fe63812d... was not used. Raw source SHA matches; tested hybrid runtime blobs unchanged.",
       "authoring_triangles": 75252,
       "close_triangles": 13608,
       "standard_triangles": 4434,
       "joints": 16,
       "animation_clips": 1,
       "head_ratio": null,
-      "verification": "Actual geometry replacement and body rig binding. Godot 4.8 headless accepted three LOD GLBs, 16 bones, unique colored/skinned head surface and animated head quaternion delta 0.02593 rad, 15 body PBR surfaces each. Blender renders independently reviewed; graphical Godot CI and viewer in progress.",
+      "verification": "Actual geometry replacement and body rig binding. Exact Godot CI accepted all three GLBs, 16 bones, unique colored/skinned head surface and animated head quaternion delta 0.02593025378883 rad, 15 body PBR surfaces each; actual graphical viewport captures passed. Independent Blender visual REVISE unchanged; physical-device performance unknown.",
       "review_note": "Independent REVISE strongest friendly integrated face; warm cheeks and smile, but smeared/asymmetric eyes, soft hair, collar seam/cut openings and slender tight clothing. WIP viewer only. Owner rejected prior shown farmer comparison, no approval for this hybrid. No anatomical ratio certification or mobile testing.",
-      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52039128629"
+      "engine_evidence": "https://github.com/Slavs109/Sprite-studio/actions/runs/52039128629",
+      "provenance_archive_commit": "9db34785a403a7888182a76cbb5f18bc5085ceb5",
+      "consumed_source_path": "assets/3d/frontier-hybrid-farmer-lookdev/authoring/head-upright.glb",
+      "evidence_artifact": "https://github.com/Slavs109/Sprite-studio/actions/runs/52039128629/artifacts/17946344888"
     }
   ],
   "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
