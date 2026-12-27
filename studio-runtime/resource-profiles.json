@@ -300,7 +300,7 @@
       "schema_version": 1,
       "repository": "Slavs109/frontier-the-forgotten-realm",
       "target_branch": "claude/prototype",
-      "inspected_commit": "fe1d596d82261c762102366d8c42e623fa8b181b",
+      "inspected_commit": "7d198738e4b47fd6945aa03afc6b25cdc41519d0",
       "mode": "godot",
       "markers": [
         "project.godot",
