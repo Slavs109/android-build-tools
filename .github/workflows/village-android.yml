@@ -97,6 +97,13 @@ jobs:
           set -euo pipefail
           apk=$(find . -name '*.apk'); shot=$(find . -name launch.png)
           sha256sum "$apk" | sed 's|\./||' > SHA256SUMS
-          gh release create "$GITHUB_REF_NAME" "$apk" "$shot" SHA256SUMS --repo "$GITHUB_REPOSITORY" --prerelease \
-            --title "Hollowmere 0.1.0 preview (test build)" \
-            --notes "Studio validation demo, not a production release. Signed with a throwaway test key, so a later build needs this one uninstalled first. Tested: module tests, automated playthrough, install and 65 s launch on an API 35 emulator (ANGLE software graphics). Known: on the emulator's older SwiftShader mode, with 261 fragment uniform vectors, the lighting shader of Godot 4.8 fails to link, even for a one-box scene. Not tested: physical phones, touch play by a person, audio by ear."
+          title="Hollowmere 0.1.0 preview (test build)"
+          notes="Studio validation demo, not a production release. Signed with a throwaway test key, so a later build needs this one uninstalled first. Tested: module tests, automated playthrough, install and 65 s launch on an API 35 emulator (ANGLE software graphics). Known: on the emulator's older SwiftShader mode, with 261 fragment uniform vectors, the lighting shader of Godot 4.8 fails to link, even for a one-box scene. Not tested: physical phones, touch play by a person, audio by ear."
+          # The release may already exist when a person creates the tag from the GitHub releases page.
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$apk" "$shot" SHA256SUMS --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --prerelease --title "$title" --notes "$notes"
+          else
+            gh release create "$GITHUB_REF_NAME" "$apk" "$shot" SHA256SUMS --repo "$GITHUB_REPOSITORY" --prerelease \
+              --title "$title" --notes "$notes"
+          fi
