@@ -13,9 +13,10 @@ adb shell dumpsys meminfo "$pkg" > "$out/memory.txt"
 adb shell input tap 400 400
 sleep 5
 adb logcat -d > "$out/logcat.txt"
-grep -E 'TOTAL( PSS)?:' "$out/memory.txt" | head -2
-adb shell pidof "$pkg" >/dev/null || { echo "FAILED: app is not running"; tail -60 "$out/logcat.txt"; exit 1; }
-if grep -E "FATAL EXCEPTION|SCRIPT ERROR|Parse Error|Fatal signal" "$out/logcat.txt"; then echo "FAILED: errors in logcat"; exit 1; fi
+grep -E 'TOTAL( PSS)?:' "$out/memory.txt" | head -2 || echo "no memory total reported"
+diagnose() { grep -E "godot|Godot|AndroidRuntime|DEBUG|libc|$pkg" "$out/logcat.txt" | tail -80; }
+adb shell pidof "$pkg" >/dev/null || { echo "FAILED: app is not running"; diagnose; exit 1; }
+if grep -E "FATAL EXCEPTION|SCRIPT ERROR|Parse Error|Fatal signal" "$out/logcat.txt"; then echo "FAILED: errors in logcat"; diagnose; exit 1; fi
 # A black or single-colour screen means the game did not render.
 python3 - "$out/launch.png" <<'PY'
 import sys
