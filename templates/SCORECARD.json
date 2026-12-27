@@ -1,0 +1,58 @@
+{
+  "build_sha256": "",
+  "apk": "dist/game.apk",
+  "builder": "",
+  "reviewer": "",
+  "human_playtest": "",
+  "defects": [],
+  "categories": {
+    "graphics_art": {
+      "points": null,
+      "max": 20,
+      "reason": "",
+      "evidence": []
+    },
+    "gameplay_fun": {
+      "points": null,
+      "max": 20,
+      "reason": "",
+      "evidence": []
+    },
+    "animation": {
+      "points": null,
+      "max": 15,
+      "reason": "",
+      "evidence": []
+    },
+    "performance": {
+      "points": null,
+      "max": 10,
+      "reason": "",
+      "evidence": []
+    },
+    "ui_ux": {
+      "points": null,
+      "max": 10,
+      "reason": "",
+      "evidence": []
+    },
+    "content_replay": {
+      "points": null,
+      "max": 10,
+      "reason": "",
+      "evidence": []
+    },
+    "stability": {
+      "points": null,
+      "max": 10,
+      "reason": "",
+      "evidence": []
+    },
+    "audio": {
+      "points": null,
+      "max": 5,
+      "reason": "",
+      "evidence": []
+    }
+  }
+}

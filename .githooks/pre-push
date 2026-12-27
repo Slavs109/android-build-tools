@@ -1,0 +1,8 @@
+#!/bin/sh
+# Agents work on branches; main changes through a pull request.
+while read -r _ _ remote_ref _; do
+  if [ "$remote_ref" = refs/heads/main ]; then
+    echo "Push a claude/ or codex/ branch and open a pull request instead." >&2
+    exit 1
+  fi
+done

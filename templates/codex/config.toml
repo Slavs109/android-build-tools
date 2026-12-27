@@ -1,0 +1,14 @@
+# Loaded by Codex only for trusted projects.
+project_doc_max_bytes = 65536
+
+[mcp_servers.godot]
+command = "npx"
+args = ["-y", "@coding-solo/godot-mcp@0.1.1"]
+
+[mcp_servers.mobile-mcp]
+command = "npx"
+args = ["-y", "@mobilenext/mobile-mcp@1.0.24"]
+
+[mcp_servers.context7]
+command = "npx"
+args = ["-y", "@upstash/context7-mcp@4.9.20"]

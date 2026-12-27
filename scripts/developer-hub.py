@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-import json, subprocess, html, pathlib, datetime
+import argparse, json, subprocess, html, pathlib, datetime
+argparse.ArgumentParser(description="Snapshot public repositories into hub/ (needs gh).").parse_args()
 def api(path):
     return json.loads(subprocess.check_output(["gh","api",path],text=True))
 repos=json.loads(subprocess.check_output(["gh","api","--paginate","--slurp","users/Slavs109/repos?per_page=100"],text=True))

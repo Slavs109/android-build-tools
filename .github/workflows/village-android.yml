@@ -1,0 +1,109 @@
+name: Village demo APK
+on:
+  pull_request:
+    paths: ['examples/medieval-village/**', 'game-core/**', 'game-assets/**', 'studio/android_smoke.sh', '.github/workflows/village-android.yml']
+  push:
+    tags: ['hollowmere-v*']
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: 4.8-stable
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Godot and export templates, checksum verified
+        run: |
+          set -euo pipefail
+          base="https://github.com/godotengine/godot/releases/download/$VERSION"
+          editor="Godot_v${VERSION}_linux.x86_64.zip"; templates="Godot_v${VERSION}_export_templates.tpz"
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$base/$editor"; curl -fsSLO "$base/$templates"; curl -fsSLO "$base/SHA512-SUMS.txt"
+          grep -E " ($editor|$templates)\$" SHA512-SUMS.txt | sha512sum -c -
+          unzip -q "$editor"; unzip -q "$templates"
+          mkdir -p ~/.local/share/godot/export_templates
+          mv templates ~/.local/share/godot/export_templates/${VERSION/-/.}
+          echo "GODOT=$RUNNER_TEMP/Godot_v${VERSION}_linux.x86_64" >> "$GITHUB_ENV"
+      - name: Export a preview-signed APK
+        run: |
+          set -euo pipefail
+          # Throwaway test key, new on every run. This is not a production signature.
+          keytool -genkeypair -keystore "$RUNNER_TEMP/preview.keystore" -storepass android -keypass android \
+            -alias preview -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Preview,O=Studio"
+          export GODOT_ANDROID_KEYSTORE_DEBUG_PATH="$RUNNER_TEMP/preview.keystore"
+          export GODOT_ANDROID_KEYSTORE_DEBUG_USER=preview GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android
+          mkdir -p ~/.config/godot
+          for v in 4 4.8; do
+            printf '[gd_resource type="EditorSettings" format=3]\n\n[resource]\nexport/android/android_sdk_path="%s"\nexport/android/java_sdk_path="%s"\n' \
+              "$ANDROID_HOME" "$JAVA_HOME" > ~/.config/godot/editor_settings-$v.tres
+          done
+          python3 studio/build_demo.py
+          "$GODOT" --headless --path build/medieval-village --import >/dev/null 2>&1 || true
+          "$GODOT" --headless --path build/medieval-village --export-debug Android "$RUNNER_TEMP/Hollowmere-0.1.0-preview.apk" 2>&1 | tee "$RUNNER_TEMP/export.log"
+          test -s "$RUNNER_TEMP/Hollowmere-0.1.0-preview.apk"
+          "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs "$RUNNER_TEMP/Hollowmere-0.1.0-preview.apk"
+          ls -l "$RUNNER_TEMP"/*.apk; sha256sum "$RUNNER_TEMP"/*.apk
+          pip install -q pillow
+      - name: Enable emulator hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Install and launch on an emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          emulator-boot-timeout: 900
+          # The default swiftshader mode offers only 261 fragment uniform vectors, which fails even a
+          # one-box Godot 4.8 scene. ANGLE over SwiftShader is closer to a phone GPU.
+          emulator-options: -no-window -gpu swangle_indirect -no-snapshot -noaudio -no-boot-anim
+          script: studio/android_smoke.sh ${{ runner.temp }}/Hollowmere-0.1.0-preview.apk com.slavs109.hollowmere ${{ runner.temp }}/device
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: village-apk-and-evidence
+          path: |
+            ${{ runner.temp }}/*.apk
+            ${{ runner.temp }}/device/
+      - uses: actions/upload-artifact@v4
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          name: release-files
+          path: |
+            ${{ runner.temp }}/*.apk
+            ${{ runner.temp }}/device/launch.png
+  prerelease:
+    needs: apk
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-files
+      - name: Publish as a clearly labelled prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          apk=$(find . -name '*.apk'); shot=$(find . -name launch.png)
+          sha256sum "$apk" | sed 's|\./||' > SHA256SUMS
+          title="Hollowmere 0.1.0 preview (test build)"
+          notes="Studio validation demo, not a production release. Signed with a throwaway test key, so a later build needs this one uninstalled first. Tested: module tests, automated playthrough, install and 65 s launch on an API 35 emulator (ANGLE software graphics). Known: on the emulator's older SwiftShader mode, with 261 fragment uniform vectors, the lighting shader of Godot 4.8 fails to link, even for a one-box scene. Not tested: physical phones, touch play by a person, audio by ear."
+          # The release may already exist when a person creates the tag from the GitHub releases page.
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$apk" "$shot" SHA256SUMS --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --prerelease --title "$title" --notes "$notes"
+          else
+            gh release create "$GITHUB_REF_NAME" "$apk" "$shot" SHA256SUMS --repo "$GITHUB_REPOSITORY" --prerelease \
+              --title "$title" --notes "$notes"
+          fi

@@ -1,31 +1,7 @@
 {
   "mcpServers": {
-    "mobile-mcp": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mobilenext/mobile-mcp"
-      ]
-    },
-    "context7": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@upstash/context7-mcp"
-      ]
-    },
-    "serena": {
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/oraios/serena",
-        "serena",
-        "start-mcp-server",
-        "--context",
-        "ide",
-        "--project",
-        "."
-      ]
-    }
+    "godot": {"command": "npx", "args": ["-y", "@coding-solo/godot-mcp@0.1.1"]},
+    "mobile-mcp": {"command": "npx", "args": ["-y", "@mobilenext/mobile-mcp@1.0.24"]},
+    "context7": {"command": "npx", "args": ["-y", "@upstash/context7-mcp@4.9.20"]}
   }
 }

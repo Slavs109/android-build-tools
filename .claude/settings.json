@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "cd \"$CLAUDE_PROJECT_DIR\" && git config core.hooksPath .githooks && { [ ! -f studio-tasks.json ] || python3 studio/tasks.py list; }"}]}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+[
+["Agents and skills for Claude and Codex","verified by tests","drift check in CI"],
+["Task claims","verified by tests","advisory; only agents that use it"],
+["Build scoring and release block","verified by tests","no game scored yet"],
+["Godot save, chess and VFX tests","passed in CI","Godot 4.8"],
+["Godot, mobile and Context7 MCP","started here","not used on a game yet"],
+["Blender MCP","started here, off by default","needs Blender on a desktop"],
+["Android APK build and emulator release","existing workflow, not run in this change","Gradle apps only"],
+["Godot APK export","missing",""],
+["Frame pacing, soak, screenshot comparison, device tests","missing",""],
+["Unattended improvement runs","missing","daily hub only reports failures"],
+["Codex session loading these files","not verified",""]
+]

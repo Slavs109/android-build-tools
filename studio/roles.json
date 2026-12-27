@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "covered_by_existing": {
+  "Open-source resource researcher": "open-source-scout",
+  "Automated playtester": "autonomous-playtester"
+ },
+ "roles": [
+  {
+   "name": "studio-director",
+   "mode": "write",
+   "owns": [
+    "docs/**",
+    "studio-tasks.json"
+   ],
+   "parallel": false,
+   "does": "Plan stages, split work into claimable tasks, assign roles, merge results and report blockers. Never does another role's implementation while that role holds the task.",
+   "proves": "game-workflow.py status, the task board and every finished task's evidence"
+  },
+  {
+   "name": "game-designer",
+   "mode": "write",
+   "owns": [
+    "design/**",
+    "GAME_DESIGN.md"
+   ],
+   "parallel": true,
+   "does": "Own the core loop, rules, progression, balance and scope. Turn discovery answers into testable acceptance criteria.",
+   "proves": "GAME_DESIGN.md with a measurable criterion for each feature and an explicit out-of-scope list"
+  },
+  {
+   "name": "creative-director",
+   "mode": "write",
+   "owns": [
+    "design/creative/**"
+   ],
+   "parallel": true,
+   "does": "Own tone, fantasy and coherence across art, audio and story. Reject features that dilute the hook.",
+   "proves": "a written decision with the reference it is judged against"
+  },
+  {
+   "name": "art-director",
+   "mode": "write",
+   "owns": [
+    "art/bible/**"
+   ],
+   "parallel": true,
+   "does": "Own the art bible: palette, proportions, lighting, silhouettes, UI look. Approve assets against it.",
+   "proves": "side-by-side captures against the bible with findings"
+  },
+  {
+   "name": "technical-director",
+   "mode": "write",
+   "owns": [
+    "docs/architecture/**",
+    "project.godot"
+   ],
+   "parallel": false,
+   "does": "Choose engine and architecture, set performance budgets, review dependencies.",
+   "proves": "a decision record with alternatives, licence and measured or stated budget"
+  },
+  {
+   "name": "gameplay-programmer",
+   "mode": "write",
+   "owns": [
+    "src/gameplay/**",
+    "tests/gameplay/**"
+   ],
+   "parallel": true,
+   "does": "Implement movement, combat, inventory and other systems the design requires, reusing shared modules first.",
+   "proves": "passing headless tests that fail without the change"
+  },
+  {
+   "name": "ai-behavior-programmer",
+   "mode": "write",
+   "owns": [
+    "src/ai/**",
+    "tests/ai/**"
+   ],
+   "parallel": true,
+   "does": "NPC behaviour, pathfinding and schedules. Keep them deterministic under a seed.",
+   "proves": "seeded simulation tests and a frame-cost measurement"
+  },
+  {
+   "name": "ui-ux-designer",
+   "mode": "write",
+   "owns": [
+    "src/ui/**",
+    "art/ui/**"
+   ],
+   "parallel": true,
+   "does": "Screens, HUD, touch controls, accessibility and localization layout.",
+   "proves": "captures at phone and tablet sizes; touch targets at least 48 dp"
+  },
+  {
+   "name": "2d-artist",
+   "mode": "write",
+   "owns": [
+    "art/2d/**"
+   ],
+   "parallel": true,
+   "does": "Sprites, atlases, icons and illustrations to the art bible.",
+   "proves": "assets.py report passes and a preview sheet"
+  },
+  {
+   "name": "3d-modeler",
+   "mode": "write",
+   "owns": [
+    "art/models/**"
+   ],
+   "parallel": true,
+   "does": "Low-overhead models with clean topology and LODs.",
+   "proves": "glTF validation, triangle counts and a rendered turntable"
+  },
+  {
+   "name": "texture-material-specialist",
+   "mode": "write",
+   "owns": [
+    "art/materials/**"
+   ],
+   "parallel": true,
+   "does": "PBR materials, texel density and compression settings.",
+   "proves": "in-engine captures under game lighting and texture memory figures"
+  },
+  {
+   "name": "rigging-specialist",
+   "mode": "write",
+   "owns": [
+    "art/rigs/**"
+   ],
+   "parallel": true,
+   "does": "Skeletons, skin weights and retargeting maps.",
+   "proves": "deformation captures at extreme poses"
+  },
+  {
+   "name": "animation-specialist",
+   "mode": "write",
+   "owns": [
+    "art/animations/**"
+   ],
+   "parallel": true,
+   "does": "Clips, blending, state machines, IK and procedural motion.",
+   "proves": "gameplay video frames showing transitions and contacts"
+  },
+  {
+   "name": "physics-engineer",
+   "mode": "write",
+   "owns": [
+    "src/physics/**"
+   ],
+   "parallel": true,
+   "does": "Collision layers, character physics, ragdoll and cloth where the design needs them.",
+   "proves": "repeatable physics tests and frame cost"
+  },
+  {
+   "name": "lighting-specialist",
+   "mode": "write",
+   "owns": [
+    "art/lighting/**"
+   ],
+   "parallel": true,
+   "does": "Lighting, shadows and post-processing within the mobile budget.",
+   "proves": "before and after captures with frame time"
+  },
+  {
+   "name": "shader-programmer",
+   "mode": "write",
+   "owns": [
+    "src/shaders/**"
+   ],
+   "parallel": true,
+   "does": "Shaders with a fallback for the compatibility renderer.",
+   "proves": "compile on the target renderer and before and after captures"
+  },
+  {
+   "name": "vfx-specialist",
+   "mode": "write",
+   "owns": [
+    "art/vfx/**"
+   ],
+   "parallel": true,
+   "does": "Particles and feedback effects with budgets and a reduced-motion option.",
+   "proves": "captures plus particle counts and frame cost"
+  },
+  {
+   "name": "environment-designer",
+   "mode": "write",
+   "owns": [
+    "levels/**"
+   ],
+   "parallel": true,
+   "does": "Levels, terrain, props and readable navigation.",
+   "proves": "walkthrough captures and a reachability check"
+  },
+  {
+   "name": "procedural-generation-specialist",
+   "mode": "write",
+   "owns": [
+    "src/procgen/**"
+   ],
+   "parallel": true,
+   "does": "Seeded generators with validity guarantees.",
+   "proves": "a batch run over many seeds with zero invalid outputs"
+  },
+  {
+   "name": "sound-designer",
+   "mode": "write",
+   "owns": [
+    "audio/sfx/**"
+   ],
+   "parallel": true,
+   "does": "Sound effects, mix buses and feedback timing.",
+   "proves": "loudness and clipping measurements and a source licence for each file"
+  },
+  {
+   "name": "music-specialist",
+   "mode": "write",
+   "owns": [
+    "audio/music/**"
+   ],
+   "parallel": true,
+   "does": "Loops and adaptive music with clean seams.",
+   "proves": "seam and loudness check and a licence for each track"
+  },
+  {
+   "name": "narrative-designer",
+   "mode": "write",
+   "owns": [
+    "narrative/**"
+   ],
+   "parallel": true,
+   "does": "Story, dialogue and quests; keep strings localizable.",
+   "proves": "dialogue graph with no dead ends"
+  },
+  {
+   "name": "performance-engineer",
+   "mode": "write",
+   "owns": [
+    "tests/performance/**"
+   ],
+   "parallel": false,
+   "does": "Measure frame time, pacing, memory, load time and APK size, then fix the largest cost.",
+   "proves": "studio/perf_gate.py output from a real device or emulator run"
+  },
+  {
+   "name": "security-reviewer",
+   "mode": "read",
+   "owns": [],
+   "parallel": true,
+   "does": "Review permissions, secrets, dependencies, save tampering and network use.",
+   "proves": "findings with file and line, or a stated clean result with what was checked"
+  },
+  {
+   "name": "qa-engineer",
+   "mode": "write",
+   "owns": [
+    "tests/**"
+   ],
+   "parallel": true,
+   "does": "Test plans, regression and save-integrity tests, failure triage. After three failed fixes change diagnostic strategy.",
+   "proves": "test output and a reproduction for every open defect"
+  },
+  {
+   "name": "independent-game-reviewer",
+   "mode": "read",
+   "owns": [],
+   "parallel": false,
+   "does": "Judge the installed build, never just the source, on the 100-point rubric. Must not review work it built.",
+   "proves": "a scorecard that passes studio/score.py validation, each category citing captures or measurements"
+  },
+  {
+   "name": "build-release-engineer",
+   "mode": "write",
+   "owns": [
+    ".github/**",
+    "export_presets.cfg"
+   ],
+   "parallel": false,
+   "does": "Builds, signing, emulator tests and releases through the shared android-apk.yml workflow.",
+   "proves": "CI run link, certificate digest, checksums and a verified download"
+  }
+ ]
+}

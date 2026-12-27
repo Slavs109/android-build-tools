@@ -1,0 +1,86 @@
+{
+  "tasks": {
+    "framework": {
+      "status": "claimed",
+      "agent": "claude:framework",
+      "paths": [
+        "game-core/godot/framework"
+      ],
+      "accept": "module tests pass, manifests present",
+      "attempts": [],
+      "claimed": 1798330162
+    },
+    "procgen": {
+      "status": "claimed",
+      "agent": "claude:procgen",
+      "paths": [
+        "game-core/godot/procgen"
+      ],
+      "accept": "1000-seed validation passes, deterministic",
+      "attempts": [],
+      "claimed": 1798330162
+    },
+    "feel": {
+      "status": "claimed",
+      "agent": "claude:feel",
+      "paths": [
+        "game-core/godot/feel"
+      ],
+      "accept": "scripts parse, manifest and test present",
+      "attempts": [],
+      "claimed": 1798330162
+    },
+    "catalog": {
+      "status": "claimed",
+      "agent": "claude:catalog",
+      "paths": [
+        "studio/catalog.py",
+        "tests/test_catalog.py",
+        "docs/asset-factory-tools.md",
+        "game-assets/catalog.json"
+      ],
+      "accept": "catalog builds and validation rejects bad assets",
+      "attempts": [],
+      "claimed": 1798330162
+    },
+    "orchestration": {
+      "status": "claimed",
+      "agent": "claude:orchestration",
+      "paths": [
+        "studio/tasks.py",
+        "studio/dashboard.py",
+        "studio/merge_queue.py",
+        "docs/orchestration.md",
+        "tests/test_orchestration.py"
+      ],
+      "accept": "tests cover dependencies, retries, handoff, merge rollback",
+      "attempts": [],
+      "claimed": 1798330162
+    },
+    "demo": {
+      "status": "claimed",
+      "agent": "claude:technical-director",
+      "paths": [
+        "examples/medieval-village",
+        "studio/build_demo.py"
+      ],
+      "accept": "bot finishes all quests, captures reviewed",
+      "attempts": [],
+      "claimed": 1798330256
+    },
+    "memory": {
+      "status": "claimed",
+      "agent": "claude:technical-director",
+      "paths": [
+        "studio/knowledge.py",
+        "studio/monitor.py",
+        "studio/projects.json",
+        "game-knowledge/entries.json",
+        "tests/test_memory_monitor.py"
+      ],
+      "accept": "search and monitor tests pass",
+      "attempts": [],
+      "claimed": 1798330301
+    }
+  }
+}
