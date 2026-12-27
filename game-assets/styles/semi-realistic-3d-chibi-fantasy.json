@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "semi-realistic-3d-chibi-fantasy",
+  "version": 1,
+  "first_game": "Frontier: The Forgotten Realm",
+  "direction_status": "owner_approved",
+  "sample_status": "pending_owner_visual_approval",
+  "bible": "docs/art/semi-realistic-3d-chibi-fantasy.md",
+  "source_repository": "Slavs109/Sprite-studio",
+  "review_template": "templates/VISUAL_ASSET_REVIEW.json",
+  "validator": "scripts/check_visual_asset_review.py",
+  "head_ratio": {
+    "min": 3,
+    "max": 4,
+    "target": 3.5,
+    "measurement": "neutral barefoot sole-to-crown / anatomical crown-to-chin; exclude hair and headwear"
+  },
+  "categories": {
+    "humanoid": {
+      "standard_triangle_limit": 5000,
+      "close_triangle_limit": 16000
+    },
+    "animal": {
+      "standard_triangle_limit": 3500,
+      "close_triangle_limit": 10000
+    },
+    "creature": {
+      "standard_triangle_limit": 8000,
+      "close_triangle_limit": 24000
+    },
+    "building": {
+      "standard_triangle_limit": 4000,
+      "close_triangle_limit": 12000
+    },
+    "vegetation": {
+      "standard_triangle_limit": 1500,
+      "close_triangle_limit": 5000
+    },
+    "equipment": {
+      "standard_triangle_limit": 600,
+      "close_triangle_limit": 2000
+    },
+    "environment": {},
+    "material": {},
+    "lighting": {},
+    "animation": {},
+    "ui": {},
+    "vfx": {}
+  },
+  "independent_review_min_score": 4,
+  "approved_assets": [],
+  "candidate_sources": [
+    {
+      "repository": "Slavs109/Sprite-studio",
+      "commit": "ff29d3041b993d8bedf906a754091411088034ff",
+      "path": "assets/3d/reference-pilot/clean-v1.3/",
+      "status": "legacy_candidate_requires_redesign",
+      "review_note": "Independent visual inspection: about 2 heads tall and simplified facial features/materials, reject unchanged for new direction."
+    }
+  ],
+  "owner_approval_requires": "actual in-engine representative sample; no automatic approval from structural checks",
+  "project_budgets": {
+    "Frontier: The Forgotten Realm": {
+      "medium_fps": 30,
+      "higher_fps": 60,
+      "ram_gb": 6,
+      "visible_triangles": 350000,
+      "draw_calls": 350,
+      "animated_people": 20,
+      "memory_gb": 1.8,
+      "load_seconds": 20,
+      "download_mb_max_exclusive": 500
+    }
+  }
+}
