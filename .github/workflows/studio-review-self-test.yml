@@ -2,10 +2,10 @@ name: Studio review self-test
 on:
   push:
     branches: [main]
-    paths: ['scripts/studio-ci-review.py', 'scripts/build-review-evidence.py', 'tests/test_studio_ci_review.py', 'scripts/studio-release-quality.py', 'tests/test_studio_release_quality.py', 'scripts/game-workflow.py', 'tests/test_game_workflow.py', 'templates/GAME_WORKFLOW.json', '.claude/skills/**', '.agents/skills/**', '.github/workflows/studio-build-review.yml', '.github/workflows/studio-review-self-test.yml', 'scripts/check_visual_asset_review.py', 'tests/test_visual_asset_review.py', 'templates/VISUAL_ASSET_REVIEW.json', 'game-assets/styles/**', 'docs/art/**', 'resources/catalog.json', 'game-framework/registry.json']
+    paths: ['scripts/studio-resource-router.py', 'studio-runtime/resource-routes.json', 'studio-runtime/resource-profiles.json', 'tests/test_studio_resource_review.py', 'docs/studio-operational-resource-router.md', 'scripts/studio-ci-review.py', 'scripts/build-review-evidence.py', 'tests/test_studio_ci_review.py', 'scripts/studio-release-quality.py', 'tests/test_studio_release_quality.py', 'scripts/game-workflow.py', 'tests/test_game_workflow.py', 'templates/GAME_WORKFLOW.json', '.claude/skills/**', '.agents/skills/**', '.github/workflows/studio-build-review.yml', '.github/workflows/studio-review-self-test.yml', 'scripts/check_visual_asset_review.py', 'tests/test_visual_asset_review.py', 'templates/VISUAL_ASSET_REVIEW.json', 'game-assets/styles/**', 'docs/art/**', 'resources/catalog.json', 'game-framework/registry.json']
   pull_request:
     branches: [main]
-    paths: ['scripts/check_visual_asset_review.py', 'tests/test_visual_asset_review.py', 'templates/VISUAL_ASSET_REVIEW.json', 'game-assets/styles/**', 'docs/art/**', 'resources/catalog.json', 'game-framework/registry.json', '.github/workflows/studio-review-self-test.yml']
+    paths: ['scripts/studio-resource-router.py', 'studio-runtime/resource-routes.json', 'studio-runtime/resource-profiles.json', 'tests/test_studio_resource_review.py', 'docs/studio-operational-resource-router.md', 'scripts/check_visual_asset_review.py', 'tests/test_visual_asset_review.py', 'templates/VISUAL_ASSET_REVIEW.json', 'game-assets/styles/**', 'docs/art/**', 'resources/catalog.json', 'game-framework/registry.json', '.github/workflows/studio-review-self-test.yml']
   workflow_dispatch:
 permissions:
   contents: read
