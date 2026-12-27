@@ -35,12 +35,13 @@ func _walk_to(goal: Vector3, reach: float, limit := 60.0) -> bool:
 		var next: Vector3 = path[0] if not path.is_empty() else goal
 		var d: Vector3 = next - p.position
 		stick = Vector2(d.x, d.z).normalized()
-		if _fight_nearby():
+		var fighting := _fight_nearby()
+		if fighting:
 			path = game.nav.path(p.position, goal)
 		await get_tree().physics_frame
 		var step := get_physics_process_delta_time()
 		t += step
-		stuck_time = stuck_time + step if p.position.distance_to(last) < 0.02 else 0.0
+		stuck_time = stuck_time + step if not fighting and p.position.distance_to(last) < 0.02 else 0.0
 		last = p.position
 		if stuck_time > 2.0:
 			stuck.append([snappedf(p.position.x, 0.1), snappedf(p.position.z, 0.1)])
@@ -48,6 +49,12 @@ func _walk_to(goal: Vector3, reach: float, limit := 60.0) -> bool:
 			path = game.nav.path(p.position + Vector3(rng.randf_range(-2, 2), 0, rng.randf_range(-2, 2)), goal)
 	stick = Vector2.ZERO
 	return false
+
+func _quest(id: String) -> Dictionary:
+	for q in game.quests.all():
+		if q.id == id:
+			return q
+	return {"done": false}
 
 func _fight_nearby() -> bool:
 	for e in game.enemies:
@@ -87,7 +94,7 @@ func _play() -> void:
 					if b.kind == q.target:
 						goals.append(b.pos + Vector3(sin(b.rot_y), 0, cos(b.rot_y)) * (b.radius + 1.0))
 		for goal in goals:
-			if q.done:
+			if _quest(q.id).done:
 				break
 			if goal is Node:
 				for attempt in 4:
@@ -109,9 +116,10 @@ func _play() -> void:
 			else:
 				await _walk_to(game.nav_point(goal), 1.0)
 				await get_tree().create_timer(0.6, false, true).timeout
-		log.append({"quest": q.id, "type": q.type, "done": q.done, "progress": q.progress, "count": q.count})
 	for i in int(args.get("explore", "8")):
 		await _walk_to(game.nav_point(Vector3(rng.randf_range(-1, 1), 0, rng.randf_range(-1, 1)) * (world.size - 3.0)), 1.5, 25.0)
+	for q in game.quests.all():
+		log.append({"quest": q.id, "type": q.type, "done": q.done, "progress": q.progress, "count": q.count})
 	game.save_game()
 	var before: int = game.coins
 	game.coins = -1
@@ -119,7 +127,7 @@ func _play() -> void:
 	var report := {"seed": game.seed_value, "game_seconds": snappedf(elapsed, 0.1), "quests": log,
 		"all_done": game.quests.all().all(func(q): return q.done), "save_roundtrip": game.coins == before,
 		"stuck": stuck, "hp": game.health.hp}
-	var passed: bool = report.all_done and report.save_roundtrip
+	var passed: bool = not log.is_empty() and log.all(func(q): return q.done) and report.save_roundtrip
 	report.passed = passed
 	print("BOT " + JSON.stringify(report))
 	get_tree().quit(0 if passed else 1)
