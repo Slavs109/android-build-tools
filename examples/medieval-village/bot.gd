@@ -97,9 +97,11 @@ func _play() -> void:
 			if _quest(q.id).done:
 				break
 			if goal is Node:
-				for attempt in 4:
-					if await _walk_to(goal.position, 2.0, 30.0):
-						game.interact()
+				for attempt in 8:
+					# Villagers move, so aim at where they are now and only talk once in reach.
+					await _walk_to(goal.position, 1.6, 20.0)
+					game.interact()
+					if _quest(q.id).done:
 						break
 			elif q.type == "defeat":
 				for e in game.enemies:
@@ -140,11 +142,14 @@ func _shoot() -> void:
 		"camp": [world.camp.pos + Vector3(0, 0, 5), 14.0], "night": [world.square + Vector3(0, 0, 3), 22.0]}
 	if world.animals.size() > 0:
 		views["farm"] = [world.animals[0].pos + Vector3(0, 0, 3), 13.0]
+	game.health = game.Health.new(100000, 0)  # the capture must not show a death
+	RenderingServer.render_loop_enabled = false  # needs --fixed-fps; draw only the captured frames
 	for name in views:
 		game.player.position = game.nav_point(views[name][0])
 		game.day.hour = views[name][1]
 		game.camera.position = Vector3.ZERO
 		for i in 90:
+			RenderingServer.render_loop_enabled = i >= 85
 			await get_tree().process_frame
 		get_viewport().get_texture().get_image().save_png(dir.path_join(name + ".png"))
 		print("SHOT %s draw_calls=%d primitives=%d video_mem_mb=%.1f nodes=%d" % [name,

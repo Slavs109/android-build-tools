@@ -628,7 +628,7 @@ static func _add_quests(w: Dictionary, rng: RandomNumberGenerator) -> void:
 	var smith: Dictionary = by_job["blacksmith"]
 	var guard: Dictionary = by_job["guard"]
 	var first: String = _quest(
-		w, "Meet %s the smith" % smith.name, host, "talk", smith.id, 1, 5, []
+		w, "Meet %s the smith" % smith.name.get_slice(" ", 0), host, "talk", smith.id, 1, 5, []
 	)
 	var errands: Array = [
 		["ore", "blacksmith", "Ore for the forge"],
@@ -648,7 +648,7 @@ static func _add_quests(w: Dictionary, rng: RandomNumberGenerator) -> void:
 	)
 	for npc: Dictionary in w.npcs:
 		if npc.id == friend_id:
-			_quest(w, "Word for %s" % npc.name, host, "talk", npc.id, 1, 8, [first])
+			_quest(w, "Word for %s" % npc.name.get_slice(" ", 0), host, "talk", npc.id, 1, 8, [first])
 	for kind: String in _shuffled(rng, ["church", "windmill", "well", "market"]):
 		if kinds.has(kind):
 			_quest(w, "See the %s" % kind, host, "visit", kind, 1, 5, [])

@@ -48,6 +48,9 @@ var think_timer := 0.0
 var step_timer := 0.0
 var torches: Array = []
 var won := false
+var guide: MeshInstance3D
+var _tinted := {}
+const FOLIAGE_TINT := Color(0.72, 0.66, 0.36)
 
 func _ready() -> void:
 	var args := {}
@@ -77,6 +80,7 @@ func _ready() -> void:
 func _environment() -> void:
 	sun = DirectionalLight3D.new()
 	sun.shadow_enabled = true
+	sun.light_energy = 0.75
 	sun.directional_shadow_max_distance = 45.0
 	sun.rotation_degrees = Vector3(-50, -35, 0)
 	add_child(sun)
@@ -87,6 +91,7 @@ func _environment() -> void:
 	env.background_mode = Environment.BG_SKY
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
+	env.tonemap_exposure = 0.9
 	env.fog_enabled = true
 	env.fog_density = 0.004
 	var we := WorldEnvironment.new()
@@ -137,6 +142,22 @@ func _ground() -> void:
 			height += 0.0002  # avoids z-fighting between overlapping segments
 			var mi := _mesh(box, dirt, (a + b) * 0.5 + Vector3(0, height, 0))
 			mi.rotation.y = atan2(b.x - a.x, b.z - a.z)
+			for end in [a, b]:
+				var cap := CylinderMesh.new()
+				cap.top_radius = 1.3
+				cap.bottom_radius = 1.3
+				cap.height = 0.02
+				cap.radial_segments = 16
+				height += 0.0002
+				_mesh(cap, dirt, end + Vector3(0, height, 0))
+	var rim := CylinderMesh.new()
+	rim.top_radius = 7.8
+	rim.bottom_radius = 7.8
+	rim.height = 0.03
+	_mesh(rim, dirt, world.square + Vector3(0, 0.015, 0))
+	for i in 4:
+		var angle := PI * 0.25 + i * PI * 0.5
+		_torch(world.square + Vector3(cos(angle), 0, sin(angle)) * 7.4)
 	var disc := CylinderMesh.new()
 	disc.top_radius = 7.0
 	disc.bottom_radius = 7.0
@@ -160,6 +181,8 @@ func place(asset: String, at: Vector3, rot: float, size: float, radius: float) -
 	node.rotation.y = rot
 	node.scale = Vector3.ONE * size
 	add_child(node)
+	if asset.begins_with("tree") or asset.begins_with("hills") or asset.begins_with("mountain") or asset == "tent":
+		_tint(node, FOLIAGE_TINT)
 	if radius > 0.0:
 		var body := StaticBody3D.new()
 		var shape := CollisionShape3D.new()
@@ -172,6 +195,19 @@ func place(asset: String, at: Vector3, rot: float, size: float, radius: float) -
 		add_child(body)
 		blockers.append({"pos": at, "radius": radius})
 	return node
+
+## The source foliage is mint green; pull it towards the olive of the grass. One material per source.
+func _tint(node: Node, color: Color) -> void:
+	for mi: MeshInstance3D in node.find_children("*", "MeshInstance3D", true, false):
+		for i in mi.mesh.get_surface_count():
+			var source: Material = mi.mesh.surface_get_material(i)
+			if not source is StandardMaterial3D:
+				continue
+			if not _tinted.has(source):
+				var copy: StandardMaterial3D = source.duplicate()
+				copy.albedo_color *= color
+				_tinted[source] = copy
+			mi.set_surface_override_material(i, _tinted[source])
 
 func _structures() -> void:
 	for b in world.buildings:
@@ -224,6 +260,17 @@ func nav_point(p: Vector3) -> Vector3:
 
 func _people() -> void:
 	player = _actor("characters/Knight", world.spawn, 0.75, 0.4, {})
+	var ring := TorusMesh.new()
+	ring.inner_radius = 0.55
+	ring.outer_radius = 0.68
+	player.add_child(_marker(ring, Color(1.0, 0.82, 0.25), Vector3(0, 0.08, 0)))
+	var arrow := CylinderMesh.new()
+	arrow.top_radius = 0.0
+	arrow.bottom_radius = 0.32
+	arrow.height = 0.8
+	arrow.radial_segments = 6
+	guide = _marker(arrow, Color(1.0, 0.82, 0.25), Vector3.ZERO)
+	add_child(guide)
 	for n in world.npcs:
 		var a := _actor("characters/" + n.model, n.home, 0.75 if n.age >= 14 else 0.55, 0.35, n)
 		a.data.action = "wander"
@@ -246,6 +293,49 @@ func _people() -> void:
 		a.data.health = Health.new(e.hp, 0)
 		a.data.cool = 0.0
 		enemies.append(a)
+
+func _marker(mesh: Mesh, color: Color, at: Vector3) -> MeshInstance3D:
+	var material := StandardMaterial3D.new()
+	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	material.albedo_color = color
+	var mi := MeshInstance3D.new()
+	mi.mesh = mesh
+	mi.material_override = material
+	mi.position = at
+	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	return mi
+
+## Where the first active quest wants the player to go, or null.
+func objective() -> Variant:
+	for q in quests.active():
+		var spots: Array = []
+		match q.type:
+			"talk": spots = npcs.filter(func(n): return n.data.id == q.target).map(func(n): return n.position)
+			"collect": spots = loot.filter(func(l): return l.data.item == q.target).map(func(l): return l.data.pos)
+			"defeat": spots = enemies.filter(func(e): return not e.data.health.is_dead()).map(func(e): return e.position)
+			"visit":
+				spots = [world.camp.pos] if q.target == "camp" else world.buildings.filter(func(b): return b.kind == q.target).map(func(b): return b.pos)
+		if spots.is_empty():
+			continue
+		spots.sort_custom(func(a, b): return player.position.distance_squared_to(a) < player.position.distance_squared_to(b))
+		return spots[0]
+	return null
+
+## The arrow hovers over a nearby objective and points the way to a distant one.
+func _guide() -> void:
+	var goal: Variant = objective()
+	guide.visible = goal != null
+	if goal == null:
+		return
+	var to: Vector3 = goal - player.position
+	to.y = 0.0
+	var bob := sin(Time.get_ticks_msec() * 0.005) * 0.15
+	if to.length() < 5.0:
+		guide.position = goal + Vector3(0, 3.4 + bob, 0)
+		guide.rotation = Vector3(PI, 0, 0)
+	else:
+		guide.position = player.position + to.normalized() * 1.7 + Vector3(0, 0.25, 0)
+		guide.rotation = Vector3(PI * 0.5, atan2(to.x, to.z), 0)
 
 func _items() -> void:
 	for l in world.loot:
@@ -306,11 +396,17 @@ func dodge() -> void:
 	player.busy = 0.0
 	player.act("Dodge_Forward", 1.4)
 
+## The closest villager in reach, preferring one a quest asks the player to speak with.
 func nearest_talker() -> Actor:
+	var wanted: Array = quests.active().filter(func(q): return q.type == "talk").map(func(q): return q.target)
 	var best: Actor = null
+	var best_score := INF
 	for n in npcs:
-		if player.position.distance_to(n.position) < 2.4 and (best == null or player.position.distance_to(n.position) < player.position.distance_to(best.position)):
+		var d: float = player.position.distance_to(n.position)
+		var score := d - (10.0 if n.data.id in wanted else 0.0)
+		if d < 2.4 and score < best_score:
 			best = n
+			best_score = score
 	return best
 
 func interact() -> void:
@@ -562,9 +658,10 @@ func _strike_later(e: Actor) -> void:
 		player.act("Hit_A", 1.6)
 
 func _process(delta: float) -> void:
-	var want := player.position + Vector3(0, 11.5, 11.0)
+	_guide()
+	var want := player.position + Vector3(0, 9.0, 8.8)
 	camera.position = camera.position.lerp(want, minf(1.0, delta * 6.0)) if camera.position != Vector3.ZERO else want
-	camera.look_at(camera.position - Vector3(0, 10.5, 11.0))
+	camera.look_at(camera.position - Vector3(0, 8.0, 8.8))
 	var offset: Vector3 = feel.camera_offset()
 	camera.h_offset = offset.x
 	camera.v_offset = offset.y

@@ -378,7 +378,7 @@ def pbr_textures(out, report, size=512):
     sets = {
         "grass": (noise(6, 1) * .45 + noise(24, 2) * .3 + noise(128, 3) * .25, (0.16, 0.27, 0.07), (0.40, 0.52, 0.17), 0.95, 2.0),
         "dirt": (noise(5, 7) * .5 + noise(32, 8) * .3 + fine * .2, (0.26, 0.17, 0.10), (0.52, 0.39, 0.24), 0.9, 2.5),
-        "cobble": (stones * (.6 + .4 * ident) + fine * .12, (0.16, 0.14, 0.12), (0.62, 0.58, 0.50), 0.75, 6.0),
+        "cobble": (stones * (.6 + .4 * ident) + fine * .12, (0.17, 0.14, 0.11), (0.44, 0.39, 0.32), 0.85, 4.0),
     }
     for name, (height, dark, light, rough, strength) in sets.items():
         t = np.clip((height - height.min()) / np.ptp(height), 0, 1)[..., None]

@@ -232,9 +232,9 @@ func layout(view: Vector2, insets: Vector4 = Vector4.ZERO) -> void:
 	_place(_nodes.coins, Rect2(left, top + 66, 170, 48))
 	_place(_nodes.inventory, Rect2(left + 316, top, 100, 72))
 	_place(_nodes.save, Rect2(left + 428, top, 100, 72))
-	_place(_nodes.clock, Rect2(right - 250, top, 250, 56))
-	_place(_nodes.clock.get_meta("text"), Rect2(8, 0, 234, 56))
-	_place(_nodes.quests, Rect2(right - 320, top + 68, 320, 50 + 34 * _quest_rows))
+	_place(_nodes.clock, Rect2(right - 320, top, 320, 56))
+	_place(_nodes.clock.get_meta("text"), Rect2(8, 0, 304, 56))
+	_place(_nodes.quests, Rect2(right - 400, top + 68, 400, 50 + 34 * _quest_rows))
 
 	var span := STICK_RADIUS * 2
 	_place(_nodes.stick, Rect2(left + 16, bottom - 16 - span, span, span))
@@ -346,7 +346,7 @@ func set_quests(list: Array) -> void:
 		return
 	var head := _label(panel, 25, BLOOD)
 	head.text = "Quests"
-	_place(head, Rect2(12, 6, 296, 34))
+	_place(head, Rect2(12, 6, 376, 34))
 	for i in shown:
 		var quest: Dictionary = ordered[i]
 		var done := bool(quest.get("done", false))
@@ -354,16 +354,16 @@ func set_quests(list: Array) -> void:
 		var y := 42 + i * 34
 		var title := _label(panel, 22, color, HORIZONTAL_ALIGNMENT_LEFT)
 		title.text = str(quest.get("title", ""))
-		_place(title, Rect2(16, y, 214, 32))
+		_place(title, Rect2(16, y, 298, 32))
 		var count := _label(panel, 22, color, HORIZONTAL_ALIGNMENT_RIGHT)
 		var have := int(quest.get("progress", 0))
 		count.text = "Done" if done else "%d/%d" % [have, int(quest.get("count", 1))]
-		_place(count, Rect2(232, y, 72, 32))
+		_place(count, Rect2(314, y, 70, 32))
 	if ordered.size() > shown:
 		var more := _label(panel, 20, INK)
 		more.text = "+%d more" % (ordered.size() - shown)
-		_place(more, Rect2(12, 42 + shown * 34, 296, 30))
-	panel.size = Vector2(320, 50 + 34 * _quest_rows)
+		_place(more, Rect2(12, 42 + shown * 34, 376, 30))
+	panel.size = Vector2(400, 50 + 34 * _quest_rows)
 
 
 func toast(text: String) -> void:
