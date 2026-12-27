@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/tiny-kingdom",
+      "target_branch": "godot-rebuild",
+      "inspected_commit": "557d345f98207ba9946664230ac69d32c7b3046b",
+      "mode": "godot",
+      "markers": [
+        "godot/project.godot",
+        "godot/tests/hybrid.gd"
+      ],
+      "tasks": [
+        "animation",
+        "visual",
+        "performance",
+        "playtest",
+        "ui"
+      ],
+      "default_task": "animation",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "godotengine/godot",
+        "RodZill4/material-maker",
+        "ahujasid/mcp-for-blender"
+      ],
+      "scenario": "Hybrid atlas town: fixed-seed citizen walk/rest, crowd, harvesting and combat on approved camera.",
+      "acceptance": "Stable contact and rates at 30/60/120 FPS, reduced motion, preserved saves and the existing hybrid/legacy fallback; compare crowd frame time.",
+      "native_test": "Run project-pinned Godot hybrid, crowd and VFX tests from godot/; actual Android QA workflow.",
+      "art_boundary": "Retain current paper-craft/hybrid art; no forced 3D migration."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/wizard-chess-shattered-kingdoms",
+      "target_branch": "android-preview-shared-pipeline",
+      "inspected_commit": "93e929aeef515428ae8216bac1e0a41770068a40",
+      "mode": "godot",
+      "markers": [
+        "project.godot",
+        "tests/view_test.gd",
+        "tests/chess_test.gd"
+      ],
+      "tasks": [
+        "animation",
+        "visual",
+        "assets",
+        "performance",
+        "playtest",
+        "ui"
+      ],
+      "default_task": "animation",
+      "resource_allowlist": [
+        "Arminando/GameRig",
+        "canitcode/video2rig",
+        "st-tech/ppf-contact-solver",
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "godotengine/godot",
+        "RodZill4/material-maker",
+        "ahujasid/mcp-for-blender"
+      ],
+      "scenario": "Replay same knight/rook capture, arena and camera with normal and reduced motion.",
+      "acceptance": "Exact landing/contact, bounded effects, rules and saved state unchanged; measure FPS and compare rendered board.",
+      "native_test": "Run existing Godot 4.3 tests/chess_test.gd, tests/view_test.gd and tests/effects_test.gd plus Android inspection.",
+      "art_boundary": "Retain original Royal Legion and Undead Dominion sculptures; no foreign models."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Sodoku",
+      "target_branch": "puzzle-arcade",
+      "inspected_commit": "1b9c67e441104f57622cc8baef35f7169a4d3162",
+      "mode": "android_web",
+      "markers": [
+        "app/build.gradle",
+        "app/src/main/assets/index.html",
+        "app/src/main/assets/arcade/feedback.js"
+      ],
+      "tasks": [
+        "animation",
+        "visual",
+        "ui",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "ui",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Replay Sudoku input, board transition, town progression and a chess/pinball move on the same device.",
+      "acceptance": "Preserve 23 games, offline saves, accessibility, reduced motion, input reliability and APK budget.",
+      "native_test": "Existing build-apk workflow checks Node logic, Android unit/lint and emulator; manually verify exact interaction.",
+      "art_boundary": "Paper Town and existing 2D/3D mini-game art remain; no new engine or 3D renderer."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Mordoku",
+      "target_branch": "main",
+      "inspected_commit": "c44ecf02af6146764d3ed6ea1f17831ce7ecde45",
+      "mode": "android_web",
+      "markers": [
+        "android/app/build.gradle",
+        "index.html",
+        "package.json",
+        "test/engine.test.mjs"
+      ],
+      "tasks": [
+        "animation",
+        "ui",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "playtest",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Generate and solve a seeded puzzle, undo/restart, reload from existing profile and check feedback.",
+      "acceptance": "Deterministic correct puzzles, restored save and no animation blocking input.",
+      "native_test": "Existing npm test; Android device-test and current signing gates.",
+      "art_boundary": "Keep original puzzle presentation, use existing CSS/JS."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Mordoku",
+      "target_branch": "mordoku-2.0",
+      "inspected_commit": "4607d2257e8b0e1440e5cd1d81572ffdd6ffd2c0",
+      "mode": "android_web",
+      "markers": [
+        "android/app/build.gradle",
+        "src/index.html",
+        "package.json",
+        "test/ui/app.spec.mjs"
+      ],
+      "tasks": [
+        "animation",
+        "ui",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "playtest",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Replay fixed-seed puzzle, hints, reset, focus and resume in existing UI.",
+      "acceptance": "Rule/persistence parity, keyboard/touch access and restrained effects; no save migration.",
+      "native_test": "Existing CI engine/interface and UI smoke tests; build Android via established gates.",
+      "art_boundary": "Preserve 2.0 UI, no forced three-dimensional graphics."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/little-blacksmith",
+      "target_branch": "main",
+      "inspected_commit": "ef640f5595e8668fe036ee6907bb5e92dd35f91d",
+      "mode": "godot",
+      "markers": [
+        "project.godot",
+        "tests/economy_test.gd"
+      ],
+      "tasks": [
+        "animation",
+        "visual",
+        "performance",
+        "playtest",
+        "ui"
+      ],
+      "default_task": "playtest",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "godotengine/godot",
+        "RodZill4/material-maker"
+      ],
+      "scenario": "Repeat forge action, upgrade, resource tick and save/reload using same starting state.",
+      "acceptance": "Timing feedback never changes economy; stable frame time and no save regression.",
+      "native_test": "Run project-pinned Godot tests/economy_test.gd and ordinary input; Android preview only if approved.",
+      "art_boundary": "Preserve existing stylized game and engine; no heavy 3D tooling unless approved."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/little-blacksmith",
+      "target_branch": "cursor/crownfall-kingdom-builder-9507",
+      "inspected_commit": "324a709d638b6559a2a1af6c6dafd39c4e505a6a",
+      "mode": "android_native",
+      "markers": [
+        "app/build.gradle.kts",
+        "app/src/main/java/com/slavs109/littleblacksmith/game/GameEngine.kt"
+      ],
+      "tasks": [
+        "animation",
+        "ui",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "ui",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Replay upgrade, decree, combat and season change in existing Compose ledger.",
+      "acceptance": "Touch targets, reduced motion and save compatibility; stable deterministic economy and tactics.",
+      "native_test": "Existing Gradle unit/lint/Detekt/ktlint, Paparazzi and Maestro device workflow.",
+      "art_boundary": "Retain native Android ledger and war-table art. No Godot migration."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/poke-pet",
+      "target_branch": "main",
+      "inspected_commit": "1e16c41dbcf2d4b29bd54f46a808555543587cf8",
+      "mode": "web",
+      "markers": [
+        "index.html"
+      ],
+      "tasks": [
+        "animation",
+        "ui",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "playtest",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Use ordinary mouse/touch to feed, interact, reload and verify persisted pet state.",
+      "acceptance": "Input remains responsive, accessible and offline; behavior and saved state unchanged.",
+      "native_test": "Existing web-check workflow; real browser interaction in addition to static checks.",
+      "art_boundary": "Retain existing HTML/CSS/JS pet art and interface."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Sprite-studio",
+      "target_branch": "main",
+      "inspected_commit": "5ed17515fcf0354876bc31cddf546cadf0146ed8",
+      "mode": "asset_authoring",
+      "markers": [
+        "studio.py",
+        "test_rigs.py",
+        "rig-preview/project.godot"
+      ],
+      "tasks": [
+        "assets",
+        "animation",
+        "visual",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "animation",
+      "resource_allowlist": [
+        "Arminando/GameRig",
+        "canitcode/video2rig",
+        "st-tech/ppf-contact-solver",
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "godotengine/godot",
+        "RodZill4/material-maker",
+        "ahujasid/mcp-for-blender",
+        "VAST-AI-Research/TripoSR",
+        "TencentARC/InstantMesh",
+        "microsoft/TRELLIS",
+        "htdt/godogen"
+      ],
+      "scenario": "Rebuild existing original rig library, test two motions and layered outfits, import and compare fixed-view preview.",
+      "acceptance": "Hashes of original pictures unchanged; pivots/contact/weights/LOD intact; output only accepted licensed assets.",
+      "native_test": "Existing python test_rigs.py, tools/check.sh and native rig preview tests.",
+      "art_boundary": "Do not replace approved 2D paper-craft or promote unapproved 3D art."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Sprite-studio",
+      "target_branch": "peasant-motion-demo",
+      "inspected_commit": "9cccc1c4bbde8ec091c9f02c4555e9ed6412e490",
+      "mode": "asset_authoring",
+      "markers": [
+        "studio.py",
+        "assets/3d/v2/exports/godot/project.godot",
+        "app/build.gradle"
+      ],
+      "tasks": [
+        "assets",
+        "animation",
+        "visual",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "animation",
+      "resource_allowlist": [
+        "Arminando/GameRig",
+        "canitcode/video2rig",
+        "st-tech/ppf-contact-solver",
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "godotengine/godot",
+        "RodZill4/material-maker",
+        "ahujasid/mcp-for-blender",
+        "VAST-AI-Research/TripoSR",
+        "TencentARC/InstantMesh",
+        "microsoft/TRELLIS",
+        "htdt/godogen"
+      ],
+      "scenario": "Use same peasant motion clip and camera, compare foot/root motion, rig LOD and playback UI.",
+      "acceptance": "Clip timing and contact, deterministic import, mesh budget; no public preview publication from routing-only update.",
+      "native_test": "Existing Blender/Godot v2 export/runtime/clip tests and preview Android checks.",
+      "art_boundary": "No source model/style change or uncontrolled GPU authoring."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/frontier-the-forgotten-realm",
+      "target_branch": "claude/prototype",
+      "inspected_commit": "fe1d596d82261c762102366d8c42e623fa8b181b",
+      "mode": "godot",
+      "markers": [
+        "project.godot",
+        "tools/check.sh",
+        "tests/play.gd"
+      ],
+      "tasks": [
+        "animation",
+        "visual",
+        "world",
+        "assets",
+        "performance",
+        "playtest",
+        "ui"
+      ],
+      "default_task": "world",
+      "resource_allowlist": [
+        "Arminando/GameRig",
+        "canitcode/video2rig",
+        "st-tech/ppf-contact-solver",
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "jrouwe/JoltPhysics",
+        "godotengine/godot",
+        "TokisanGames/Terrain3D",
+        "HungryProton/scatter",
+        "RodZill4/material-maker",
+        "KenneyNL/Starter-Kit-City-Builder",
+        "idlerunner00/cartoon-terrain-studio",
+        "ahujasid/mcp-for-blender",
+        "VAST-AI-Research/TripoSR",
+        "TencentARC/InstantMesh",
+        "microsoft/TRELLIS"
+      ],
+      "scenario": "Seeded world route: walk from start, encounter, construction, save and reload; same seed/device.",
+      "acceptance": "Reproducible terrain and navigation, weighty touch combat, save integrity; separate prototype vs lookdev owner acceptance.",
+      "native_test": "Run tools/check.sh with pinned Godot and actual ordinary-input tests, then Android gates.",
+      "art_boundary": "Approved semi-realistic chibi fantasy; placeholder prototype assets not promoted without lookdev approval."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/frontier-the-forgotten-realm",
+      "target_branch": "frontier-lookdev-review",
+      "inspected_commit": "6eda3e2ebc1429bc12d79adec99c5915917c27a1",
+      "mode": "design_only",
+      "markers": [
+        "GAME_DESIGN.md",
+        "game-workflow.json"
+      ],
+      "tasks": [
+        "visual",
+        "assets",
+        "playtest"
+      ],
+      "default_task": "visual",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Review actual fixed-camera asset captures and immutable art references from separate Sprite-studio lookdev.",
+      "acceptance": "Record candidate acceptance/revise verdict; no claim of production approval or playability from this design branch.",
+      "native_test": "Read existing game-workflow stage evidence; test actual playable branch separately.",
+      "art_boundary": "Approved 3–4-head semi-realistic chibi art style, exact asset approval separate."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Sprite-studio",
+      "target_branch": "frontier-chibi-fantasy",
+      "inspected_commit": "ebf993f01fa54914790199428c882740a9a65906",
+      "mode": "asset_authoring",
+      "markers": [
+        "studio.py",
+        "assets/3d/frontier-environment-refined/project.godot",
+        "assets/3d/frontier-lookdev/project.godot"
+      ],
+      "tasks": [
+        "assets",
+        "animation",
+        "visual",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "assets",
+      "resource_allowlist": [
+        "Arminando/GameRig",
+        "canitcode/video2rig",
+        "st-tech/ppf-contact-solver",
+        "gamedev-skills/awesome-gamedev-agent-skills",
+        "godotengine/godot",
+        "RodZill4/material-maker",
+        "ahujasid/mcp-for-blender",
+        "VAST-AI-Research/TripoSR",
+        "TencentARC/InstantMesh",
+        "microsoft/TRELLIS",
+        "htdt/godogen"
+      ],
+      "scenario": "Compare approved immutable reference to actual farmhouse/oak and rig preview at fixed views, LOD and distances.",
+      "acceptance": "Material and silhouette match; deterministic LOD, motion and import, verified frame/triangle budget; owner accepts exact asset.",
+      "native_test": "Existing Frontier lookdev and refined environment Godot tests, review render and device evidence.",
+      "art_boundary": "Only approved original chibi-fantasy references; no unverified art promotion."
+    },
+    {
+      "schema_version": 1,
+      "repository": "Slavs109/Sprite-studio",
+      "target_branch": "frontier-lookdev-viewer-apk",
+      "inspected_commit": "25c193e1a072f86e2740683ffadbd0865b721ec0",
+      "mode": "android_web",
+      "markers": [
+        "app/build.gradle",
+        "app/src/main/assets/index.html",
+        "scripts/frontier-device-check.sh"
+      ],
+      "tasks": [
+        "animation",
+        "visual",
+        "ui",
+        "performance",
+        "playtest"
+      ],
+      "default_task": "playtest",
+      "resource_allowlist": [
+        "gamedev-skills/awesome-gamedev-agent-skills"
+      ],
+      "scenario": "Open existing viewer, select all approved comparison models, orbit/zoom and replay animation.",
+      "acceptance": "No asset distortion, input regression, or falsely approved final models; capture actual viewer frames.",
+      "native_test": "Use scripts/frontier-device-check.sh and existing Android viewer checks; no new preview release automatically.",
+      "art_boundary": "Viewer displays candidate assets, not proof of production art acceptance."
+    }
+  ]
+}
