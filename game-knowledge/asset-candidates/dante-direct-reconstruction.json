@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "dante-direct-reconstruction-seated",
+  "status": "candidate_not_owner_approved",
+  "asset_type": "3d_companion",
+  "source_project": "Slavs109/Sprite-studio",
+  "source_branch": "dante-direct-reconstruction",
+  "source_commit": "52dcf1000d7cbacef918c7957e2b4bb128df64a1",
+  "source_path": "assets/3d/dante-direct-reconstruction",
+  "source_url": "https://github.com/Slavs109/Sprite-studio/tree/52dcf1000d7cbacef918c7957e2b4bb128df64a1/assets/3d/dante-direct-reconstruction",
+  "ownership": "Owner-supplied art; derived original modeling and rig. Original reference not redistributed. Do not promote until art approval.",
+  "licenses": {
+    "upstream_triposr": "MIT code and weights; exact revisions and checkpoint hash in source README",
+    "dino_config": "Apache-2.0; pinned in source"
+  },
+  "files": [
+    {
+      "name": "Dante-Direct.blend",
+      "sha256": "4036ec728293259170c329b3963f7a07ee7cc01afe7da4facfa4b2cc67bedc66"
+    },
+    {
+      "name": "Dante-Direct-close.glb",
+      "sha256": "1315554c7fcf8f569b318f9e619fa06b4cb5c698c13212a06e9308fb23b8377e",
+      "triangles": 9500
+    },
+    {
+      "name": "Dante-Direct-standard.glb",
+      "sha256": "ef027f2bba0739cde660f6313cfc7bbc7b0a8b45f7b2d82ffb89e400ea7366c5",
+      "triangles": 3400
+    }
+  ],
+  "validation": {
+    "local_cpu_reconstruction": true,
+    "blender_skeleton_bones": 7,
+    "animation_clips": [
+      "Idle",
+      "Happy_Tail_Wag",
+      "Look_Around"
+    ],
+    "godot_4_8_import": "passed for exact LODs",
+    "actual_tail_rotation_radians": 0.2487370967865,
+    "android_emulator": "not run",
+    "apk": "not released",
+    "art_approval": "pending; rejected earlier procedural proxy, fused legs and noisy textures unresolved"
+  },
+  "next_step": "Artist-level topology cleanup: separate four articulated legs, UV paint clean eyes and coat, validate locomotion, then Android preview. Do not use as production asset."
+}
