@@ -1665,6 +1665,31 @@
           "usage": "Use only for original vehicle/racing features; investigate controls, camera, GridMap and particles with touch and performance gates. Do not reuse demo layout or visual identity."
         }
       ]
+    },
+    {
+      "category": "Studio: game system architecture and agent workflow references",
+      "resources": [
+        {
+          "name": "NJ-MMO",
+          "url": "https://github.com/tech-leads-club/nj-mmo",
+          "status": "candidate",
+          "license": "MIT root software license; third-party game-derived data, assets and dependencies not cleared",
+          "priority": "P2",
+          "review_commit": "7bba7272386357b8d5c19dd82906d13bd49f1bb9",
+          "scope": "TypeScript/Three.js/Colyseus browser MMO; independent planner–implementer–verifier workflow, seeded gameplay tests and entity-system reference",
+          "usage": "Read-only architecture and QA reference for original NPCs, combat, pathfinding and inventory. Do not copy its L2-derived maps, monsters, data, names or art. No MMO server, framework migration or online dependency for offline Godot games."
+        },
+        {
+          "name": "Brigid",
+          "url": "https://github.com/dreamteam-hq/brigid",
+          "status": "candidate",
+          "license": null,
+          "priority": "P3",
+          "review_commit": "f0c05e8346b570e8d307e9d95c5d45cde5ba13fc",
+          "scope": "Godot 4.6 MMO game-development agent for DreamTeams; .NET/C#, scene trees, entity architecture, multiplayer",
+          "usage": "License unverified: reference public project description only; do not install, copy scripts, skills or integrate plugin/brain/MCP until rights, security, dependencies and engine compatibility are established. Use existing studio Godot roles and native GDScript fallback in both assistants."
+        }
+      ]
     }
   ]
 }
