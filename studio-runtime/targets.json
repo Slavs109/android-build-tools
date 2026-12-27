@@ -79,6 +79,14 @@
         "desktop-ci.yml": "asset",
         "peasant-motion.yml": "android"
       }
+    },
+    {
+      "repository": "Slavs109/gmt800-garage",
+      "branch": "claude/initial-app",
+      "workflows": {
+        "android.yml": "android",
+        "knowledge.yml": "test"
+      }
     }
   ],
   "monitor_only": [
