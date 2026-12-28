@@ -3,3 +3,4 @@ Internal studio snapshots, not yet independently verified or approved for extern
 
 - [Priority particle admission (Tiny Kingdom 2D canvas)](vfx/tiny-kingdom-canvas-budget/README.md): exact original source plus standalone regression, locally verified (2,182 assertions). For 3D bounded mobile VFX, see [project-specific Wizard Chess source references](../../game-knowledge/technical-art-vfx-contributions.md). Not stable shared modules until framework acceptance gates pass.
 - [On-device performance recorder](diagnostics/README.md): opt-in frame, memory and thermal report for phones. Statistics tested; phone run pending.
+- [Android launch background](android/README.md): sets the export template's launch colour without Gradle. Seen on an Android 11 emulator; Android 12 and later pending.
