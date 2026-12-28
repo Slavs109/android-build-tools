@@ -79,6 +79,13 @@
         "desktop-ci.yml": "asset",
         "peasant-motion.yml": "android"
       }
+    },
+    {
+      "repository": "Slavs109/Hollowmere",
+      "branch": "studio-standards",
+      "workflows": {
+        "hollowmere-android.yml": "android"
+      }
     }
   ],
   "monitor_only": [
@@ -92,6 +99,10 @@
     },
     {
       "repository": "Slavs109/wizard-chess-shattered-kingdoms",
+      "branch": "main"
+    },
+    {
+      "repository": "Slavs109/Hollowmere",
       "branch": "main"
     }
   ],
