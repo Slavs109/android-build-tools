@@ -252,7 +252,9 @@
         "VAST-AI-Research/TripoSR",
         "TencentARC/InstantMesh",
         "microsoft/TRELLIS",
-        "htdt/godogen"
+        "htdt/godogen",
+        "microsoft/TRELLIS.2",
+        "facebookresearch/vggt"
       ],
       "scenario": "Rebuild existing original rig library, test two motions and layered outfits, import and compare fixed-view preview.",
       "acceptance": "Hashes of original pictures unchanged; pivots/contact/weights/LOD intact; output only accepted licensed assets.",
@@ -289,7 +291,9 @@
         "VAST-AI-Research/TripoSR",
         "TencentARC/InstantMesh",
         "microsoft/TRELLIS",
-        "htdt/godogen"
+        "htdt/godogen",
+        "microsoft/TRELLIS.2",
+        "facebookresearch/vggt"
       ],
       "scenario": "Use same peasant motion clip and camera, compare foot/root motion, rig LOD and playback UI.",
       "acceptance": "Clip timing and contact, deterministic import, mesh budget; no public preview publication from routing-only update.",
@@ -332,7 +336,8 @@
         "ahujasid/mcp-for-blender",
         "VAST-AI-Research/TripoSR",
         "TencentARC/InstantMesh",
-        "microsoft/TRELLIS"
+        "microsoft/TRELLIS",
+        "microsoft/TRELLIS.2"
       ],
       "scenario": "Seeded world route: walk from start, encounter, construction, save and reload; same seed/device.",
       "acceptance": "Reproducible terrain and navigation, weighty touch combat, save integrity; separate prototype vs lookdev owner acceptance.",
@@ -393,7 +398,9 @@
         "VAST-AI-Research/TripoSR",
         "TencentARC/InstantMesh",
         "microsoft/TRELLIS",
-        "htdt/godogen"
+        "htdt/godogen",
+        "microsoft/TRELLIS.2",
+        "facebookresearch/vggt"
       ],
       "scenario": "Compare approved immutable reference to actual farmhouse/oak and rig preview at fixed views, LOD and distances.",
       "acceptance": "Material and silhouette match; deterministic LOD, motion and import, verified frame/triangle budget; owner accepts exact asset.",

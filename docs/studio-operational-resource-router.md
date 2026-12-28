@@ -10,7 +10,7 @@ python3 .studio/resource-router.py --task all
 python3 .studio/resource-router.py --task animation
 ```
 
-The deployment bundle includes the script, the same resource matrix snapshot, a profile tied to the inspected game branch, paired provider skill files, and a read-only CI workflow. The route returns native-first fallback, matching pinned guides, a maximum of three candidate resources for review and additional eligible alternatives, project-specific scenario/acceptance, and evidence requirements. Incompatible tasks, missing layout markers, unpinned rows, unauthorized promotion, and provider drift fail preflight. Profiles are conservative allowlists, not proof of installations. Recheck inspected engine/API compatibility and source licensing before each pilot. Resource matrix lists all 25 reviewed resources; Unity/Web/desktop/GPU research tools stay conditional and must not be forced into existing games.
+The deployment bundle includes the script, the same resource matrix snapshot, a profile tied to the inspected game branch, paired provider skill files, and a read-only CI workflow. The route returns native-first fallback, matching pinned guides, a maximum of three candidate resources for review and additional eligible alternatives, project-specific scenario/acceptance, and evidence requirements. Incompatible tasks, missing layout markers, unpinned rows, unauthorized promotion, and provider drift fail preflight. Profiles are conservative allowlists, not proof of installations. Recheck inspected engine/API compatibility and source licensing before each pilot. Resource matrix lists all 27 reviewed resources; Unity/Web/desktop/GPU research tools stay conditional and must not be forced into existing games.
 
 ## Active project scope
 
@@ -38,3 +38,6 @@ The agent reads the emitted plan, runs existing tests and captures a baseline wi
 ## Maintenance
 
 Update the shared matrix only against the catalog and registry's reviewed pins, adjust profile allowlists when project evidence warrants it, and run the self-tests. Replace the mirrored bundle as one batch after verifying branch identity and baseline. Keep user/project-specific files intact.
+
+## AI 3D authoring candidates
+See [AI 3D authoring review](studio-3d-ai-authoring.md). TRELLIS.2 and VGGT are separately pinned desktop-authoring candidates. Only the compatible central profile allowlists were extended; previously mirrored game bundles remain at their prior reviewed snapshot until synchronized. No model installation, download, network transfer or Android verification is implied.

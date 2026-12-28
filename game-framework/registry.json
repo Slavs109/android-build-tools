@@ -1186,6 +1186,22 @@
       "license": null,
       "version": "f0c05e8346b570e8d307e9d95c5d45cde5ba13fc",
       "android_verified": false
+    },
+    {
+      "id": "microsoft/TRELLIS.2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "status": "candidate",
+      "license": "MIT code; verify model weights, submodules, dependencies and output rights separately",
+      "version": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "android_verified": false
+    },
+    {
+      "id": "facebookresearch/vggt",
+      "url": "https://github.com/facebookresearch/vggt",
+      "status": "candidate",
+      "license": "Custom VGGT License v1 (2025-07-29); original VGGT-1B checkpoint non-commercial; separate gated VGGT-1B-Commercial checkpoint and acceptable-use terms",
+      "version": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+      "android_verified": false
     }
   ],
   "modules": [

@@ -176,6 +176,20 @@
       "license": "MIT code; README identifies bundled models/SFX as CC0; verify file provenance",
       "status": "candidate",
       "android_verified": false
+    },
+    "microsoft/TRELLIS.2": {
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "revision": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "license": "MIT code; verify model weights, submodules, dependencies and output rights separately",
+      "status": "candidate",
+      "android_verified": false
+    },
+    "facebookresearch/vggt": {
+      "url": "https://github.com/facebookresearch/vggt",
+      "revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+      "license": "Custom VGGT License v1 (2025-07-29); original VGGT-1B checkpoint non-commercial; separate gated VGGT-1B-Commercial checkpoint and acceptable-use terms",
+      "status": "candidate",
+      "android_verified": false
     }
   },
   "guides": {
@@ -266,7 +280,8 @@
           "canitcode/video2rig",
           "VAST-AI-Research/TripoSR",
           "TencentARC/InstantMesh",
-          "microsoft/TRELLIS"
+          "microsoft/TRELLIS",
+          "microsoft/TRELLIS.2"
         ],
         "fallback": "Original or approved shared assets; Blender/rig export, topology/LOD/import check."
       },
@@ -451,7 +466,9 @@
           "nerfstudio-project/gsplat",
           "nerfstudio-project/nerfstudio",
           "isl-org/Open3D-ML",
-          "htdt/godogen"
+          "htdt/godogen",
+          "microsoft/TRELLIS.2",
+          "facebookresearch/vggt"
         ],
         "fallback": "Approved original local Blender workflows and licensed captures, validate meshes/weights/materials/LOD; GPU services and downloads remain gated."
       },
@@ -545,6 +562,9 @@
     "CoplayDev/unity-mcp": "Existing Unity only; do not migrate.",
     "BabylonJS/Babylon.js": "Approved standalone browser 3D only.",
     "htdt/godogen": "Read only or reviewed local authoring; external API costs need authorization.",
-    "KenneyNL/Starter-Kit-Racing": "Approved vehicle/racing feature only."
+    "KenneyNL/Starter-Kit-Racing": "Approved vehicle/racing feature only.",
+    "microsoft/TRELLIS.2": "Desktop authoring only; upstream requires NVIDIA >=24 GB VRAM. Review exact weights/dependencies and rights; no paid cloud, downloads or installation without applicable authorization.",
+    "facebookresearch/vggt": "Desktop reconstruction reference only. No checkpoint download or gated application without authorization. Original checkpoint is non-commercial; review separate VGGT-1B-Commercial terms and approved inputs before production.",
+    "ahujasid/mcp-for-blender": "Isolated desktop Blender scene with reviewed local bridge, content telemetry off and DISABLE_TELEMETRY=true; no remote asset/model tools unless separately authorized."
   }
 }

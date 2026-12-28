@@ -27,7 +27,7 @@ class StudioResourceReviewTest(unittest.TestCase):
     def test_registry_pins(self):
         registry = json.loads((ROOT / "game-framework/registry.json").read_text())["resources"]
         by_id = {r["id"].casefold(): r for r in registry}
-        self.assertEqual(len(ROUTES["resources"]), 25)
+        self.assertEqual(len(ROUTES["resources"]), 27)
         for rid, r in ROUTES["resources"].items():
             with self.subTest(rid=rid):
                 ref = by_id[rid.casefold()]

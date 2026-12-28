@@ -322,3 +322,9 @@ See the [20-repository review, pinned snapshots and shared adoption guidance](st
 - The Instagram `farm-party` skill remains unidentified; no source or license verified. Do not substitute unrelated similarly named repositories.
 
 **Provider parity and pilot:** Codex and Claude use the same catalog entries and existing studio planner, implementer, verifier and Godot skill routes. If an approved farming/economy task is underway in Tiny Kingdom, prioritize original deterministic crop timers, inventory accounting and autonomous NPC job transitions; test save/reload, interrupted ticks, growth bounds and no duplication with the existing offline engine. For other games use only relevant architecture/test ideas. Existing approved game scope, stage gates, signing, and protected main branches remain unchanged. No repository is installed or Android-verified by this catalog change.
+
+## AI 3D creation and photo reconstruction (2026-12-28)
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — P1, already registered; preserve pin and local privacy controls.
+- [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) — P1, local GPU image-to-PBR GLB authoring; retain original TRELLIS as a separate candidate.
+- [VGGT](https://github.com/facebookresearch/vggt) — P2, desktop camera/depth/point geometry reference; separate restricted checkpoint terms, not a game-ready mesh generator.
+See [review, provider parity and pilot workflow](studio-3d-ai-authoring.md). No installation or Android certification implied.

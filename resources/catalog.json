@@ -1663,6 +1663,26 @@
           "review_commit": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
           "scope": "Godot vehicle-control and track-building mechanics reference",
           "usage": "Use only for original vehicle/racing features; investigate controls, camera, GridMap and particles with touch and performance gates. Do not reuse demo layout or visual identity."
+        },
+        {
+          "name": "TRELLIS.2",
+          "url": "https://github.com/microsoft/TRELLIS.2",
+          "status": "candidate",
+          "license": "MIT code; verify model weights, submodules, dependencies and output rights separately",
+          "priority": "P1",
+          "review_commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+          "scope": "Desktop CUDA image-to-3D PBR asset authoring",
+          "usage": "Pilot only on rights-cleared original art using reviewed local NVIDIA hardware (upstream requires at least 24 GB GPU memory). Export GLB, inspect silhouette, materials, topology and scale in Blender, then optimize, rig/LOD as appropriate and validate exact mobile import. No GPU model runtime in APK."
+        },
+        {
+          "name": "VGGT (Visual Geometry Grounded Transformer)",
+          "url": "https://github.com/facebookresearch/vggt",
+          "status": "candidate",
+          "license": "Custom VGGT License v1 (2025-07-29); original VGGT-1B checkpoint non-commercial; separate gated VGGT-1B-Commercial checkpoint and acceptable-use terms",
+          "priority": "P2",
+          "review_commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+          "scope": "Desktop photo-based scene geometry and camera reconstruction",
+          "usage": "Use rights-cleared local multi-view captures to estimate cameras, point/depth maps and scene geometry. Prefer gated VGGT-1B-Commercial only after authorized access and exact license review for potential release work; do not use default original checkpoint for production. Convert reference geometry into original optimized meshes with manual scale/collision/UV/PBR validation. No model runtime or raw captures in APK."
         }
       ]
     },
