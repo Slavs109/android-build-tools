@@ -6,3 +6,9 @@
 - Project-owned changes: save_store.gd, main.gd, tests/save_store_test.gd (save format validation and modal combat guards). Shared-module candidate changes: fx/hud.gd and fx/feel_test.gd (modal controls). License inherited from existing module metadata (MIT-studio); owner Slavs109. No new external assets. Keep project-specific source as immutable private reference; generalize only after reviewed compatibility with other callers.
 - Local Godot 4.8: 8 save checks, 699 HUD/feel checks, main script parse passed. CI and Android evidence pending. This is not production approval or a claim of stable signing.
 - Both Codex and Claude use the same review workflow and project state. Hosted provider optional jobs disabled.
+
+
+## 1.0 development target change (2026-12-27 Central)
+Owner explicitly redirected the active Hollowmere development branch to main. The reviewed history was fast-forwarded and new work committed at [988ef4a8b7b8](https://github.com/Slavs109/Hollowmere/commit/988ef4a8b7b833974841d43d0facfc120279bac6); studio-standards is now monitor-only. Main is a development preview (0.2.0-dev), not a production release.
+
+Reusable findings: distinguish unreachable grid cells from movement stalls; align navigation bounds with runtime movement; separate friendly-body and solid-world collision; validate versioned save nested contents and seed before applying; compare canonical quest-completion sets; test all persisted fields rather than coins only; use real touch/save/relaunch evidence for custom-rendered controls. Source/test snapshots are linked by the exact [commit](https://github.com/Slavs109/Hollowmere/commit/988ef4a8b7b833974841d43d0facfc120279bac6), not installed automatically into other games. Evaluate regression compatibility before adopting as generic modules. Both Codex and Claude use this registry change and the same project state.

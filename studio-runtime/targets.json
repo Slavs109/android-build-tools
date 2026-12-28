@@ -82,7 +82,7 @@
     },
     {
       "repository": "Slavs109/Hollowmere",
-      "branch": "studio-standards",
+      "branch": "main",
       "workflows": {
         "hollowmere-android.yml": "android"
       }
@@ -103,7 +103,7 @@
     },
     {
       "repository": "Slavs109/Hollowmere",
-      "branch": "main"
+      "branch": "studio-standards"
     }
   ],
   "providers": {
