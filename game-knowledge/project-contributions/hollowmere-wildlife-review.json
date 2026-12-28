@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "status": "staged_candidate_not_owner_approved",
+  "project": "Slavs109/Hollowmere",
+  "branch": "animal-overhaul-review",
+  "commit": "fe1a4877ca10d5f15a4418b10c06ca67f96016dc",
+  "base_main": "6b89af7064909333a995516fc1ecbaaecd9a1c47",
+  "approval": "2026-12-28 Salvador requested further art style revision; no art has been approved for replacement",
+  "canonical_immutable_source": [
+    {
+      "path": "main.gd",
+      "git_blob": "87f7d12b4eab29654e325e5cc74ae57f82dadba5",
+      "sha256": "6d5f73c30d8ae50801de93853328e98975a3baa7f7362b5597e8a6bae71fd4e2",
+      "bytes": 143727,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/main.gd"
+    },
+    {
+      "path": "docs/ANIMAL_MOTION_PREVIEW.md",
+      "git_blob": "ca9f731c1f198e6957e777a949d3d015a0f9516e",
+      "sha256": "28139b6e0f8844592adca25e1bd15ef228aac2535598d7a32dfcfcee29c47656",
+      "bytes": 4681,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_MOTION_PREVIEW.md"
+    },
+    {
+      "path": "docs/ANIMAL_SPECIES_COVERAGE.csv",
+      "git_blob": "55ae3134a8809d51c4f1e066e123c8c7f2d9de8b",
+      "sha256": "2c91da4642e8d99a49425d2bfa900952fa6a7fbd16724549d5dc02e053fb232e",
+      "bytes": 5154,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_SPECIES_COVERAGE.csv"
+    },
+    {
+      "path": "docs/WILDLIFE_BEHAVIOR_PREVIEW.md",
+      "git_blob": "8c807c5ec33133918a53d3f74dc078b4c493aefc",
+      "sha256": "6a0b1f042812ca8c23394b6962150752fba954e1bf4e52803be14946211b3635",
+      "bytes": 7576,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/WILDLIFE_BEHAVIOR_PREVIEW.md"
+    },
+    {
+      "path": "docs/ANIMAL_OVERHAUL_STAGED_STATUS.md",
+      "git_blob": "83556ae54728f142cc33958c5797aa00fa651d8c",
+      "sha256": "0ac2843171bef262993fb4b12f4a21ae7a597bd094d681737db7b844e44846f3",
+      "bytes": 2795,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_OVERHAUL_STAGED_STATUS.md"
+    },
+    {
+      "path": "docs/ANIMAL_FULL_RIG_PREVIEW.md",
+      "git_blob": "a7897f7df960470490cddf11c4670518eb6936d0",
+      "sha256": "6951d1e14e826f21b974957214790d702c5ffb01bc24162c8ea86aa69cf79c74",
+      "bytes": 6996,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_FULL_RIG_PREVIEW.md"
+    },
+    {
+      "path": "docs/ANIMAL_OVERHAUL_REVIEW_GATE.md",
+      "git_blob": "0dc90742f7d63f7413f83ea904d6dbc270f553fa",
+      "sha256": "c89c986d3318bb2e0da1212b2bb989eaa71ef0bb733fd37c929d8a2b424486f7",
+      "bytes": 4445,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_OVERHAUL_REVIEW_GATE.md"
+    },
+    {
+      "path": "docs/ANIMAL_ENVIRONMENT_FX_REPORT.md",
+      "git_blob": "218f940b2a14a4a62acf1a452d09646a4c68b617",
+      "sha256": "a459727bc059c57dbe3d0d66e3c74e76f46dcd2b6f460a4d6ca395b9f0688bf8",
+      "bytes": 6451,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_ENVIRONMENT_FX_REPORT.md"
+    },
+    {
+      "path": "docs/ANIMAL_ASSET_AUDIT.md",
+      "git_blob": "481d39d242961ec8936ea287fc759387115f742a",
+      "sha256": "e15d269e0e43de4cb26c19cee0f6f42dfcf69fb37a065f9e1f44d18569e7f47c",
+      "bytes": 8464,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/docs/ANIMAL_ASSET_AUDIT.md"
+    },
+    {
+      "path": "studio/animal_motion_test.gd",
+      "git_blob": "7776fb67073e2fa038390542fd21180f8719c19f",
+      "sha256": "9a4cbc2cb4aa50fac23daf7de3dd9242b05d2abf0135eedf0217baafb3ad8a60",
+      "bytes": 6083,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_motion_test.gd"
+    },
+    {
+      "path": "studio/animal_overhaul_capture.gd",
+      "git_blob": "b98c63a5e732af20a0752f8aebb1f5124f4fce4b",
+      "sha256": "d45d8aa6a9a96df8f099f4afbccd7c6c4e63194736761c8ed5f778c801a2cf4f",
+      "bytes": 3037,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_overhaul_capture.gd"
+    },
+    {
+      "path": "studio/run_wildlife_preview_tests.sh",
+      "git_blob": "94311c2469c435062fdb74a68014f57a22748972",
+      "sha256": "f1ddba52eabb75b6c58dfe164d7f86f7ab96284e9020d42d8eb9591aa99621f7",
+      "bytes": 993,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/run_wildlife_preview_tests.sh"
+    },
+    {
+      "path": "studio/wildlife_preview_test.gd",
+      "git_blob": "ff16269feedb7efca79dd3850cc079caea1b201d",
+      "sha256": "5e2cd0da49f1762c61ce9fc10c756e5fe3c12b6f02c1492818fb5a4e49872d35",
+      "bytes": 12439,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/wildlife_preview_test.gd"
+    },
+    {
+      "path": "studio/wildlife_environment_fx_test.gd",
+      "git_blob": "751b663e2dd9a52750c680b23be6bf25adafb5dd",
+      "sha256": "0ca09acfaadaba32825f6e1ed0f1c74da6cbe6ad020d1e00d67cd699fb778ad7",
+      "bytes": 9020,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/wildlife_environment_fx_test.gd"
+    },
+    {
+      "path": "studio/wildlife_default_compatibility_test.gd",
+      "git_blob": "6c882953c225ee6e565c426c4f19d6015cb735c6",
+      "sha256": "0f6b2840f8d5aa49c904a57ef9e621d6de72c8957b8fca46d69294bf7622e102",
+      "bytes": 1161,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/wildlife_default_compatibility_test.gd"
+    },
+    {
+      "path": "studio/animal_rig_adapter_test.gd",
+      "git_blob": "3fba8b73afbb838934d926d33b3f2a0f615e91ca",
+      "sha256": "f3732073fb9766eec2673ae63a7103c947cbc69a6f74b85e8c0204388c4527b8",
+      "bytes": 7511,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_rig_adapter_test.gd"
+    },
+    {
+      "path": "studio/wildlife_spatial_audio_test.gd",
+      "git_blob": "66e82d8e2add379510f2dad8a6e1e7b6c659b0f2",
+      "sha256": "49dc466d1e5e309716f9a0af41360242eab2d8022ea6660a7a7e7faa42e8c3e4",
+      "bytes": 4987,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/wildlife_spatial_audio_test.gd"
+    },
+    {
+      "path": "art/animal_rig_adapter.gd",
+      "git_blob": "b81d25fe6f987b2e408c067628e59a6206c24adb",
+      "sha256": "406c00c6c7686f78cab38f3104e89df99dbcd2008f8a1c5c56143f266fc03082",
+      "bytes": 14018,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/art/animal_rig_adapter.gd"
+    },
+    {
+      "path": "art/animal_motion.gd",
+      "git_blob": "78088bcc1cea018623e629afe2c5bf6c3d048405",
+      "sha256": "9064edcda72d655beb8ca1310aafda624db7ecc8b2607cc586fa65ee45af362e",
+      "bytes": 14616,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/art/animal_motion.gd"
+    },
+    {
+      "path": "fx/sfx.gd",
+      "git_blob": "d0d88960c1fe1bb5ace4593a1469392603abf429",
+      "sha256": "a41e66bd21b8ee41e9b0ad4413af159093e7509e4941be5c35fcb8d698dbcac3",
+      "bytes": 19444,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/fx/sfx.gd"
+    },
+    {
+      "path": "wildlife/brain.gd",
+      "git_blob": "a259467e761d7411fb2eda822abfc72dd87d18c7",
+      "sha256": "0517d89acddf4c1175d44132ff86fc0456114734a8b5128301fa6dd936aa39af",
+      "bytes": 14826,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/wildlife/brain.gd"
+    },
+    {
+      "path": "wildlife/runtime.gd",
+      "git_blob": "6299158d65f44d8288e95c61f6ccb93539eeba7a",
+      "sha256": "3c56b5fb3fc32d744693c6026932447e72a9e106483fdd3e9910aef50eb709ed",
+      "bytes": 25864,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/wildlife/runtime.gd"
+    },
+    {
+      "path": "wildlife/environment_fx.gd",
+      "git_blob": "e8df7eaf54a844eda40ae025fc1942d8ccd1659b",
+      "sha256": "f33cf669527b669f411901af8d461d3e046d97104dbbf8a1ae04be4d12492aa3",
+      "bytes": 15684,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/wildlife/environment_fx.gd"
+    },
+    {
+      "path": "studio/animal_source/MESH2MOTION-LICENSE-MIT.MD",
+      "git_blob": "1edc9340f9ccfba33e466dac3eddc06269b96d35",
+      "sha256": "a40dbdb297466562778a58864f075415c1414778a19176bd85091d0434094b1d",
+      "bytes": 1120,
+      "ownership": "upstream license notice",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/MESH2MOTION-LICENSE-MIT.MD"
+    },
+    {
+      "path": "studio/animal_source/ASSEMBLY_RECEIPT.json",
+      "git_blob": "b6cbbe57c02b76cbc7fa95470ee98b18e8b6e5fb",
+      "sha256": "ffda248e30b967f1e15330db2703a423dbcf3bb14b6c84a88d5157ee366d2fab",
+      "bytes": 25252,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/ASSEMBLY_RECEIPT.json"
+    },
+    {
+      "path": "studio/animal_source/download-manifest.json",
+      "git_blob": "71e0cfe0cb44794bb4b7ad7ca499772f42711e56",
+      "sha256": "f1655b6b33499bbfe52ae8e7161013f18773179907e7399fa59748cb1d45fee9",
+      "bytes": 11172,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/download-manifest.json"
+    },
+    {
+      "path": "studio/animal_source/README.md",
+      "git_blob": "f0209e290f632523da5d6c463414a9dee02b7f9a",
+      "sha256": "8b4034c9ef438bd9da2748d1b541044127591ca40c742fd1af0290a920a0103a",
+      "bytes": 1381,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/README.md"
+    },
+    {
+      "path": "studio/animal_source/fetch.py",
+      "git_blob": "edac2e1f6bf907660690d9df3c7ca8c1f2a072b2",
+      "sha256": "a62b953d957c464c7d73c323dfca0ea3119fbb6f594784746fe63a8c9762812a",
+      "bytes": 1396,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/fetch.py"
+    },
+    {
+      "path": "studio/animal_source/assemble.mjs",
+      "git_blob": "b2b67afe8ebd1cd24e1682ca8d84960ca2ba5347",
+      "sha256": "ca9aa90d2a9e1c98463a4f0630b95fa0ab2b2e7f09998c22add7f9c3df857b37",
+      "bytes": 7333,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/assemble.mjs"
+    },
+    {
+      "path": "studio/animal_source/MESH2MOTION-LICENSE-CC0.MD",
+      "git_blob": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
+      "sha256": "52fec1c484df708c16b4c27b2bf0d7f0d3994105c57adc4b9e6f95bcfd9de65f",
+      "bytes": 294,
+      "ownership": "upstream license notice",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/MESH2MOTION-LICENSE-CC0.MD"
+    },
+    {
+      "path": "studio/animal_source/decoder/LICENSE.md",
+      "git_blob": "a5c3b1ccca7bbe958d17644bde2ec1fc6f14c19d",
+      "sha256": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+      "bytes": 1079,
+      "ownership": "meshoptimizer MIT",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/decoder/LICENSE.md"
+    },
+    {
+      "path": "studio/animal_source/decoder/meshopt_decoder.mjs",
+      "git_blob": "6a15b0a28d6abcb1091cc3f44f6629295cd75f07",
+      "sha256": "4ac97b2c44347dacb9a0ca9c3740c8678d166fdcf02bc1612f371e27418e70a7",
+      "bytes": 32483,
+      "ownership": "meshoptimizer MIT",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/studio/animal_source/decoder/meshopt_decoder.mjs"
+    },
+    {
+      "path": ".github/workflows/hollowmere-android.yml",
+      "git_blob": "65fb6b95b1c947431caf4ab00c04f36cbb6784f3",
+      "sha256": "94cb7c413561ba6ed39e53c2d2fc523326fe77ab17476c6afdfa8ad5073fd522",
+      "bytes": 21730,
+      "ownership": "Slavs109 project original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/.github/workflows/hollowmere-android.yml"
+    }
+  ],
+  "upstream_motion": {
+    "repo": "Mesh2Motion/mesh2motion-app",
+    "commit": "342da14956893dab0d2a4687588c2ce09f423e01",
+    "license": "CC0-1.0 source models/rigs/clips; app MIT not bundled",
+    "decoder": {
+      "repo": "zeux/meshoptimizer",
+      "commit": "6daea4695c48338363b08022d2fb15deaef6ac09",
+      "license": "MIT",
+      "runtime": false
+    }
+  },
+  "existing_asset_candidates": [
+    {
+      "repo": "Slavs109/Sprite-studio",
+      "commit": "0dabbf5a7c6cd0b9cf2c58114e6caa5e866d6f93",
+      "notes": "Frontier CC0 fox previous REVISE, Hollowmere proposed style rejected; original remains untouched"
+    },
+    {
+      "repo": "Slavs109/frontier-the-forgotten-realm",
+      "commit": "b493a400ae5b4a6e4d8e1a075bdc7e87d55cde48",
+      "path": "art/people/wolf.glb",
+      "notes": "studio-owned, experimental and not approved"
+    }
+  ],
+  "verification": {
+    "asset_and_rpg_provenance": "passed on clean exact staged source",
+    "existing_compact_motion_checks": 5592,
+    "behavior_checks": 4882,
+    "environment_checks": 37,
+    "spatial_mixer_checks": 29,
+    "external_source_animation_checks": 5439,
+    "full_rig_adapter_checks": 2598,
+    "source_species_profiles": 40,
+    "actual_integrated_species": 3,
+    "android_device_verified": false,
+    "production_release": false
+  },
+  "parity": {
+    "codex": "Read pinned Hollowmere docs, stage candidates only, run studio/run_wildlife_preview_tests.sh (Godot 4.8), same source and license audit.",
+    "claude_code": "Identical pinned Hollowmere docs, same source, tests, approval gate and local free tooling. Do not auto-promote art. No third-party provider, runtime plugin or paid service activated."
+  },
+  "storage": "Canonical exact source remains in the isolated project branch to avoid divergent copies. Individual proposed asset binaries are not promoted or duplicated because owner rejected the first art direction; after exact visual acceptance, register source and editable asset hashes as production-ready only after all release gates."
+}
