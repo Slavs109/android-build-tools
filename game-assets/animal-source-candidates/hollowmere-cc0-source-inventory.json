@@ -1,0 +1,1706 @@
+{
+  "status": "rights_cleared_static_source_candidates_not_game_ready",
+  "owner_art_direction": "approved revised natural textured direction; individual models still need native rigging/animation and gameplay review",
+  "base_project": "Slavs109/Hollowmere",
+  "approved_direction_commit": "d5a28668f95ee9b953da12082c55685a723c7637",
+  "count_requested": 40,
+  "exact_static_candidates": 35,
+  "anatomy_bases": 2,
+  "unavailable_exact": 3,
+  "source_archive_sha256": "9eeb52b769100792c02c036ead4b8c383eb5231af82b8f7a38cf89a8ebeafaf6",
+  "license_policy": "Each exact source page declares CC0 1.0 for static geometry/textures. No external runtime or paid service; no claim source models have skins or animations. Exact source URLs, page and model SHA-256 stored. Recheck hash, retain proof, use source only for authorized studio asset production. Do not promote without anatomy, rig, animation, visual and Android checks.",
+  "models": [
+    {
+      "species": "dog",
+      "slug": "beagle-dog",
+      "title": "Beagle Dog 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/beagle-dog",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/0faf474f6302d7d757b03e2ab53f6705d8ce8aed70e965f500bb9ff03663e273",
+      "sha256": "eef311094e3db110c6f2dfae757e042ab1e96f3c138b716019f0d7f074f2387e",
+      "page_sha256": "e558b5c51e1d1534065dad2931b3b06eccd71a44d8cf5a44eb07209a116c2b46",
+      "bytes": 1670432,
+      "triangles": 19776,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "canine",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12242
+    },
+    {
+      "species": "cat",
+      "slug": "american-shorthair-cat",
+      "title": "American Shorthair Cat 3D Model: Free GLB/FBX/OBJ/STL/USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/american-shorthair-cat",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/34840611f9b45e32860c71777abf54e9bb36bee0b64af212c542ee5cd026ce91",
+      "sha256": "e7eb76981590d325889a8ca48828f696821d838c2a54134ad43b167a4886fe2a",
+      "page_sha256": "829ca99b16aece958ec9393750359074a701ae25aa6b5e43498019ff8edb04c8",
+      "bytes": 2473032,
+      "triangles": 19132,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "tabby-cat",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "feline",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 11982
+    },
+    {
+      "species": "horse",
+      "slug": "brown-horse",
+      "title": "Brown Horse 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/brown-horse",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/58378a8bfda15ae3e36a03a7eeffad39808b29930b2e80f6ccec8cbb89ec385c",
+      "sha256": "4e583bef94d0a9c7b3135c60adb87abd22f8c68356f0592c4252c26111c092c5",
+      "page_sha256": "d7c25195b3ed9eab04f8734f8fec7ffe7b9886e0eea229a5e3a2f3ba0357e1e5",
+      "bytes": 1260280,
+      "triangles": 19016,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "equine",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13470
+    },
+    {
+      "species": "donkey",
+      "slug": "donkey",
+      "title": "Donkey 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/donkey",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/f1c07847ea89ca7adbde30ee19b91a73801cab1cc8b3624a67fcec8633b4f68a",
+      "sha256": "2f67d3de3c4a01b046c38ea35cc513f1c4e5ad5f45b06de4ad76a60374b1ecbe",
+      "page_sha256": "be3c391e146215a7e1ba12aadaca6e35e8b21bb3c961a4c7a2221a65bb4d768c",
+      "bytes": 1712052,
+      "triangles": 18756,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "equine",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12269
+    },
+    {
+      "species": "cow",
+      "slug": "holstein-cow",
+      "title": "Holstein Cow 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/holstein-cow",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/6f6cebdff36ac5a079742d67e9fb43fbb35f9e9a2b619117dcfb8688272b32f4",
+      "sha256": "b6939616929023b30fde4c5cdfb7a71ca03f413a3a9e1acd76908032fc18729d",
+      "page_sha256": "fdb6f7435d66fcc758fb83ca6387865b3d7849c6fb9a20c2c6160858309bef6f",
+      "bytes": 1448204,
+      "triangles": 19482,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12651
+    },
+    {
+      "species": "bull",
+      "slug": "bull",
+      "title": "Bull 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/bull",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/ecdd219add6a80c23097696a99456c0d2043af651e1fb0893d1a793ae4d44783",
+      "sha256": "5f2693e9f396e2d801c34c14d751b4f5346d772359c6891090fe026151f56dfa",
+      "page_sha256": "70b255796192ce8d42f56590a0d18f01b591b8b69d3ddaf354e4b609124357b8",
+      "bytes": 1216732,
+      "triangles": 19456,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13322
+    },
+    {
+      "species": "pig",
+      "slug": "berkshire-pig",
+      "title": "Berkshire Pig 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/berkshire-pig",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/07184b96706df07fdff44472a7ddacdd7b5027ff1849e334ae7d5f9eebcbdb0a",
+      "sha256": "5dc6f82554fc0969a945760c62b5f27d1ca1154ac4df8bd1b9d9c308a1b496f3",
+      "page_sha256": "2347ce20f5dadb04251edba444b5a34bc3e5125607c352bb29284d37592f5130",
+      "bytes": 1509568,
+      "triangles": 19556,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12278
+    },
+    {
+      "species": "sheep",
+      "slug": "black-faced-sheep",
+      "title": "Black-Faced Sheep 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/black-faced-sheep",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/b0709f3dbe990b731cac633edd902695aa86099b396602f3c3c6d692b3d2c87d",
+      "sha256": "868958f2e36abc31126bea993c7d4409d0753dc8f012636040928dbb3c688fe8",
+      "page_sha256": "b4996f92d14ce607b28758aecb5942937e8070b7c1699f63a8a6dba4f3448cf6",
+      "bytes": 2287592,
+      "triangles": 19970,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13150
+    },
+    {
+      "species": "goat",
+      "slug": "billy-goat",
+      "title": "Billy Goat 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/billy-goat",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/82b96d78dc444ec024bcb9d8beaa506cb303c8354348f883ef0ee59217307eec",
+      "sha256": "bc29711dedba3947a948f46cc299938b090c3201ce8a8e5946082a5d10ff2429",
+      "page_sha256": "54a16661ec6180812121582cc804a1716ba64a60f3e07aef7530b45dc718b497",
+      "bytes": 2165072,
+      "triangles": 18358,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 14488
+    },
+    {
+      "species": "chicken",
+      "slug": "bantam-chicken",
+      "title": "Bantam Chicken 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/bantam-chicken",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/347857a6a67cb4974344b88afb93d3d9cdac0607157bef656a4ad9fc7dde3398",
+      "sha256": "04ee92fcd06e8e7178df253ba96f65608541a6804aed17d61ab67a9faa99653b",
+      "page_sha256": "04b1a1a613585fb81061eb0e5701a22ad06b4453b618775a8b5a09c5c7720f52",
+      "bytes": 2568208,
+      "triangles": 19906,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 16441
+    },
+    {
+      "species": "duck",
+      "slug": "mallard-duck",
+      "title": "Mallard Duck 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/mallard-duck",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/6daa67ae2daaee499aa7382aa07ba885f2675a23a7c57d7ba099cbff20492f19",
+      "sha256": "0415b1a016a9198413c677dcc372fa276d8d12dac2bb37dd7147d0d50acbd989",
+      "page_sha256": "1d4059efa073a56e89a10bdeab6e5b9514177959967f0953c7088e7b293ef97b",
+      "bytes": 1492700,
+      "triangles": 19524,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13292
+    },
+    {
+      "species": "rabbit",
+      "slug": "cottontail-rabbit",
+      "title": "Rabbit 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/cottontail-rabbit",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/a435b40358295499fe48e781a7fc8741c80aab77b4b2f7fc9ea3919c88d2be9d",
+      "sha256": "a8c59008566740d56f7a4e30be1603aefd2219d2e4125fd8476f7d96339e78e3",
+      "page_sha256": "315f21b0741387e2c6ade43bba792f43a0935c71ca32c947405a9e3e45189d41",
+      "bytes": 2846560,
+      "triangles": 19530,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "rabbit",
+          "missing exact canonical + explicit CC0 table and section + unique public owned-artifact"
+        ],
+        [
+          "brown-rabbit",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "european-rabbit",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "small mammal custom",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12546
+    },
+    {
+      "species": "wolf",
+      "slug": "gray-wolf",
+      "title": "Gray Wolf 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/gray-wolf",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/05d6b83fe2e9ec93a133257fbe1c668d95edaf19c0342de7651a2c9331b40022",
+      "sha256": "d1406aaa131ce0f1df333f97f3b42ec08e78f0d697a2da44c7e9b03e6d3e3e33",
+      "page_sha256": "8d33470b14a64e806f954ba50c54a469799f8d0013d3842439f9272e4b972c69",
+      "bytes": 2694956,
+      "triangles": 19450,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "canine",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13173
+    },
+    {
+      "species": "bear",
+      "slug": "grizzly-bear",
+      "title": "Grizzly Bear 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/grizzly-bear",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/31ea41d294f91b5ce3e12106ef10b72d5cf69a1c091bab0a577a5a811b2b7ae1",
+      "sha256": "a1f61dac1def8eb02f841e7ec752aa9935945abdecf1c8989f8b9e5bf690415f",
+      "page_sha256": "568d71d6c879803e9da7f3d2434d061da15e75e94014e6e28854d0c453f4b534",
+      "bytes": 2555576,
+      "triangles": 19978,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "small mammal custom",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13341
+    },
+    {
+      "species": "deer",
+      "slug": "black-tailed-deer",
+      "title": "Black-Tailed Deer 3D Model – Free GLB Download (CC0) | Mint",
+      "source_page": "https://mint.gg/free-3d-models/black-tailed-deer",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/4710b4f0b005c14d8f4ad02298060431ae4e1484873646224db9ccd7d64b4f9c",
+      "sha256": "944800f0a5398ae95050ab6ad757b1828577044ec4814f0360ade7ddf41a9b3c",
+      "page_sha256": "6aa4443e4d23e6eee9a06993306bfca2732955131b34c5fd8ab07137c5e8fed9",
+      "bytes": 2264100,
+      "triangles": 18896,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "white-tailed-deer",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13453
+    },
+    {
+      "species": "elk",
+      "slug": "elk-bull",
+      "title": "Elk Bull 3D Model – Free GLB Download (CC0) | Mint",
+      "source_page": "https://mint.gg/free-3d-models/elk-bull",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/e4065f12b3aefeaa157cf5fce22babd0a4e9c0dfb3ad741dd8204372a55801ce",
+      "sha256": "5ccbd676b46be693401116379e64568ac13d6c86e425235e2ee0a3b2efe23803",
+      "page_sha256": "a2bc4debf88ca4ab4f878b9226b74952536376d63a387f2783f9d1c7c7ee532a",
+      "bytes": 2125472,
+      "triangles": 19586,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13595
+    },
+    {
+      "species": "fox",
+      "slug": "red-fox",
+      "title": "Red Fox 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/red-fox",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/0b7a956af03c531672e3bbe699ce884368eba303a9c0e643de6b048d9debfd88",
+      "sha256": "e8f2ba85d8eab8d468e0c2e0adad13c6845276c60f52c43c887041303ba870ab",
+      "page_sha256": "d20147ffce79f59608cb1580e16a7798fea76e1f9b81e640b4a3876f49b2ea05",
+      "bytes": 1714496,
+      "triangles": 19718,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "canine",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12583
+    },
+    {
+      "species": "boar",
+      "slug": "wild-boar",
+      "title": "Wild Boar 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/wild-boar",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/b5649c47975ba42e257e5c17b38a1631e60ce3f12bbac99d652b9b39314e8f1c",
+      "sha256": "7b0a5b2a02b54ff356dad8936289fb12259dd20697e3e1ba8626032f0f5b40a1",
+      "page_sha256": "c8cd7ef86b8574c72bf0f18498b9f61b74de008ed760565d11c79dabab2f87ba",
+      "bytes": 2397180,
+      "triangles": 19102,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12546
+    },
+    {
+      "species": "mountain lion",
+      "slug": "mountain-lion",
+      "title": "Mountain Lion 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/mountain-lion",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/ad89cbaf6af3ec90f559230531feee79338378213ff1588a5d0f62f2a9b9f233",
+      "sha256": "acc6f3c49195a2cf052c0498edbd48f1f226b80315461332127e2ed7559f8e6c",
+      "page_sha256": "80cb07a8c2ff158fcf903d9796c9176aa63b113265563abfd3911791f7757849",
+      "bytes": 2115804,
+      "triangles": 19974,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "feline",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12553
+    },
+    {
+      "species": "squirrel",
+      "slug": "red-squirrel",
+      "title": "Red Squirrel 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/red-squirrel",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/c7353d62759cf378d80ea4dcc142001d1025e75ff203131ebab5b62e8235946d",
+      "sha256": "78f39e8a2aa0ef9eac6bc5eddbace74834a14993996d8d846ba3cc7734d5d6fa",
+      "page_sha256": "da1b25b4d73a79094f229be853dde16d261a53ec02b1188277fbacbfb35235a7",
+      "bytes": 2772920,
+      "triangles": 18750,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "small mammal custom",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 14257
+    },
+    {
+      "species": "raccoon",
+      "slug": "raccoon",
+      "title": "Raccoon 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/raccoon",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/fadc55bdad48c63cc70b4978fd9c5650d3d5240f546a116223f31821153a5c89",
+      "sha256": "8a33205d31c5afa7bdc016ea6679041479725e1cf3fb2fb4d463a42065102d10",
+      "page_sha256": "c30d2851c394cfb39f33120ff35612df762c9afc217b125e05c6a08062e94802",
+      "bytes": 2036340,
+      "triangles": 19066,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "small mammal custom",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12407
+    },
+    {
+      "species": "bison",
+      "slug": "american-bison",
+      "title": "American Bison 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/american-bison",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/afeb506d5bfc8703617ffae584bfe0f703d61bad9d31a374e0a0eaebfbffe6d2",
+      "sha256": "03170a87625291e42f5f3370814facec40695d9ebe77f1bfaa63a0ced363cb13",
+      "page_sha256": "cf4717f34ef89852bad63034aacbbb7628300d29d317f55df65850f0f52dedb2",
+      "bytes": 2460644,
+      "triangles": 19524,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 14606
+    },
+    {
+      "species": "eagle",
+      "slug": "bald-eagle",
+      "title": "Bald Eagle 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/bald-eagle",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/de6b64f505e0eb7a962e610b42ba7459b97968e95fb5dfd455a55e70b88d821c",
+      "sha256": "95b859edff6a638ec3b8b33307793ced86d5889abe7fe4f2ec6489b93886f528",
+      "page_sha256": "d3eadc5e196961760e16d325e41b2df8d85bc33e5bb27924b200c2fcdf146a60",
+      "bytes": 1499916,
+      "triangles": 19194,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13374
+    },
+    {
+      "species": "hawk",
+      "slug": "hawk",
+      "title": "Hawk 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/hawk",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/01acd674eb4ff98051d67c0db833fa6a072cfee3a8e3cdd0005f3bf30b39e5f2",
+      "sha256": "fae0dab6fbdbeb3b012a8a157afe374c13c166805cdd930ace6703139a2ce57c",
+      "page_sha256": "782d5fad52b2ba9f3a771c16bdbe112a669ef85922e609075c9ce09cb76d9e4c",
+      "bytes": 1677760,
+      "triangles": 19632,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "red-tailed-hawk",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 15583
+    },
+    {
+      "species": "owl",
+      "slug": "barn-owl",
+      "title": "Barn Owl 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/barn-owl",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/84b573359bed07b2dbee22e143ac9fd79a000e2ae4c10d7d88077a5f36902f53",
+      "sha256": "d8cb600b65b0be40eb93d50de0fe4c3f68ba2460c5008db63b8e831a12863aa2",
+      "page_sha256": "99565ab3828bbf081f8e2fe672fcf09ec7a7f98143d0703b94ea99300caa4be1",
+      "bytes": 1857216,
+      "triangles": 19966,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13857
+    },
+    {
+      "species": "raven",
+      "slug": "common-raven",
+      "title": "Raven 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/common-raven",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/023e4fe17af72b93f8a24feb3f7fab8960b15050eb0188fc015eb9c50fd310a7",
+      "sha256": "73c3932f16a11afa17345cf584260a53a8d40c62ecf6c7671b5d016a8b3736a8",
+      "page_sha256": "4e1b058370361ea421422d1040fc756a7aad12f441d4bed063a6a504ea43bc9c",
+      "bytes": 1907024,
+      "triangles": 19666,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 14587
+    },
+    {
+      "species": "crow",
+      "slug": "black-crow",
+      "title": "Crow 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/black-crow",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/d6c4244375fe85499aae36ec5827564bc3ee02efffe8b861e09c9271185611fa",
+      "sha256": "bf4cadfe1a2e0ac2d96c14dd1a531bde61ed79b569c6ace5addba83ad991baa9",
+      "page_sha256": "759dda37b1a4f9b3032ab45ccd4b6198e5909076cfcfeb2b1e28d0abafbebc87",
+      "bytes": 2304428,
+      "triangles": 19598,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 14654
+    },
+    {
+      "species": "songbird",
+      "slug": "robin",
+      "title": "Robin 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/robin",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/606ebcb33cce5738022cefd083accbc2f140ff278a50eecfce7c29ac2588b618",
+      "sha256": "1bf51e57bac3cac345cd20030f08b8dd5df72698832f8774b2003d6efd7e731e",
+      "page_sha256": "76a5ce5525cbcc8211c9729ec91a30de4cd0f40ae2e430a2d9eb32212da2d192",
+      "bytes": 2036520,
+      "triangles": 19552,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13206
+    },
+    {
+      "species": "vulture",
+      "slug": "griffon-vulture",
+      "title": "Vulture 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/griffon-vulture",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/36e566f0fffdc0e7ebee104bf375bd91d5b34bf9b85d0553fbf2f94bc9bd3940",
+      "sha256": "689a83fd74c8c584d7f21c91ad7f733ad7dfeaafead13bb0f37ba5cbe8de2f6d",
+      "page_sha256": "4b88d0b38b479b9616d85e6a6b4262f0a927caa7afc9be17be34a2a24c9f16eb",
+      "bytes": 2144696,
+      "triangles": 19596,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "bird",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 16724
+    },
+    {
+      "species": "fish",
+      "slug": "rainbow-trout",
+      "title": "Rainbow Trout 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/rainbow-trout",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/bcd5dde4e227521935ef1cb509ecd6b70a29c0b997cb5f270eaf53985eb6ba77",
+      "sha256": "0754cb4fd906a126fc4a965044fa0222202a0f4157c4578597a6abf825721f3a",
+      "page_sha256": "92fab1102ec2c75feae7cc8894783bee0031512083728a37231d9a6e76da5763",
+      "bytes": 2685176,
+      "triangles": 19912,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "fish",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 15587
+    },
+    {
+      "species": "frog",
+      "slug": "frog",
+      "title": "Frog 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/frog",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/78a722d967b8329f51cebd7ab95737f0fcf09ebcad9e80dcbce5a57085d02480",
+      "sha256": "14496656613f5ffcf6929ca5e6adfa837188e59a1f928daec19f2048bfca00d9",
+      "page_sha256": "f07d263ab1efe21b2fa3a4b79218f1a50bd47766ed91877ccf6d8d3d3c14ee26",
+      "bytes": 1346080,
+      "triangles": 19530,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "green-frog",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "tree-frog",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "amphibian",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13182
+    },
+    {
+      "species": "turtle",
+      "slug": "turtle",
+      "title": "Turtle 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/turtle",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/aa6a38d5ee3796e1415e6df9aacd62e971f9ae1de56c3f7747060129f54b6740",
+      "sha256": "97c6afc5fafcce9530167f1070948a154b770cec49efc7046a352126cd42e421",
+      "page_sha256": "8374cdd385089a71434098f1323736845d764f629cb4b05a7c6e02b197876fc2",
+      "bytes": 2422996,
+      "triangles": 18440,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "pond-turtle",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "box-turtle",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "reptile",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13657
+    },
+    {
+      "species": "crocodile",
+      "slug": "crocodile",
+      "title": "Crocodile 3D Model – Free GLB Download (CC0) | Mint",
+      "source_page": "https://mint.gg/free-3d-models/crocodile",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/09ec3547e0b7238b99c9486689551d9f2c659ce1a61560dee8b9777161824635",
+      "sha256": "afc3a4479606ea308f99cb89a6f6fcabc4f35e97de5145abe55a953c38dfc5dc",
+      "page_sha256": "6137e207ae80a8d75f693dce91a81af447e677bc9e564bdd32ad4b564edc780a",
+      "bytes": 3141032,
+      "triangles": 19434,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "nile-crocodile",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "reptile",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 14576
+    },
+    {
+      "species": "dragon",
+      "slug": "green-dragon",
+      "title": "Green Dragon 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/green-dragon",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/5eb4f55e2190d477e4a581c69bda7687ae40ba6cb2ddea5b094cb803e8ffaff6",
+      "sha256": "3170ca936bbe8913abaef89f1b175629de2270bf9c660a1155bed78fe1ecf5d5",
+      "page_sha256": "93127aad62aafd6d0549410a36b3be0c888c19177cd616f47414638020647947",
+      "bytes": 1758688,
+      "triangles": 19272,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [
+        [
+          "dragon",
+          "missing exact canonical + explicit CC0 table and section + unique public owned-artifact"
+        ],
+        [
+          "red-dragon",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "winged fantasy",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 17394
+    },
+    {
+      "species": "griffin",
+      "status": "NOT_ACQUIRED",
+      "attempts": [
+        [
+          "griffin",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "gryphon",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "winged fantasy hybrid"
+    },
+    {
+      "species": "direwolf",
+      "slug": "dire-wolf",
+      "title": "Dire Wolf 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/dire-wolf",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/fb37f4b249d334c7f904dd6cc040e6f5d9ba227760be275bafafe8a4ca630f73",
+      "sha256": "cdebae7d276e45ed9e10ed29b217d19e4d515d7e942f7c26f32419e0509f8a82",
+      "page_sha256": "378443afd3a3d5568fb035e61c0c13ade669421049b26c223bfcfc300d09a288",
+      "bytes": 2360544,
+      "triangles": 19462,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "previous_attempts": [],
+      "family": "canine",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13362
+    },
+    {
+      "species": "giant spider",
+      "slug": "wolf-spider",
+      "title": "Wolf Spider 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/wolf-spider",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/3c3250032d3a28bffc01251e6caa8158a22ca33d31f64943421bcba46d623dac",
+      "sha256": "6565bbd3f7b9f75f5985eefe9ef426d4e17ccb9451cdc58b0eafa61cb9f74499",
+      "page_sha256": "845a6d86345bcd5001adf6fb7ebd2694912c33691e73562c6ff653e77aa9bbbf",
+      "bytes": 2936860,
+      "triangles": 18614,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "BASE_MESH_ONLY_NOT_EXACT_REQUESTED_CREATURE",
+      "previous_attempts": [],
+      "family": "arachnid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 12991
+    },
+    {
+      "species": "magical stag",
+      "slug": "white-tailed-deer-buck",
+      "title": "White-Tailed Deer Buck 3D Model: Free GLB/FBX/OBJ/STL/USDZ | Mint",
+      "source_page": "https://mint.gg/free-3d-models/white-tailed-deer-buck",
+      "artifact_url": "https://cdn.mint.gg/owned-artifacts/6df8e8e9972f2135ac60a65c1e23a3f5187e3f3cb7b230fe25e028e12de66aef",
+      "sha256": "3e74a1cefcafcd00cfd7b157515e3115a69a88b992e375b41855c135c4181dd1",
+      "page_sha256": "95ed51ed7b98eda52eae318fcc82003f98360b25434db83a56a76a6413d7fab7",
+      "bytes": 2092024,
+      "triangles": 19650,
+      "textures": 3,
+      "meshes": 1,
+      "asset_metadata": {
+        "generator": "pygltflib@v1.16.5",
+        "version": "2.0"
+      },
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "status": "BASE_MESH_ONLY_NOT_EXACT_REQUESTED_CREATURE",
+      "previous_attempts": [],
+      "family": "hoofed livestock/cervid",
+      "images": [
+        {
+          "name": "diffuse",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "orm",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        },
+        {
+          "name": "normal",
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGB"
+        }
+      ],
+      "primitives": 1,
+      "source_vertex_count": 13151
+    },
+    {
+      "species": "wyvern",
+      "status": "NOT_ACQUIRED",
+      "attempts": [
+        [
+          "wyvern",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "winged fantasy biped"
+    },
+    {
+      "species": "elemental beast",
+      "status": "NOT_ACQUIRED",
+      "attempts": [
+        [
+          "elemental-beast",
+          "HTTP Error 404: Not Found"
+        ],
+        [
+          "fire-elemental",
+          "HTTP Error 404: Not Found"
+        ]
+      ],
+      "family": "custom fantasy"
+    }
+  ]
+}
