@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "status": "owner_art_direction_approved_staged_not_release",
+  "status": "owner_art_direction_approved_integrated_debug_preview_not_release",
   "project": "Slavs109/Hollowmere",
   "branch": "animal-overhaul-review",
-  "commit": "d5a28668f95ee9b953da12082c55685a723c7637",
+  "commit": "a341baa118a2ab81037fbd632479f55b7f0fa0f2",
   "base_main": "6b89af7064909333a995516fc1ecbaaecd9a1c47",
   "approval": "2026-12-28 owner explicitly approved revised natural textured fantasy animal direction; final rig integration and device gates still required",
   "canonical_immutable_source": [
     {
       "path": "main.gd",
-      "git_blob": "af45a8acf46c2b46402e3a9040e5fbc8828e045f",
-      "sha256": "28a98fe0ab4b7b767fd8b352436525bc275c2fc0936353c7487ca161bb8a133d",
-      "bytes": 146196,
-      "ownership": "Slavs109 project original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/d5a28668f95ee9b953da12082c55685a723c7637/main.gd"
+      "git_blob": "69bb3e7435e780a0f18ee53c237b15e4a1e6d0ba",
+      "sha256": "9e8ae76b5c1b8341d8097de6a8d92a5e9637d9f8a25c8a41abc17815d3901536",
+      "bytes": 149503,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/main.gd"
     },
     {
       "path": "docs/ANIMAL_MOTION_PREVIEW.md",
@@ -97,11 +97,11 @@
     },
     {
       "path": "studio/run_wildlife_preview_tests.sh",
-      "git_blob": "0cba2ff7dceff4022091d2afca3469187df85394",
-      "sha256": "e53084e6eb1c3f961bf269c8e3124a99229a4b04435f20b403b46a14093b7da4",
-      "bytes": 1354,
-      "ownership": "Slavs109 project original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/d5a28668f95ee9b953da12082c55685a723c7637/studio/run_wildlife_preview_tests.sh"
+      "git_blob": "b40691a7674d34263c087c27021083a858503ca5",
+      "sha256": "6e68633350fec3ce7d589ea31f152f5a7e21cbcfe958a5c2a0a2aa14f7566069",
+      "bytes": 2038,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/studio/run_wildlife_preview_tests.sh"
     },
     {
       "path": "studio/wildlife_preview_test.gd",
@@ -145,11 +145,11 @@
     },
     {
       "path": "art/animal_rig_adapter.gd",
-      "git_blob": "b81d25fe6f987b2e408c067628e59a6206c24adb",
-      "sha256": "406c00c6c7686f78cab38f3104e89df99dbcd2008f8a1c5c56143f266fc03082",
-      "bytes": 14018,
-      "ownership": "Slavs109 project original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/fe1a4877ca10d5f15a4418b10c06ca67f96016dc/art/animal_rig_adapter.gd"
+      "git_blob": "2d92cfdfd3b8ff818555143d45a32874026c6f3d",
+      "sha256": "0ee612e828cdd982f2a36f2fdf9a154888727b7eb1ea52a89b869e302f38ea20",
+      "bytes": 17532,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/art/animal_rig_adapter.gd"
     },
     {
       "path": "art/animal_motion.gd",
@@ -169,19 +169,19 @@
     },
     {
       "path": "wildlife/brain.gd",
-      "git_blob": "a1c9efd26786cc03fd96fe26e9cabdd70ae1a1fa",
-      "sha256": "5527c169b3c88f870a49fb7b217a5b93a5b5db4971c3051b8d09007a229eaaeb",
-      "bytes": 15415,
-      "ownership": "Slavs109 project original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/d5a28668f95ee9b953da12082c55685a723c7637/wildlife/brain.gd"
+      "git_blob": "d758497085b92fcda264a2aa6554bd1e37a07823",
+      "sha256": "5730fd6651b9a81b53cde85e482511ed9c5ea8ea2cfae65636a17ade87d9c533",
+      "bytes": 15526,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/wildlife/brain.gd"
     },
     {
       "path": "wildlife/runtime.gd",
-      "git_blob": "035493064526adfed8ba1e815e5c48f615e7b2ef",
-      "sha256": "3db2aafc3503419e0cc86198b3040c1d6edb6d569a57dd87d8b14461915749d9",
-      "bytes": 29811,
-      "ownership": "Slavs109 project original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/d5a28668f95ee9b953da12082c55685a723c7637/wildlife/runtime.gd"
+      "git_blob": "5c1c13533707f64c4be0df49dade43e4a5463147",
+      "sha256": "a7c4e2a4c7c76e0174665e57165e547f12c53459b478d3ee65575d2104490257",
+      "bytes": 33721,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/wildlife/runtime.gd"
     },
     {
       "path": "wildlife/environment_fx.gd",
@@ -310,6 +310,230 @@
       "bytes": 8109,
       "ownership": "Slavs109 project original or project-scoped documentation",
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/d5a28668f95ee9b953da12082c55685a723c7637/docs/INDEPENDENT_WILDLIFE_REVIEW.md"
+    },
+    {
+      "path": "wildlife/asset_route.gd",
+      "git_blob": "648ff8012c7cfece1e9f495df3663da277f09a67",
+      "sha256": "6637697383a7c4ce5541d5cb54e530e121592a4aa76d07fde22b0abcc9c7058c",
+      "bytes": 13133,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/wildlife/asset_route.gd"
+    },
+    {
+      "path": "art/fox_floor_profile.json",
+      "git_blob": "aeebb38a801f09ed25da44f8622da6b8956c1e8d",
+      "sha256": "3ab73940e1370d0c390c0118ae972aec957ab355a00f8dd311b67547a454f631",
+      "bytes": 7711,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/art/fox_floor_profile.json"
+    },
+    {
+      "path": "art/fox_mobile_v2_floor.json",
+      "git_blob": "10c86ccd343f7fbd20d28a40cdc93348c40d7aba",
+      "sha256": "3b875a7dc21e8532235888ed6729734f6d49bd451d0e6bac4ef5359af2f572ce",
+      "bytes": 7717,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/art/fox_mobile_v2_floor.json"
+    },
+    {
+      "path": "studio/check_asset_provenance.py",
+      "git_blob": "78f52e09784e65c04a1f6dcb121ccf7503ffb55a",
+      "sha256": "012a6700af553a08cb1414b0e48a89a2ac6b45bda198da55c642ad0a9af79dec",
+      "bytes": 3126,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/studio/check_asset_provenance.py"
+    },
+    {
+      "path": "studio/animal_revised_capture.gd",
+      "git_blob": "52e36c67310194fd9590d92a696cbef87273d90a",
+      "sha256": "ae749deb0401dc011e026ca1d28db1b2a066eed743dc1f4c8b9de05102f18094",
+      "bytes": 3908,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/studio/animal_revised_capture.gd"
+    },
+    {
+      "path": "docs/asset-provenance.json",
+      "git_blob": "ff6e770c345e58f5c9c9b4ef48eb80d2e82667f7",
+      "sha256": "7cecf1713db96d0ddca04bb27f30b937b86c900d7dc486ab15d3f38e735c9f74",
+      "bytes": 112288,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/docs/asset-provenance.json"
+    },
+    {
+      "path": "docs/ANIMAL_REVISED_ASSET_RECEIPT.json",
+      "git_blob": "1c317d3d2dbd9f60add1f840487621ea3e2291a1",
+      "sha256": "c605d28e4f4768e7ac5f5dc28c6f27283f6ef82555b8651724320eea1051ef7d",
+      "bytes": 6366,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/docs/ANIMAL_REVISED_ASSET_RECEIPT.json"
+    },
+    {
+      "path": "docs/ANIMAL_REVISED_INTEGRATION.md",
+      "git_blob": "e17118368a5d239c2b0574bf74485f05a0eb8824",
+      "sha256": "a38d6e50a73fb6b0cb589a0886ae37c560338b92ae852536041445dbac6c7b81",
+      "bytes": 11746,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/docs/ANIMAL_REVISED_INTEGRATION.md"
+    },
+    {
+      "path": "export_presets.cfg",
+      "git_blob": "345c8bd2a42cfb93a21653bf07b135eb1b05d9c3",
+      "sha256": "0fa52043fbf0543819416e75b698e5b07c2d5664ddded7f7b75530546910ade4",
+      "bytes": 772,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/export_presets.cfg"
+    },
+    {
+      "path": "studio/wildlife_revised_scene_test.gd",
+      "git_blob": "4c504472a3e13bd8068630de744ccf927cc13f38",
+      "sha256": "8208fff4ee7d844ef84b9660a2b6cd122741b7e4d510945b0c14bd44cba928ce",
+      "bytes": 14619,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/studio/wildlife_revised_scene_test.gd"
+    },
+    {
+      "path": "studio/wildlife_revised_seed_layout_test.gd",
+      "git_blob": "edf49c394657d3bda1794eeb6462f4b47fffd9ca",
+      "sha256": "e1a83a43194996da0fc00f091f592c547fac2362a725f5701a467e42eb43ddc7",
+      "bytes": 1325,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/studio/wildlife_revised_seed_layout_test.gd"
+    },
+    {
+      "path": "assets/animal_revised/fox_anatomy.glb",
+      "git_blob": "f3f81f1c038668273563eec6db8c2bd942518627",
+      "sha256": "5d0614d71a1ebf768a5bb018f12b057bc0c227cb1ed56549441b6869c8ffd04d",
+      "bytes": 4839616,
+      "ownership": "Mint CC0 source, studio derivative",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/fox_anatomy.glb"
+    },
+    {
+      "path": "assets/animal_revised/MINT_CC0_NOTICE.txt",
+      "git_blob": "44a1d6ff00553de28046f2ca1cf34447f0c07690",
+      "sha256": "be79b807d572af1c8ee5bcdb0c61381b93273f254ed651d0db07cbfbde60404f",
+      "bytes": 1081,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/MINT_CC0_NOTICE.txt"
+    },
+    {
+      "path": "assets/animal_revised/hen_v5.glb",
+      "git_blob": "b130a356a1a477ad3ae46b8dc60212550b4c6210",
+      "sha256": "5c03ca4198628d5a86d676f99d81166428b6a2f9a3c7ee7e0faa1939188548e7",
+      "bytes": 1776152,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5.glb"
+    },
+    {
+      "path": "assets/animal_revised/sheep_v4_mobile.glb",
+      "git_blob": "d22939989af501a7c4159eeb0d06950df5f06f3d",
+      "sha256": "28c7c7e962a268d990ddd1fd19fe21361146bdd9138b2fb6af155add21cd50e9",
+      "bytes": 964096,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/sheep_v4_mobile.glb"
+    },
+    {
+      "path": "assets/animal_revised/sheep_v4.glb",
+      "git_blob": "63d1a56fe15301aabda595a76e3f06d68ad0a7f3",
+      "sha256": "dddf186901337a1ad197cdf4b9bcd7558862887b9cd7d055b94807b067a22027",
+      "bytes": 2203724,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/sheep_v4.glb"
+    },
+    {
+      "path": "assets/animal_revised/fox_anatomy.glb.import",
+      "git_blob": "28812bfb685ce1e0ad531682477884b5a80bf70a",
+      "sha256": "48438c7e2eb145004c417fae1574ad515c268dca0b844f24080a3c09f8e40a58",
+      "bytes": 1223,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/fox_anatomy.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/hen_v5_mobile.glb",
+      "git_blob": "70d7a0c4945cbb44ae60ba8fcf3013ace9acd54a",
+      "sha256": "17c854c915a5e023e1b043efaa9170961ee6d7e265446f6b493684734bee6707",
+      "bytes": 789700,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5_mobile.glb"
+    },
+    {
+      "path": "assets/animal_revised/hen_v5_normal.glb.import",
+      "git_blob": "5e230d5a1811ef8134c3d0485fc447831db3d543",
+      "sha256": "142a0a2d83a773ecbc5752c01c70861d7e80b95b239c2bda52b73707b427f3a9",
+      "bytes": 1229,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5_normal.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/sheep_v4_normal.glb.import",
+      "git_blob": "60ec8f34923fc2ea7a019e4f9cc717b773549256",
+      "sha256": "7b4d7bd69062ead492dd763a6bac3b95ba932a95ba682809cd159cae1dd4bd58",
+      "bytes": 1235,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/sheep_v4_normal.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/fox_normal.glb",
+      "git_blob": "3db737c63285f2527231c45ab19c5d2fe11b22ea",
+      "sha256": "373778450d61747611172b8d69af9b7e769bdb9bbb23207e700b155a3b7eb071",
+      "bytes": 1051500,
+      "ownership": "Mint CC0 source, studio derivative",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/fox_normal.glb"
+    },
+    {
+      "path": "assets/animal_revised/hen_v5_mobile.glb.import",
+      "git_blob": "be7ec943244d7bad83713a4c63e5ba32bed4f8f8",
+      "sha256": "51e05ba8cf7aee2427d9cbe286f52ae32911ea27ebb8fcc52da0a8543877e1d7",
+      "bytes": 1229,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5_mobile.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/fox_normal.glb.import",
+      "git_blob": "a9d6beef7f5c25f1d290b714a9e5b7227f549e7c",
+      "sha256": "fb76fae06a4496925ae700e222d739ec3608c4ce75c5c86dc8d3e4f481975b0a",
+      "bytes": 1220,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/fox_normal.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/sheep_v4_normal.glb",
+      "git_blob": "1f66f55da52906931caf8eedfd6b2d1d67dc1414",
+      "sha256": "aebb623806b21c1da2c5a19ad27faf6550a18e56ee12df08376aac3811bc8c59",
+      "bytes": 773080,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/sheep_v4_normal.glb"
+    },
+    {
+      "path": "assets/animal_revised/sheep_v4.glb.import",
+      "git_blob": "d80327269b7e2d7db40c6a6b0c3aba9ae6ace09f",
+      "sha256": "4f9284a774a3c1fa49f99c686a4df7f022b52843b582b554c47078f1def95dd7",
+      "bytes": 1214,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/sheep_v4.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/sheep_v4_mobile.glb.import",
+      "git_blob": "b42cc184243e02a516c5b5c35e4e2ab6892307ab",
+      "sha256": "c1b6a26580250143c379f7fd33318a6ba94adefb2b58e672e1ce055b4b344f2f",
+      "bytes": 1235,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/sheep_v4_mobile.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/hen_v5.glb.import",
+      "git_blob": "0b099c7d36075a9595600f077fdf7b0bbc19f4cd",
+      "sha256": "afc6f62465eacd75b18e82371a43b1c4abb477dcf65b254371ce1c914899ed0f",
+      "bytes": 1208,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/hen_v5_normal.glb",
+      "git_blob": "1b35aa457d238d054b6b629f25575a75fd14038e",
+      "sha256": "4fab460e3490e3ca65890f316acbdb87e93804925cd3c4770ca23af0045a3911",
+      "bytes": 696200,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5_normal.glb"
     }
   ],
   "upstream_motion": {
@@ -352,12 +576,29 @@
     "companion_needs_checks": 16,
     "preview_and_default_campaigns": "35/35, no stalls/falls/unreachable, save roundtrip, escort+Watch",
     "audio_actual_real_time_retry": "passed",
-    "default_480_frame_fingerprint": "byte-identical to RC10"
+    "default_480_frame_fingerprint": "byte-identical to RC10",
+    "revised_game_scene_checks": 72,
+    "fox_high_normal_inspection_checks": 6,
+    "seeded_layout_pairs": 7,
+    "revised_game_campaign": "35/35, 0 falls/stalls/unreachable, player save roundtrip, escort and Watch",
+    "source_asset_records": 112,
+    "desktop_matched_primitive_delta_percent": {
+      "square": -2.07,
+      "sheep": -5.07,
+      "chicken": -0.89,
+      "fox": -0.52
+    },
+    "active_revised_species": [
+      "sheep",
+      "chicken (hen)",
+      "fox"
+    ],
+    "original_dog_preserved": true
   },
   "parity": {
     "codex": "Read pinned Hollowmere docs, stage candidates only, run studio/run_wildlife_preview_tests.sh (Godot 4.8), same source and license audit.",
     "claude_code": "Identical pinned Hollowmere docs, same source, tests, approval gate and local free tooling. Do not auto-promote art. No third-party provider, runtime plugin or paid service activated."
   },
-  "storage": "Canonical exact original code is in the isolated project branch. Revised direction approved, actual candidate asset binaries and editable authoring sources will be staged/registered after exact rig and gameplay integration; no final production art, Android, or release promotion.",
-  "previous_source_commit": "fe1a4877ca10d5f15a4418b10c06ca67f96016dc"
+  "storage": "Actual revised game GLBs canonical at immutable review commit (eight high/middle/normal assets). Editable original sheep/hen packed Blender sources and build scripts are staged in this studio branch commit 572b03f95d3ed382c680bbd64654e67f6887b306. Owner approved revised direction. Current route is debug-only and distinct preview saved data; native device/production signer and full roster remain outstanding.",
+  "previous_source_commit": "d5a28668f95ee9b953da12082c55685a723c7637"
 }
