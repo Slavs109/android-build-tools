@@ -1,0 +1,244 @@
+{
+  "project": "Fablestead",
+  "repository": "Slavs109/little-blacksmith",
+  "branch": "fablestead-prototype",
+  "commit": "06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42",
+  "scope": "First 16-villager prototype; full approved concept and 2,000-resident goal not implemented",
+  "verification": "5851 simulation and 34 native UI checks on exact compiled signed APK, 74 private original source asset checks, 49 actual GL checks; 34 public geometry fallback checks. Native Android install remains pending.",
+  "license": "Original studio code for project reuse; Lato and Lora SIL OFL copied as license-included project fonts. Private draft owner art and source references withheld pending redistribution terms; no private asset content copied.",
+  "apk_sha256": "6767ea0d94f8a6c35b96bf5e7b44b0818dd2870b930c0a28df046d0066d53018",
+  "sources": [
+    {
+      "path": ".gitignore",
+      "size": 158,
+      "sha256": "3c5904b78b9e58d2a55afda4bee38643aa6293d8b8eb44b12b090ce963fbaaf2",
+      "git_sha": "d12478cad4d436f8a224bc062b989b93dd91b7fc",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/.gitignore"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 1229,
+      "sha256": "4fc4a4c53c1285a00f0684ecf8bf0685d820492ca8fe90b9f17b87ed97426501",
+      "git_sha": "0e1013d52655a0df658ed5e87affb58b122c2c4b",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/AGENTS.md"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 665,
+      "sha256": "bbcce02fb3b4d66bfb1dde708c67c6b167542df2becfb6a7eee92af809a2dae9",
+      "git_sha": "8e593635a0b638b9a42609895e50372f5f591974",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/CHANGELOG.md"
+    },
+    {
+      "path": "CLAUDE.md",
+      "size": 184,
+      "sha256": "a9395afcd0ceb1c6c2de7e957ae9febc0fa0ab51fcd7870dbe9dd5e19a83785e",
+      "git_sha": "7b342dbd1c37fd2ff1c3334158d80723e07b9f29",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/CLAUDE.md"
+    },
+    {
+      "path": "GAME_DESIGN.md",
+      "size": 1757,
+      "sha256": "b907ddff4171f42688af0f4f6d41bf2d1b1c35fd28f6a685a803787ac9e8ed66",
+      "git_sha": "55810480b2bae8f8b9dfa53af04bb5425987a7ba",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/GAME_DESIGN.md"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "size": 1502,
+      "sha256": "a08475697e6353988b51f607a675b5993b0563d3f3629660e98de7df6c2d24b8",
+      "git_sha": "4268a19b3641a4e6a7d5ba4ca3222f637891898e",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/PROJECT_STATE.md"
+    },
+    {
+      "path": "README.md",
+      "size": 1312,
+      "sha256": "2c0339673c534e011b23bcee214136a621f239e9ecdecfdbb35f92a64f301cc4",
+      "git_sha": "27b55aa3300759f30ac027e2ab21612ae2eca145",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/README.md"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "size": 3429,
+      "sha256": "078e106edcd6e0e8b4b55746989e93392e339d9d3c01cedf2df52c07148f62de",
+      "git_sha": "bda1e8a665fbeccaf62646495abd5ff8083791c6",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/TEST_REPORT.md"
+    },
+    {
+      "path": "assets/fonts/Lato-OFL.txt",
+      "size": 4407,
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+      "git_sha": "98383e3d835a5c5aea988a74b569193a30dcbcec",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/Lato-OFL.txt"
+    },
+    {
+      "path": "assets/fonts/Lato-Regular.ttf",
+      "size": 75152,
+      "sha256": "e82542aed8293f49fc83c4aaea566b1f6b4fc7a9ab5da11e6fb9bc0973b5324b",
+      "git_sha": "bb2e8875a993f9c7d9e45d0eeffa839550cc6287",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/Lato-Regular.ttf"
+    },
+    {
+      "path": "assets/fonts/Lato-Regular.ttf.import",
+      "size": 774,
+      "sha256": "f99cc4d03accb85d4238ae02b9a5f65331da8e1338a95e934f4201fb7243a173",
+      "git_sha": "fe5a43d5497092f81d53f630b4cd261b113d039c",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/Lato-Regular.ttf.import"
+    },
+    {
+      "path": "assets/fonts/Lora-Bold.ttf",
+      "size": 133828,
+      "sha256": "7d74015e950c2fb66519c7295b8155621d22200ae2ca2a4c6b43ce3c490cac87",
+      "git_sha": "edae21eb689cda1c1a7b7b1a69277b3c01112a4c",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/Lora-Bold.ttf"
+    },
+    {
+      "path": "assets/fonts/Lora-Bold.ttf.import",
+      "size": 765,
+      "sha256": "ce2acbcc2cfd73fb7705b0ce85fc1fd6d9e37d0b88838ecf2e3030ee0708f3e2",
+      "git_sha": "417bfb084491c9a7f38a142ec1b99b543fd278a8",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/Lora-Bold.ttf.import"
+    },
+    {
+      "path": "assets/fonts/Lora-OFL.txt",
+      "size": 4423,
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "git_sha": "d0ce7fe062e60eaa92c4af3ee1bebe81c5141b4e",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/Lora-OFL.txt"
+    },
+    {
+      "path": "assets/fonts/README.md",
+      "size": 260,
+      "sha256": "76948cf1fa966f1f100216aedf0f732d6e6f4908e05324d36cc707e11653bf3a",
+      "git_sha": "f8a59fc09bd4ec32d0fa9bf5893bd5efbc9bbccf",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/fonts/README.md"
+    },
+    {
+      "path": "assets/studio/README.md",
+      "size": 276,
+      "sha256": "cca7646f92b511d23c14c592ef2998654bc044c80ebcbea1012c380f3f34bf08",
+      "git_sha": "c3d7ad33e554d00c0d21f77b4d7001f75580470b",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/assets/studio/README.md"
+    },
+    {
+      "path": "docs/ART_PROVENANCE_PUBLIC.md",
+      "size": 764,
+      "sha256": "d04d1cc8b77da004c19a40458eadb0cb2f697d03b871644372421fe3e7e90bd3",
+      "git_sha": "9a2cddff369d0c03accfae8d0d2f241a7f76f172",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/docs/ART_PROVENANCE_PUBLIC.md"
+    },
+    {
+      "path": "docs/REFERENCE_REVIEW.md",
+      "size": 1696,
+      "sha256": "c419a8823f328dbeddc161444457f16fec760c9ba5bab8570e33c960bfe685c9",
+      "git_sha": "71295ed5419910f25e7cefaae89e782e5657cffc",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/docs/REFERENCE_REVIEW.md"
+    },
+    {
+      "path": "export_presets.cfg",
+      "size": 613,
+      "sha256": "9376d0a86035d2a7a4887d7dfe22b2462aedb8d16ba05b481cbe94f426960d2d",
+      "git_sha": "1fafb6e8813b7968ca329203e36557d942580650",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/export_presets.cfg"
+    },
+    {
+      "path": "icon.svg",
+      "size": 902,
+      "sha256": "c3ced91562fb53127a338019f37c5e00638c4f4f8e005d131f79557395ed2a92",
+      "git_sha": "29d137aa87c0503a343dfd1711f6f0806af8ca8c",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/icon.svg"
+    },
+    {
+      "path": "icon.svg.import",
+      "size": 1118,
+      "sha256": "97020675dd59c90e4e9588e878bcf78b2b62fb22423ca32aababe1b53c1b6f23",
+      "git_sha": "80bf82d44400703ff62f38f9e92f07265d6199d3",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/icon.svg.import"
+    },
+    {
+      "path": "main.gd",
+      "size": 32872,
+      "sha256": "34028b32aff8fb75f3d599e6e93a99007cb5739abfb2cb95fabbc385e2565c94",
+      "git_sha": "a0b64aeeb5cafdb1f0de3674ea40d67c71a8e013",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/main.gd"
+    },
+    {
+      "path": "main.gd.uid",
+      "size": 19,
+      "sha256": "4ac6571ed15abc7a94d4acd24bc26df0a2562a7ecf8e74985eca38cbd3081a01",
+      "git_sha": "fb6326c6e35cdd77e7ec2acd8f538f03c1e2aeb5",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/main.gd.uid"
+    },
+    {
+      "path": "main.tscn",
+      "size": 269,
+      "sha256": "6101c5efb44486637d1b7fcd8464e725518fa3b346fdcc7e0dd6eb45805d6d91",
+      "git_sha": "8265d29040ad1b6d1636a7a6e39f74252821b50b",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/main.tscn"
+    },
+    {
+      "path": "project.godot",
+      "size": 721,
+      "sha256": "fc2f8b741440420053aa9183458b14fdeb6f79b655b22fbec5645951c3f989dc",
+      "git_sha": "7c6fd9c9e8935db16805a5ac677ccada699743ea",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/project.godot"
+    },
+    {
+      "path": "sim/village_sim.gd",
+      "size": 19029,
+      "sha256": "17a5c124b204880ab6c85010bad72f2510ae2426531e53e5c2e35f8778905a0b",
+      "git_sha": "deed9b38bb33c6306e6eb2d5399613cf9701f1b5",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/sim/village_sim.gd"
+    },
+    {
+      "path": "sim/village_sim.gd.uid",
+      "size": 20,
+      "sha256": "a031b853c8b3c73426acf2bcf72cd26ec387468535e2d8fa5dbc3a357c45604d",
+      "git_sha": "84c720f7da33de43158d6fa58ef0692332255668",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/sim/village_sim.gd.uid"
+    },
+    {
+      "path": "tests/sim_test.gd",
+      "size": 5488,
+      "sha256": "cc002469fe260147bc521c70a09a984e2b527362fce058c5633184ff12d4e81c",
+      "git_sha": "0e0f00a7bd05d6a565d36fde0da141e246cf60ad",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/tests/sim_test.gd"
+    },
+    {
+      "path": "tests/sim_test.gd.uid",
+      "size": 20,
+      "sha256": "9bb1e4bd54eccab0e1983333071f461a52af1407406138aaa83eea50c3cbee63",
+      "git_sha": "b8490e97437c4172a90b215ed8d198ff0dd59bbd",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/tests/sim_test.gd.uid"
+    },
+    {
+      "path": "tests/ui_scene_test.gd",
+      "size": 8426,
+      "sha256": "93df05c3d8acb9177213a3cb0c163853ed8e877dece29fc3f71c9c1736d32ce1",
+      "git_sha": "ba0892e50233a3e98bb508585eaf7cdcff9cc2a5",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/tests/ui_scene_test.gd"
+    },
+    {
+      "path": "tests/ui_scene_test.gd.uid",
+      "size": 20,
+      "sha256": "eb2feb27b935783cdfacc0e4c927bfc9cb2c0177be5bcb3e56551fa260d4265a",
+      "git_sha": "84612d1ede96095b4fe684254304811f5a248261",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/tests/ui_scene_test.gd.uid"
+    },
+    {
+      "path": "ui/village_view.gd",
+      "size": 11547,
+      "sha256": "65b28d42d3a11cbdac3ab1f2d7f997688cb792abb80084f75343fae3a3ff0e8b",
+      "git_sha": "bc4303334402f819569049724f038a650fc45dfb",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/ui/village_view.gd"
+    },
+    {
+      "path": "ui/village_view.gd.uid",
+      "size": 19,
+      "sha256": "88ff8787a8ab69ad74a570052ba821a5b6b02dd29e9bb8a9b1edf31473f06d0a",
+      "git_sha": "3880d6910f6302bf3c69159ca374dee8bfe152b0",
+      "source": "https://github.com/Slavs109/little-blacksmith/blob/06c6f26ec2e2c6701ee86ab7ae1d812b4ddf3c42/fablestead/ui/village_view.gd.uid"
+    }
+  ],
+  "notes": "Exact project source canonical; Claude/Codex use same tests and studio standards. Data core may be evaluated as shared module; not promoted to production without Android measurements."
+}
