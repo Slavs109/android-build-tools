@@ -1,0 +1,228 @@
+{
+  "project": "Slavs109/Hollowmere",
+  "branch": "combat-lab",
+  "commit": "41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10",
+  "canonical": "https://github.com/Slavs109/Hollowmere/tree/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10",
+  "scope": "Four selectable native original knight/Barbarian/Rogue/Mage; all melee versus one skeleton. No spells or campaign.",
+  "verification": "143 source and exact compiled APK gameplay checks, 26,454 source and exact compiled APK rig checks, 4,020 art source; all four actual victories; APK sha256 ed0241ed845e3dcdef92f664e0d308fd8481001cde08d4f2e8745ab38d517bed. Physical Android gates pending.",
+  "source_provenance": "Kay Lousberg CC0 original migrated model blobs already present studio and project; no new third-party assets duplicated here. Exact source and licensing in roster-provenance.json. Original project-scoped code and tests retained under project terms; use same native workflows for Claude and Codex.",
+  "sources": [
+    {
+      "path": "CHANGELOG.md",
+      "size": 1750,
+      "sha256": "e780f47a864717b8cb4f74d31a903812f136bf89bfeb3ddc27c12c31075de9db",
+      "git_sha": "49d628caeaf2f725c6bd641256ae7a946997fe43",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/CHANGELOG.md"
+    },
+    {
+      "path": "GAME_DESIGN.md",
+      "size": 2829,
+      "sha256": "2ebe28674d5dfab3a9dc8bfa8c5b1cc5f07ed26ec1124785e5d896d5122ac66d",
+      "git_sha": "035ab21977e30633581e8102732feb71de8c3f8e",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/GAME_DESIGN.md"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "size": 1258,
+      "sha256": "54390da450547e8ca4a29c627be4d9dd0d6443e787fd4e6861e91b0ac4a6570a",
+      "git_sha": "7e492cef4a45611a58f7acd38beba8e62f9c9a8a",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/PROJECT_STATE.md"
+    },
+    {
+      "path": "README.md",
+      "size": 2051,
+      "sha256": "79b1b39f10ed2cfae841087f765a7a47aae6f36fe0695b71448ec32b800221a6",
+      "git_sha": "c3b73527e03222fe3e2c55671b8a51db8e13d48e",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/README.md"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "size": 3129,
+      "sha256": "cf4c7ad5da9379b12988f18bd7b44c2f8695f5bd95c97d79b9e3d459f593f0c6",
+      "git_sha": "058d54b0c279c2d88e0a96e5a0917110ae2be535",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/TEST_REPORT.md"
+    },
+    {
+      "path": "assets/CREDITS.txt",
+      "size": 823,
+      "sha256": "31ffe1b78df91500e108becac139c01a751aebcc0821cae567d58000d1421aff",
+      "git_sha": "99ff7d9930a4c9ee0323ffb8befd76d8c370b56e",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/CREDITS.txt"
+    },
+    {
+      "path": "assets/characters/Barbarian.glb",
+      "size": 811152,
+      "sha256": "e7a245943a97068a7d35c8ad1e1987a5bf0a6957ae7d30d87eb72ee4b0fb48db",
+      "git_sha": "b828cbd367d223ebf5495d2fe51b0723060ffdbc",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/characters/Barbarian.glb"
+    },
+    {
+      "path": "assets/characters/Barbarian.glb.import",
+      "size": 1212,
+      "sha256": "0e48838ed7b59774724f4e0a4f208d715b5ba213c5fafcbcfd81b46351ed2701",
+      "git_sha": "3c1ee522cff86e75886c6e5d7450905961ceef0c",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/characters/Barbarian.glb.import"
+    },
+    {
+      "path": "assets/characters/Mage.glb",
+      "size": 794904,
+      "sha256": "6c7b5a468985361fc93ef02ad761c7409ddd32b55be8dee2d14c8b9c7a7702ec",
+      "git_sha": "45cea74fcef9c2993653fe062aed6b78e993da8e",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/characters/Mage.glb"
+    },
+    {
+      "path": "assets/characters/Mage.glb.import",
+      "size": 1196,
+      "sha256": "c7ca0ec53a50dae4c6d779fb2d5b3f0e15d28f9335692841bb6238e8aca8d5e4",
+      "git_sha": "11069b6fee5b55db6b019e93c55067257e125e73",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/characters/Mage.glb.import"
+    },
+    {
+      "path": "assets/characters/Rogue.glb",
+      "size": 787792,
+      "sha256": "a3509808cdfffdb78087cf3d2a02b4b3f41464104184772bc9391599d393df4e",
+      "git_sha": "ad649a4a816cb54e394ad434ddf9f5b94cc00c7d",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/characters/Rogue.glb"
+    },
+    {
+      "path": "assets/characters/Rogue.glb.import",
+      "size": 1200,
+      "sha256": "81cf2320361fcceb5986f8db7eb25c4a638bbfc3e553ed29f17defe044ed8e83",
+      "git_sha": "20e49b9cec37b471e18f98dfd1e6e80964a4ebd4",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/assets/characters/Rogue.glb.import"
+    },
+    {
+      "path": "combat_lab.gd",
+      "size": 22366,
+      "sha256": "766deb47da3bdf13d13fcb6330ac0957d8ae2f13e3fe673b9ac58c8e20e91ff9",
+      "git_sha": "de5fa26535255d0ce65b2e38a4460e229640be6b",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/combat_lab.gd"
+    },
+    {
+      "path": "export_presets.cfg",
+      "size": 638,
+      "sha256": "5214c6caa8ce78015998f501057798f01ea19730af8ee5c7f7870576218a1aa3",
+      "git_sha": "38e66bb8c8f01121d809c047bfe0d3c864eb05a9",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/export_presets.cfg"
+    },
+    {
+      "path": "fighter_roster.gd",
+      "size": 1793,
+      "sha256": "2007b59c3aaadf9617cdc5ebc86e696783b5482a486c9c624688c8cfc5c5013a",
+      "git_sha": "ad2223127525806fd1c8b0ad75f275e47c3584a5",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/fighter_roster.gd"
+    },
+    {
+      "path": "fighter_roster.gd.uid",
+      "size": 19,
+      "sha256": "37c2a5ea34f8ec324926ff02e1bd487bfea218fc8c1465771ecc0977833faad9",
+      "git_sha": "49c68b9f7595ac52837e2e45fb1c16572310d643",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/fighter_roster.gd.uid"
+    },
+    {
+      "path": "lab_hud.gd",
+      "size": 10184,
+      "sha256": "b04cf18f42dd4b2ff6d1cf75934feb078145383d0e6be34b22ebe097b7d2bbdf",
+      "git_sha": "6ae413672ea98f801fb411e2bb993cd3477719d9",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/lab_hud.gd"
+    },
+    {
+      "path": "project.godot",
+      "size": 684,
+      "sha256": "c1109008781f263ba0c8ecf9f261181b3fce3a559675b5236c5f4d0c319d2d0e",
+      "git_sha": "b6cb04dc1e30c92ea06d6879c5cf7a9f1a672176",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/project.godot"
+    },
+    {
+      "path": "roster-manifest.json",
+      "size": 1283,
+      "sha256": "6a7136af450173c298e526d52fea40672821f4ccb45007f6afb2fed91c13d0b7",
+      "git_sha": "d1f35bb348f06e5b18e23a94eb17b28c67c3223f",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/roster-manifest.json"
+    },
+    {
+      "path": "roster-provenance.json",
+      "size": 4770,
+      "sha256": "2c0106808c891abbcd69beec36bd788679eee45fd12de25de891dc8cdc466f8b",
+      "git_sha": "47f5d42969362ce28bf5e44a99609684b2a5dc57",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/roster-provenance.json"
+    },
+    {
+      "path": "tests/capture_duel.gd",
+      "size": 3380,
+      "sha256": "b39865eeda42c1861961fa217e24513d8d651f766814d4c5ed9a1176e7c7ffcd",
+      "git_sha": "f08a620d56e5c84d4b4f7ec00970c830193594bb",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/capture_duel.gd"
+    },
+    {
+      "path": "tests/duel_test.gd",
+      "size": 6043,
+      "sha256": "c5f5e4ca251b7821354c02c2fadac71f102a30184be3bc7e9544ba580ca6e9d1",
+      "git_sha": "b22a1cc5bd6302e81c3efde2b0f4cab73896b172",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/duel_test.gd"
+    },
+    {
+      "path": "tests/fixtures/character_art_baseline.gd.uid",
+      "size": 19,
+      "sha256": "7a56269b67883a64ffe9113fb9b360400804cc744d83e8cb62d1b7708d574324",
+      "git_sha": "b26b5b1c412c113d36025ae8ade9473c1cbc5a22",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/fixtures/character_art_baseline.gd.uid"
+    },
+    {
+      "path": "tests/lab_character_art_test.gd.uid",
+      "size": 20,
+      "sha256": "65f2eb70eccd381a2893fee6a1b0e39f2777c4d881b32995fbddb5cc0e417434",
+      "git_sha": "d31aacb31c66d5ab2630005be6c03dbc7352f0b5",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/lab_character_art_test.gd.uid"
+    },
+    {
+      "path": "tests/refinement_test.gd",
+      "size": 7362,
+      "sha256": "5fb0eba5e90d9976bf210883e729b871868a27da8be4a2c076313d38b235f42e",
+      "git_sha": "2da7ff07ac7a5335c58b35bb405a4a2b3ce2a327",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/refinement_test.gd"
+    },
+    {
+      "path": "tests/roster_capture.gd",
+      "size": 3320,
+      "sha256": "23d8b71a703c2bcf9e9bbc6d560f037c69b98e6ac791dcddb90530d35743f178",
+      "git_sha": "45e96460ffac19d2f8c52a35432c3e1fde4a79fa",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/roster_capture.gd"
+    },
+    {
+      "path": "tests/roster_capture.gd.uid",
+      "size": 20,
+      "sha256": "e8542e0fedc2b036af2d79a5566b12debc8d2248c72b155cdabbfcb78dd34d87",
+      "git_sha": "3ac8fee656ab1d179f433314984102c6639e545b",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/roster_capture.gd.uid"
+    },
+    {
+      "path": "tests/roster_gameplay_test.gd",
+      "size": 6087,
+      "sha256": "0502cf736bf4431dc913649f5e71fe83326f7e8a822f9d71a5bf5c48872d9931",
+      "git_sha": "0bfff32c9152ec770ff1a0e0d1d9daf59156a362",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/roster_gameplay_test.gd"
+    },
+    {
+      "path": "tests/roster_gameplay_test.gd.uid",
+      "size": 20,
+      "sha256": "1c5f22a68ce13433b378bbed91f556b563e1ca8fbb1cf7efd0e819f8bd2902c1",
+      "git_sha": "ae7da0ec834f26e8307d5d32e91dc9c74e1bfcd8",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/roster_gameplay_test.gd.uid"
+    },
+    {
+      "path": "tests/roster_native.gd",
+      "size": 3049,
+      "sha256": "c7f3b8cffc1fb6fa555c0e6ed22adccfedbe842a726dbb654b7788d39e4fd9dd",
+      "git_sha": "6e348e89948b5c303152a4f9e703a334ce2e6f18",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/roster_native.gd"
+    },
+    {
+      "path": "tests/roster_native.gd.uid",
+      "size": 20,
+      "sha256": "3e8fec4df2c801dd943260ffd981790d4ab0a0fa1a972e0807e3725e9b75e1fd",
+      "git_sha": "d1239ceb8c2ac59b664fe259c21e3fc01cf0cfe0",
+      "source": "https://github.com/Slavs109/Hollowmere/blob/41b717000fa5240b1b2a247f1f5c1ce0e8eeaf10/tests/roster_native.gd.uid"
+    }
+  ]
+}

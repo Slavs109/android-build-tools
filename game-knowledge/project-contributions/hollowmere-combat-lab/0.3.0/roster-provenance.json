@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "scope": "Exact existing Hollowmere playable roster assets reused in standalone Combat Lab; no new remote/external assets.",
+  "source_repository": "Slavs109/Hollowmere",
+  "source_commit": "6b89af7064909333a995516fc1ecbaaecd9a1c47",
+  "crosscheck_commit": "ebed87",
+  "source_provenance_blob": "7d5c9041039e064826f88eaf8427d4780926d5a7",
+  "migration_repository": "Slavs109/android-build-tools",
+  "migration_commit": "4c110856f6d0006344f2d86c9f14a1f282702668",
+  "upstream_license": {
+    "repository": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+    "license": "CC0-1.0",
+    "creator": "Kay Lousberg",
+    "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+    "evidence": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/LICENSE.txt"
+  },
+  "records": [
+    {
+      "path": "assets/characters/Barbarian.glb",
+      "bytes": 811152,
+      "git_blob_sha1": "b828cbd367d223ebf5495d2fe51b0723060ffdbc",
+      "migration_source": "game-assets/medieval-demo/characters/Barbarian.glb",
+      "migration_exact": true,
+      "source_status": "derived_pipeline",
+      "license": "CC0-1.0",
+      "source_evidence": "Character processed by the original checked-in Blender pipeline; official source filename and CC0 license confirmed; transformed binary is not byte-identical.",
+      "upstream": [
+        {
+          "name": "KayKit-Character-Pack-Adventures-1.0",
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Barbarian.glb",
+          "sha": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef",
+          "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+          "match": "source_filename_not_byte_identical"
+        }
+      ],
+      "sha256": "e7a245943a97068a7d35c8ad1e1987a5bf0a6957ae7d30d87eb72ee4b0fb48db"
+    },
+    {
+      "path": "assets/characters/Knight.glb",
+      "bytes": 843428,
+      "git_blob_sha1": "1f4922580d502623cadf3952b4fbb78d9236c26f",
+      "migration_source": "game-assets/medieval-demo/characters/Knight.glb",
+      "migration_exact": true,
+      "source_status": "derived_pipeline",
+      "license": "CC0-1.0",
+      "source_evidence": "Character processed by the original checked-in Blender pipeline; official source filename and CC0 license confirmed; transformed binary is not byte-identical.",
+      "upstream": [
+        {
+          "name": "KayKit-Character-Pack-Adventures-1.0",
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+          "sha": "717b56ca2b5ff5392679774725201ba03a3eefab",
+          "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+          "match": "source_filename_not_byte_identical"
+        }
+      ],
+      "sha256": "e964ff0bc2425617e27024aee9955e7df4fe202323ba304f23b439804145be17"
+    },
+    {
+      "path": "assets/characters/Mage.glb",
+      "bytes": 794904,
+      "git_blob_sha1": "45cea74fcef9c2993653fe062aed6b78e993da8e",
+      "migration_source": "game-assets/medieval-demo/characters/Mage.glb",
+      "migration_exact": true,
+      "source_status": "derived_pipeline",
+      "license": "CC0-1.0",
+      "source_evidence": "Character processed by the original checked-in Blender pipeline; official source filename and CC0 license confirmed; transformed binary is not byte-identical.",
+      "upstream": [
+        {
+          "name": "KayKit-Character-Pack-Adventures-1.0",
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb",
+          "sha": "c89f19f6e707f6e07e4632a08876bd6d0172b082",
+          "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+          "match": "source_filename_not_byte_identical"
+        }
+      ],
+      "sha256": "6c7b5a468985361fc93ef02ad761c7409ddd32b55be8dee2d14c8b9c7a7702ec"
+    },
+    {
+      "path": "assets/characters/Rogue.glb",
+      "bytes": 787792,
+      "git_blob_sha1": "ad649a4a816cb54e394ad434ddf9f5b94cc00c7d",
+      "migration_source": "game-assets/medieval-demo/characters/Rogue.glb",
+      "migration_exact": true,
+      "source_status": "derived_pipeline",
+      "license": "CC0-1.0",
+      "source_evidence": "Character processed by the original checked-in Blender pipeline; official source filename and CC0 license confirmed; transformed binary is not byte-identical.",
+      "upstream": [
+        {
+          "name": "KayKit-Character-Pack-Adventures-1.0",
+          "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Rogue.glb",
+          "sha": "c8827661105eef7b2bfbef3bc676d41a47625733",
+          "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+          "match": "source_filename_not_byte_identical"
+        }
+      ],
+      "sha256": "a3509808cdfffdb78087cf3d2a02b4b3f41464104184772bc9391599d393df4e"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "scope": "Combat Lab avatars; no magic, ranged, stealth or full RPG classes are claimed.",
+  "native_clips": {"idle":"Idle","walk":"Walking_A","run":"Running_A","dodge":"Dodge_Forward","hit":"Hit_A","death":"Death_A","light_attack":"1H_Melee_Attack_Slice_Horizontal","chop":"1H_Melee_Attack_Chop","victory":"Cheer"},
+  "characters": [
+    {"id":"knight","name":"Knight","model":"res://assets/characters/Knight.glb","art_role":"hero","native_weapon":"1H_Sword","native_offhand":"Round_Shield","equip_call":null},
+    {"id":"barbarian","name":"Barbarian","model":"res://assets/characters/Barbarian.glb","art_role":"Barbarian","native_weapon":"1H_Axe","native_offhand":null,"equip_call":null},
+    {"id":"rogue","name":"Rogue","model":"res://assets/characters/Rogue.glb","art_role":"Rogue","native_weapon":null,"attached_weapon":"1H_Sword","attach_bone":"handslot.r","equip_call":"arm:lunger"},
+    {"id":"mage","name":"Mage (sword training)","model":"res://assets/characters/Mage.glb","art_role":"Mage","native_weapon":null,"attached_weapon":"1H_Sword","attach_bone":"handslot.r","equip_call":"arm:lunger"}
+  ],
+  "native_validation": {"bone_count":41,"right_hand_slot_index":30,"skinned_meshes_per_character":6,"clip_samples_each":17,"checks":26454,"failures":0}
+}
