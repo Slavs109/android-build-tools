@@ -1,0 +1,77 @@
+{
+  "project": "Slavs109/Sodoku",
+  "branch": "premium-sudoku",
+  "source_commit": "988dd7e2d1bac6225085460b14520ee48412fa05",
+  "source_tree": "1643b0d29181894e0e242582cb69c0ce0c50dde1",
+  "version": "0.2.0-master",
+  "checks": {
+    "node": 28,
+    "browser": 76,
+    "advanced_bases": 384,
+    "transformed_seeds": 384,
+    "independent_advanced_proofs": 1108,
+    "independent_advanced_sessions": 48,
+    "legacy_seed_pairs": 64
+  },
+  "signed_apk_sha256": "ffdd80007b846e9f848d847dd22d23a8393cdca39b07cf130b7e8febeae5a510",
+  "license": "Original studio-generated code and puzzle corpus, no externally authored puzzles or GPL source reused",
+  "status": "development master, Android runtime and owner approved art pending",
+  "components": [
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/ADVANCED_TECHNIQUES.md",
+      "sha": "2839a701b85375e25dced1970e5616774e950784"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/advanced-corpus-metrics.json",
+      "sha": "ac9ffa5dd7f73b273684ed309796f8aee9a9b4a5"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/app/src/main/assets/advanced-bank.js",
+      "sha": "2886e133db5bbd38185eb628a2f15a36b6e11450"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/app/src/main/assets/app.js",
+      "sha": "9a8a7fa4a9a737021d7a76c05df2d5911bd86946"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/app/src/main/assets/style.css",
+      "sha": "4545ed6f34f5c186b1f4229f0ed6e0f52e49cefe"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/app/src/main/assets/index.html",
+      "sha": "6da1c484e1725671d5625036ebb218d82c02b820"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/app/src/main/assets/engine.js",
+      "sha": "0a39edb5f933c0e37ea0c3bdbc32eebc288ac335"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tests/browser/advanced.cjs",
+      "sha": "f36e5ebfd937b2a258c1fecc75c16763922e654c"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tests/browser/master.cjs",
+      "sha": "0f44bba4c343359aa89ea8519ffdab244c02f02f"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tests/engine.test.cjs",
+      "sha": "f1929077a486fe4ae3d4da90633ff769a5954844"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tools/select-advanced.cjs",
+      "sha": "77d755cd7482bafa11f6759efc1c2c2c36bac2d4"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tests/compatibility.test.cjs",
+      "sha": "adb31695b9a6350cb18d2f03ea27bc657c015413"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tests/legacy-code3-fixtures.json",
+      "sha": "faaa406a79963caa3065af4de0af7067f94a51fd"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.2.0/components/tools/mine-advanced.cjs",
+      "sha": "a5be7356a053ba3c8321c37e69beef23d526a0a4"
+    }
+  ]
+}
