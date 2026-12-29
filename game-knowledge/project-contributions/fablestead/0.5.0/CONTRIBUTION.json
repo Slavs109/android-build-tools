@@ -1,0 +1,53 @@
+{
+  "project": "Fablestead",
+  "version": "0.5.0-prototype",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_commit": "43f542cd49171793b1491450ea0323dfda81ee68",
+  "source_branch": "fablestead-prototype",
+  "standard_commit": "c1edcb25672cb47a956dc6f71576950ceb77ed63",
+  "status": "project-scoped tested original full-screen map, touch-safe contextual UI patterns, not generic drop-in modules",
+  "validation": {
+    "source_checks": 18573,
+    "packaged_checks": 18424,
+    "ordinary_rendered_checks": 200,
+    "fullscreen_rendered_checks": 476,
+    "camera_rendered_checks": 68,
+    "standards_checks": 32,
+    "android_native": "pending"
+  },
+  "notes": "Original native code only, synthetic QA save fixture, no private sprites or credentials. Existing Godot scene and fixtures required. Actual desktop GL/touch dispatch, not Android device usability. Keep owner approvals and production gates.",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/.studio/run-checks.sh",
+      "git_blob_sha": "0e3611b8d39e88bf8eb3453a919639f1bd21da23"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/docs/FULLSCREEN_UI_SPEC.md",
+      "git_blob_sha": "38eac50d3992ff91a1f2f928b6cfd2eaa5f39fef"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/main.gd",
+      "git_blob_sha": "29aa7d738dd5f9d51a3ebca013d68f6315f715b7"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/tests/fixtures/v04-slot.json",
+      "git_blob_sha": "7452586487f3923c5d13565ccdc59a896a51b25f"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/tests/fullscreen_camera_test.gd",
+      "git_blob_sha": "8a650e104e67e8a0d37af896aed32e90662b5319"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/tests/ui_fullscreen_pilot_test.gd",
+      "git_blob_sha": "e545435980b01b9ead475fa205b3069be76425c3"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/tests/v04_upgrade_pilot_test.gd",
+      "git_blob_sha": "24f70c6f0df55f6d99ba30580e653594fc86a154"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.5.0/components/ui/village_view.gd",
+      "git_blob_sha": "3fff3d371b00c7f79e21f0f1bcba936e0b4b12e8"
+    }
+  ]
+}
