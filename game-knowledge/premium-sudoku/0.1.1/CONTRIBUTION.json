@@ -1,0 +1,146 @@
+{
+  "project": "Slavs109/Sodoku",
+  "branch": "premium-sudoku",
+  "commit": "933de869fa347e70a5af5f7c933353315f9eac6d",
+  "tree": "59f682b9a8f0165ef94e5b8cbaa6a7f04ae1eb3e",
+  "version": "0.1.1-master",
+  "status": "pre-approval master revision",
+  "reusable": "0.1.0 engine and original audio/art unchanged; shared prior contribution 68af033047cae79ad32781cc4c63c2301b0e3dc5",
+  "reuse_note": "Project-specific UI code registered as immutable references. Study layout and ARIA improvements reviewed and testable in exact source; avoid divergent central copies. All files registered; no new external assets.",
+  "tests": "13 node + 34 browser assertions, code2 same preview signer, no release claim",
+  "files": [
+    {
+      "path": "premium-sudoku/PROJECT_STATE.md",
+      "sha256": "37dc9b7acd583be695c848a1ddbb8f003aa4b6f6ffc08f336fba8f036f72d252",
+      "blob": "b76819a201fffe0d98da59db256938df6bf83cf7",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/PROJECT_STATE.md",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/TEST_REPORT.md",
+      "sha256": "94a528fd55ef80a4f1d1e90f80522a2eabd007a8e9c8e3af0f71742359504e4b",
+      "blob": "cb56f41a5fc9f1e277d2236f650fbbd9ba284bb3",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/TEST_REPORT.md",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/UX_REVIEW_REPAIR.md",
+      "sha256": "273b1680858adb2ab6aaea43df436f866ef16dd170727b15fe8b161c307a36c6",
+      "blob": "0e244eff1c7167f5954af8075ccc95965159c4f1",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/UX_REVIEW_REPAIR.md",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/app/build.gradle",
+      "sha256": "9e39df55375bca43fd0c46db6ec8b20fde4cc1fa6c66edb11d5d3310c1cf70a8",
+      "blob": "f7517e3b29fdcb33bf31468d45b57e58bc6adacb",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/app/build.gradle",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/app.js",
+      "sha256": "bbeaf036f64eda7f901b0016547e4c796f869c860aab7367827d57278ab242b4",
+      "blob": "bcde6b87dc196d3efdf409c06767e8169ea02541",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/app/src/main/assets/app.js",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/index.html",
+      "sha256": "df7afd0b510479bbcf65ade795321fba5aeb7144fb340d68280864ab5e188d4f",
+      "blob": "1fddb9120bbe4076b2bd8e770a0506af958223f2",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/app/src/main/assets/index.html",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/style.css",
+      "sha256": "cfa40699fcde013872114d99ee803c1d97bfee424107093309437637860a2f10",
+      "blob": "d8eb955e8c6536b5d01cfaef50f1c16e200786e8",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/app/src/main/assets/style.css",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/02-board-portrait.png",
+      "sha256": "b47938d7b57ce59f6d7e5d2772be274faeb61e52df2d66fbe0399f013fba6703",
+      "blob": "cc049215541ad8d6fa0aa9ab33830a5c07984df9",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/02-board-portrait.png",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/03-explained-hint.png",
+      "sha256": "6a9a72470cb35ff69160db0b9913251d2838d71fd95ea9e020dfcd35aebf2043",
+      "blob": "a31e49ecaeb8e5869060b0188c3584f4b5c6081c",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/03-explained-hint.png",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/04-settings-es.png",
+      "sha256": "87b1555a6457f3079e5c6e9ef3fc7ecdea067e275dbb5c396b549928c906d0f7",
+      "blob": "3fd83d36ba8459501453f8db58a0629b673f3b23",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/04-settings-es.png",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/05-landscape-es.png",
+      "sha256": "8da3e682d1c2fd25d4983b0f7a9d22012650d12b958968a95d33f8aef20af03d",
+      "blob": "a9e9a75bb5d164116efaf5c0761ad1ad73c2ac61",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/05-landscape-es.png",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/06-victory-portrait.png",
+      "sha256": "7b9115b98f06b5bb3027126749da6069976244dbc25059a7faaa9d16f8b61c61",
+      "blob": "0302ebe529b66d298a351417397db0e7e19d72a4",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/06-victory-portrait.png",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/apk.sha256",
+      "sha256": "89b273cf51d8e737949aec24e3d6a11e3c64524cd8000e3c417c66a705feb2b3",
+      "blob": "6a535bc23acba479ce3766bfa278442535985eca",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/apk.sha256",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/badging.txt",
+      "sha256": "ba67bc4692b4e5e2d7a096f4a984b8fecbbe4498848f57f81f06006f7860e06d",
+      "blob": "bb1a942b0abb2f7e9abe7682eec0019a18a1128e",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/badging.txt",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/browser-results.json",
+      "sha256": "6ab8852bc412d39350e34dc6d6c1cdbddc84e0366f51ff7ac499306e0ee1a46e",
+      "blob": "b8c319e0b96b0776ff41d51adcdc36ede4d9637e",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/browser-results.json",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/build.log",
+      "sha256": "dac6fb9ef79f8bfc2ea9e3488eba98eaf115af90ffa38fdf7d56db8438edd289",
+      "blob": "951c8a5f15e735a5981986ec540d12e47f864331",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/build.log",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/node-tests.txt",
+      "sha256": "777eb111f6f4831feb6d56fc05d43f4aa241b014b1065b35dfa442d9939c7257",
+      "blob": "fa39e7f1fdd93bd93a65745bc7cdb645e17e8ba3",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/node-tests.txt",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/evidence/zip-integrity.txt",
+      "sha256": "48b923748932903332fe5717104e300ba22f1d064b5e565a473143b7b22f362f",
+      "blob": "81de4d9a0b4468e1f7215916b08a88fd8c3ce10a",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/evidence/zip-integrity.txt",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    },
+    {
+      "path": "premium-sudoku/tests/browser/master.cjs",
+      "sha256": "4cfee8ce4b4704c36f1396f7e2a08f8b9fb9b637078073aa484cb1de777854d3",
+      "blob": "b4430835343b120f0d30cdadfe27a253d569c5ba",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/933de869fa347e70a5af5f7c933353315f9eac6d/premium-sudoku/tests/browser/master.cjs",
+      "verification": "master code2 browser and native compile/preview signing, device testing pending"
+    }
+  ]
+}
