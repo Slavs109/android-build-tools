@@ -114,3 +114,7 @@ Follow [first-build acceleration](docs/first-build-acceleration.md). Bootstrap f
 
 ## Executable asset pipeline and creative tooling
 Follow [executable asset pipeline](docs/executable-asset-pipeline.md) and [creative tooling and artwork CI](docs/creative-tooling-and-art-ci.md). Require versioned asset passports, incremental export/import and render evidence, pinned dependencies, motion stress tests, character recipes, creative tool validation, scene reuse, visual feedback criteria, capability registry and artwork CI. Pilot actual working tools before scaling; preserve approvals and report evidence and blockers. When asked what else, commit actionable new standards without separate approval.
+
+
+## Visual R&D and production economics
+Follow [visual R&D and production economics](docs/visual-rnd-and-production-economics.md): controlled tool pilots, evidence-based sourcing, asset tiers, adaptive animation, contextual behaviors, composition review, cross-game asset contracts, golden scene benchmarking and stopping rules. Prioritize verified reusable deliverables and preserve existing approvals.
