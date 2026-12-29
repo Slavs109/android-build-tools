@@ -1,0 +1,118 @@
+{
+  "project": "Fablestead Rebuild",
+  "version": "0.1.0-rebuild",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_commit": "c87f1737862db7f7a4eb239c0e8c22f0c0a858f7",
+  "source_branch": "fablestead-rebuild",
+  "standard_commit": "c1edcb25672cb47a956dc6f71576950ceb77ed63",
+  "status": "project-scoped native original prototype and authored golden lookdev; owner sample approval pending; not production-certified",
+  "validation": {
+    "source_checks": 981,
+    "packaged_checks": 931,
+    "rendered_checks": 298,
+    "android_native": "pending"
+  },
+  "notes": "Fresh independent simulation/UI and original renders. Villager posed CC0 original studio source provenance documented; other models original. Native Blender authoring scripts included; exact editable model archive retained privately for owner. No copied Supercell content. No mass asset approval or physical Android certification.",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/README.md",
+      "git_blob_sha": "34456f63b1cbaef1771f38631185857c4e9a14dd"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/core_assets.py",
+      "git_blob_sha": "300d314553f1a8c85d3468b82f14afb8e030dcad"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/crop_core.py",
+      "git_blob_sha": "23a7f39dcb7918c125d1c42074c7e08e909775ef"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/farm.py",
+      "git_blob_sha": "f390cfb047bb02ef78b66e23edc62b6f9ccf5a80"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/golden_assets.py",
+      "git_blob_sha": "77aa7530839a89284e1b2bfe8c16ab7447d3beb1"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/resident.py",
+      "git_blob_sha": "6f004af413eac5aa02131242257f5eb20df65235"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/.studio/authoring/shared_golden_assets.py",
+      "git_blob_sha": "77aa7530839a89284e1b2bfe8c16ab7447d3beb1"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/bakery.png",
+      "git_blob_sha": "6a7318a74512bdea0b6a50e7102951748ce49950"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/camp.png",
+      "git_blob_sha": "e9d6f23978c8db6e0b30063e86c67e6976135446"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/farm.png",
+      "git_blob_sha": "c027e3d2b1b70695a48e99decebe6e8cecd6828e"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/guard_post.png",
+      "git_blob_sha": "41f6505cfbb89743a13e968731a5699923b0086a"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/house.png",
+      "git_blob_sha": "4736ed53f98afaf4ec2a33f07de33e232e5b5358"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/manifest.json",
+      "git_blob_sha": "95e38925c65fcbc4af042cb49720e6728150be1e"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/tree.png",
+      "git_blob_sha": "2f0301f5317be77c2cd4c7a679e1ed48153f0146"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/assets/lookdev/villager.png",
+      "git_blob_sha": "f07f501a221e7f6eea8871a9c54fc05acc9c82ad"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/audio/village_feedback.gd",
+      "git_blob_sha": "4f36d043840f05add7b78779e67e7b4e80bb52b0"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/docs/ASSET_PROVENANCE.md",
+      "git_blob_sha": "584eb2c57239a21582c45f662265fb4d7669ebc9"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/main.gd",
+      "git_blob_sha": "a5c4292821e24f73cdf93d299522bf49cbe7a5ac"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/sim/world_sim.gd",
+      "git_blob_sha": "e35807db731666c1044a6a2a0984d9adac779607"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/tests/asset_pilot_test.gd",
+      "git_blob_sha": "4613a33ad107ff30cf5cf0d9ec6ec7395b41c7c4"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/tests/audio_feedback_test.gd",
+      "git_blob_sha": "bfb85f8da376ebe852ab1b4c222c194ca3a2428b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/tests/ui_rebuild_test.gd",
+      "git_blob_sha": "4328272586b6c9ed0e2fe6379f35267f70145e7b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/tests/world_sim_test.gd",
+      "git_blob_sha": "dc5462b8748f1d0099b81d23bd0d7ed655c597fa"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/tests/world_view_test.gd",
+      "git_blob_sha": "8c15028269597ca9e220b16bf02730d8be0d12cc"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.1.0/components/ui/world_view.gd",
+      "git_blob_sha": "a83efed7bd02f07e5a88525e2a356a01fdf63776"
+    }
+  ]
+}
