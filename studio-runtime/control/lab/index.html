@@ -11,6 +11,12 @@
 <div class="stage"></div>
 <output></output>
 <div class="row"><label><input type="checkbox" class="rig"> Rig</label><select class="clips" aria-label="Animation"></select><button class="play">Pause</button><button class="reset">Reframe</button></div>
+<div class="transport row"><input type="range" aria-label="Seek" min="0" max="1" step="0.001" value="0"><span></span><select aria-label="Playback speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option selected value="1">1×</option><option value="2">2×</option></select></div>
+<details class="pose"><summary>Pose a joint</summary>
+<select aria-label="Joint"></select><button>Reset pose</button>
+<p>Drag to pause and rotate. Playing, seeking or changing clips restores the animation.</p>
+<div class="angles"></div></details>
+<details class="wardrobe"><summary>Outfits &amp; equipment</summary><div></div></details>
 <details><summary>Equipment, materials &amp; morphs</summary><div class="parts"></div></details>
 <textarea placeholder="Review notes and reviewer name" aria-label="Review notes"></textarea>
 <div class="row"><button>Pending</button><button>Approved</button><button>Rejected</button></div>

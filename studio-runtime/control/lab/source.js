@@ -4,6 +4,9 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 
 const roles = {p:'Pawn',n:'Knight',b:'Bishop',r:'Rook',q:'Queen',k:'King'}
 const $ = s => document.querySelector(s)
+const gallery=await fetch('/gallery').then(r=>r.ok?r.json():[]).catch(()=>[])
+const models=gallery.filter(name=>/^[a-zA-Z0-9_-]+\.glb$/i.test(name))
+const label=name=>name.replace(/_/g,' ').replace(/\.glb$/i,'')
 const db = await new Promise((ok,fail)=>{
   const req = indexedDB.open('StudioArt',1)
   req.onupgradeneeded = ()=>{
@@ -100,11 +103,13 @@ async function panel(id,initial){
   const light=new T.DirectionalLight(0xffedd8,2.35)
   light.position.set(4,6,5)
   scene.add(light,new T.HemisphereLight(0xf4f8ff,0xe7ddff,1.6))
-  let asset, mixer, helper, current, dirty=true, loading=false
+  let asset, mixer, helper, current, action, dirty=true, loading=false
   const draw=()=>{dirty=true}
   orbit.addEventListener('change',draw)
   const reset=()=>{
-    const box=new T.Box3().setFromObject(asset.scene)
+    const box=new T.Box3()
+    asset.scene.updateMatrixWorld(true)
+    asset.scene.traverseVisible(o=>{if(o.isMesh)box.expandByObject(o)})
     const radius=box.getSize(new T.Vector3()).length()/2 || 1
     box.getCenter(orbit.target)
     camera.near=radius/100
@@ -123,7 +128,12 @@ async function panel(id,initial){
   }).observe(stage)
   let last=performance.now()
   function frame(now){
-    if(mixer?.timeScale){mixer.update(Math.min((now-last)/1000,.08));draw()}
+    if(mixer?.timeScale){
+      if(now-last<32&&!dirty){requestAnimationFrame(frame);return}
+      mixer.update(Math.min((now-last)/1000,.08))
+      updateTime()
+      draw()
+    }
     if(dirty){renderer.render(scene,camera);dirty=false}
     last=now
     requestAnimationFrame(frame)
@@ -131,18 +141,72 @@ async function panel(id,initial){
   requestAnimationFrame(frame)
   rig.onchange=()=>{helper.visible=rig.checked;draw()}
   const play=get('.play')
+  const seek=get('.transport input'),speed=get('.transport select')
+  const joints=get('.pose select'),edits=new Map()
+  function updateTime(){
+    seek.value=action.time
+    get('.transport span').textContent=action.time.toFixed(2)+' / '+Number(seek.max).toFixed(2)+' s'
+  }
+  function clearPose(){
+    for(const [bone,state] of edits)bone.quaternion.copy(state.origin)
+    edits.clear()
+    joints.onchange()
+    draw()
+  }
+  get('.pose button').onclick=clearPose
+  joints.onchange=()=>{
+    const bone=helper.bones[joints.selectedIndex]
+    if(!bone)return
+    const angles=get('.angles')
+    angles.replaceChildren()
+    for(const [i,axis] of ['X','Y','Z'].entries()){
+      const row=document.createElement('label'), slider=document.createElement('input'),out=document.createElement('span')
+      slider.type='range'
+      slider.min=-180
+      slider.max=180
+      slider.value=edits.get(bone)?.degrees[i]||0
+      out.textContent=slider.value+'°'
+      slider.oninput=()=>{
+        if(mixer?.timeScale)play.onclick()
+        if(!edits.has(bone))edits.set(bone,{origin:bone.quaternion.clone(),degrees:[0,0,0]})
+        const state=edits.get(bone)
+        state.degrees[i]=Number(slider.value)
+        bone.quaternion.copy(state.origin).multiply(new T.Quaternion().setFromEuler(
+          new T.Euler(...state.degrees.map(T.MathUtils.degToRad))))
+        out.textContent=slider.value+'°'
+        draw()
+      }
+      row.append(axis,slider,out)
+      angles.append(row)
+    }
+  }
+  seek.oninput=()=>{
+    if(mixer.timeScale)play.onclick()
+    clearPose()
+    action.time=Math.min(Number(seek.value),Number(seek.max)-.00001)
+    mixer.update(0)
+    updateTime()
+    draw()
+  }
+  speed.onchange=()=>{if(mixer.timeScale)mixer.timeScale=Number(speed.value)}
   play.onclick=()=>{
-    mixer.timeScale=mixer.timeScale?0:1
+    if(!mixer.timeScale)clearPose()
+    mixer.timeScale=mixer.timeScale?0:Number(speed.value)
     play.textContent=mixer.timeScale?'Pause':'Play'
   }
   clips.onchange=()=>{
+    clearPose()
     mixer.stopAllAction()
-    mixer.clipAction(asset.animations[clips.selectedIndex]).play()
-    mixer.timeScale=1
+    const clip=asset.animations[clips.selectedIndex]
+    action=mixer.clipAction(clip).play()
+    seek.max=clip.duration
+    mixer.timeScale=Number(speed.value)
+    mixer.update(0)
+    updateTime()
     play.textContent='Pause'
   }
-  const config=()=>Array.from(el.querySelectorAll('.parts input'),input=>({
-    name:input.parentElement.textContent,value:input.type==='checkbox'?input.checked:input.value
+  const config=()=>Array.from(el.querySelectorAll('.parts input,.wardrobe select'),input=>({
+    name:input.getAttribute('aria-label')||input.parentElement.textContent,value:input.type==='checkbox'?input.checked:input.value
   }))
   function controls(){
     const parts=get('.parts')
@@ -159,11 +223,63 @@ async function panel(id,initial){
       parts.append(label)
     }
     const materials=new Set()
+    const catalog=asset.scene.userData.studioEquipment
+    const wardrobe=get('.wardrobe div')
+    wardrobe.replaceChildren()
+    get('.wardrobe').hidden=!catalog
+    if(catalog){
+      const fields=new Map()
+      function field(key,items,optional){
+        const row=document.createElement('label'),select=document.createElement('select')
+        select.setAttribute('aria-label',key)
+        if(optional)select.add(new Option('None',''))
+        for(const item of items)select.add(new Option(label(item),item))
+        row.append(label(key),select)
+        wardrobe.append(row)
+        fields.set(key,select)
+        return select
+      }
+      const preset=field('Preset',Object.keys(catalog.presets))
+      const slots=Object.entries(catalog.slots)
+      function apply(){
+        const main=fields.get('main_hand'),off=fields.get('off_hand')
+        if(off.disabled=catalog.two_handed.includes(main.value))off.value=''
+        const face=fields.get('face'),helmet=fields.get('helmet')
+        if(catalog.closed_helmets.includes(helmet.value)){
+          const crop=catalog.face_crops[face.value]
+          if(crop)face.value=crop
+          else if(!Object.values(catalog.face_crops).includes(face.value)&&catalog.helmet_faces[helmet.value])
+            face.value=catalog.helmet_faces[helmet.value]
+        }
+        for(const [key,items] of slots)for(const item of items){
+          const node=asset.scene.getObjectByName(item)
+          if(node)node.visible=fields.get(key).value===item
+        }
+        draw()
+      }
+      for(const [key,items] of slots){
+        const slot=field(key,items,['main_hand','off_hand','helmet','cape'].includes(key))
+        slot.onchange=()=>{
+          preset.selectedIndex=-1
+          if(catalog.face_blocks_helmet.includes(fields.get('face').value)){
+            if(key==='helmet'&&slot.value)fields.get('face').value='Cropped_Head'
+            else fields.get('helmet').value=''
+          }
+          apply()
+        }
+      }
+      preset.onchange=()=>{
+        for(const [key,items] of slots)fields.get(key).value=items.find(i=>catalog.presets[preset.value].includes(i))||''
+        apply()
+      }
+      preset.value=catalog.default
+      preset.onchange()
+    }
     let count=0
     asset.scene.traverse(o=>{
       if(!o.isMesh) return
       const name=o.name||'Mesh '+(++count)
-      add(name,'checkbox',o.visible,v=>o.visible=v)
+      if(!catalog)add(name,'checkbox',o.visible,v=>o.visible=v)
       for(const mat of [o.material].flat()) materials.add(mat)
       for(const [key,i] of Object.entries(o.morphTargetDictionary||{})){
         add(name+' / '+key,'range',o.morphTargetInfluences[i],v=>o.morphTargetInfluences[i]=Number(v))
@@ -196,6 +312,12 @@ async function panel(id,initial){
       if(roles[key]){
         next=miniature(key)
         version={name:roles[key],hash:await digest(new TextEncoder().encode(JSON.stringify(ArmyChessModels.models[key])))}
+      }else if(models.includes(key)){
+        const response=await fetch('/gallery/'+encodeURIComponent(key))
+        if(!response.ok)throw Error('Gallery model unavailable.')
+        const bytes=await response.arrayBuffer()
+        version={name:key,hash:await digest(bytes)}
+        next=await parse(bytes)
       }else{
         if(file){
           if(file.size>64*1024*1024) throw Error('Model exceeds the local 64 MiB preview budget.')
@@ -226,9 +348,15 @@ async function panel(id,initial){
       scene.add(helper)
       rig.checked=helper.visible=false
       rig.disabled=!helper.bones.length
+      get('.pose').hidden=rig.disabled
+      edits.clear()
+      joints.replaceChildren(...helper.bones.map((bone,i)=>new Option(bone.name||'Joint '+(i+1),i)))
+      joints.onchange()
       mixer=asset.animations.length?new T.AnimationMixer(asset.scene):null
+      get('.transport').hidden=!mixer
       clips.disabled=play.disabled=!mixer
       clips.replaceChildren(...asset.animations.map((c,i)=>new Option(c.name||'Clip '+(i+1),i)))
+      clips.selectedIndex=Math.max(0,asset.animations.findIndex(c=>/^idle$/i.test(c.name)))
       if(mixer) clips.onchange()
       else{clips.add(new Option('Static model'));play.textContent='Play'}
       controls()
@@ -247,11 +375,14 @@ async function panel(id,initial){
   for(const button of decisions) button.onclick=async()=>{
     try{
       await store('reviews','add',{...current,decision:button.textContent,note:get('textarea').value,
+        pose:[...edits].map(([bone,state])=>({joint:bone.name,index:helper.bones.indexOf(bone),angles:state.degrees})),
+        seconds:mixer?action.time:null,rate:mixer?.timeScale,
         time:new Date().toISOString(),config:config(),clip:clips.value,rig:rig.checked})
       await historyList()
       info.textContent='Recorded · '+button.textContent+' · '+current.hash.slice(0,12)
     }catch(e){warn(e)}
   }
-  await load(initial)
+  for(const name of models)versions.add(new Option(label(name),name))
+  await load(models.find(name=>(id==='A'?/ModularKnightV4/i:/-dog\.glb/i).test(name))||initial)
 }
 await Promise.all([panel('A','r'),panel('B','k')])

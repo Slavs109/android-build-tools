@@ -2,6 +2,8 @@ const {chromium}=require('playwright-core')
 const fs=require('node:fs')
 const http=require('node:http')
 const assert=require('node:assert/strict')
+const gallery=process.env.LAB_GALLERY
+const files=gallery?fs.readdirSync(gallery).filter(n=>/^[a-zA-Z0-9_-]+\.glb$/.test(n)):[]
 function animatedFixture(){
   const bin=Buffer.from(new Float32Array([0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,0]).buffer)
   const data=JSON.stringify({
@@ -19,6 +21,8 @@ function animatedFixture(){
 }
 const server=http.createServer((req,res)=>{
   const file=req.url.slice(1)||'index.html'
+  if(file==='gallery')return res.end(JSON.stringify(files))
+  if(file.startsWith('gallery/')&&files.includes(file.slice(8)))return res.end(fs.readFileSync(gallery+'/'+file.slice(8)))
   if(file==='favicon.ico')return res.writeHead(204).end()
   if(!['index.html','army-models.js','lab.js','lab.css'].includes(file))return res.writeHead(404).end()
   res.setHeader('content-type',file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':'text/html')
@@ -33,9 +37,43 @@ server.listen(0,'127.0.0.1',async()=>{
     page.on('console',m=>{if(m.type()==='error') console.error(m.text())})
     await page.goto('http://127.0.0.1:'+server.address().port)
     const first=page.locator('section').first()
-    await first.locator('output').filter({hasText:'Static'}).or(first.locator('output').filter({hasText:'bones'})).waitFor({timeout:15000})
+    await first.locator('output').filter({hasText:'bones'}).waitFor({timeout:30000})
     assert.equal(await page.locator('canvas').count(),2)
-    await first.locator('summary').click()
+    if(gallery){
+      console.log(await page.locator('output').allTextContents())
+      if(process.env.LAB_SCREEN)await page.screenshot({path:process.env.LAB_SCREEN})
+      await first.locator('.rig').check()
+      await first.locator('.pose summary').click()
+      await first.locator('.pose select').selectOption({index:2})
+      await first.locator('.angles input').first().focus()
+      await page.keyboard.press('ArrowRight')
+      assert.equal(await first.locator('.play').textContent(),'Play')
+      assert.equal(await first.locator('.angles span').first().textContent(),'1°')
+      await first.locator('.clips').selectOption({index:0})
+      await first.locator('.transport select').selectOption('0.5')
+      await first.locator('.transport input').focus()
+      await page.keyboard.press('Home')
+      await first.locator('.wardrobe summary').click()
+      await first.getByLabel('Preset').selectOption('grovekeeper')
+      await first.getByLabel('main_hand').selectOption({index:0})
+      await first.getByLabel('off_hand').selectOption({index:1})
+      await first.getByLabel('main_hand').selectOption({index:1})
+      await first.getByLabel('main_hand').selectOption('Dusk_1H_Sword')
+      await first.getByLabel('off_hand').selectOption('Dusk_Round_Shield')
+      const both=await first.getByLabel('main_hand').locator('option').evaluateAll(options=>options.find(o=>o.value.includes('2H_')).value)
+      await first.getByLabel('main_hand').selectOption(both)
+      assert.equal(await first.getByLabel('off_hand').inputValue(),'')
+      assert(await first.getByLabel('off_hand').isDisabled())
+      console.log('PASS interactive joint, pause, clip, speed, scrub, preset and weapon controls')
+      for(const name of files){
+        await first.locator('.versions').selectOption(name)
+        await first.locator('output').filter({hasText:'bones'}).waitFor()
+        console.log(name,await first.locator('output').textContent())
+      }
+      await first.locator('.versions').selectOption('p')
+      await first.locator('output').filter({hasText:'0 bones'}).waitFor()
+    }
+    await first.locator('.parts').locator('..').locator('summary').click()
     await first.locator('.parts input').first().uncheck()
     await first.locator('textarea').fill('Test only')
     await first.getByText('Pending',{exact:true}).click()
