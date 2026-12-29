@@ -1,0 +1,19 @@
+name: Studio worker check
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    if: github.repository == 'Slavs109/studio-runner-control' && github.ref == 'refs/heads/main' && github.actor == 'Slavs109' && github.triggering_actor == 'Slavs109' && github.event_name == 'workflow_dispatch'
+    runs-on: [self-hosted, Windows, X64, studio-disposable]
+    timeout-minutes: 5
+    steps:
+      - name: Verify installed toolchain
+        shell: powershell
+        run: |
+          java --version
+          if ($LASTEXITCODE) { exit 1 }
+          node --version
+          if ($LASTEXITCODE) { exit 1 }
+          gradle --version
+          if ($LASTEXITCODE) { exit 1 }

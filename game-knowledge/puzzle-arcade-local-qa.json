@@ -1,0 +1,58 @@
+{
+    "source":  "Slavs109/Sodoku",
+    "branch":  "puzzle-arcade",
+    "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487",
+    "version":  "2.0.1 debug",
+    "owner":  "Slavs109 studio, AI-assisted work, Git author recorded in source commits",
+    "license":  "Studio internal use. No separate redistribution grant.",
+    "canonical":  "Project scoped references to avoid diverging Android activity, manifest and browser fixture copies. Preserve local Git history until authorized push.",
+    "dependencies":  "Java 17, Android API 35, Gradle 8.9, Node, Playwright Chromium",
+    "verification":  "Debug assembly and lint (three warnings), 102 Node, Java LAN and 8 browser suites passed. Not release approved.",
+    "files":  [
+                  {
+                      "file":  "app/src/main/AndroidManifest.xml",
+                      "sha256":  "66CF8B987639CA521E6A24212CCFDF4CBB7464DF5783DA44A4DA4C4FA096AAF4",
+                      "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487"
+                  },
+                  {
+                      "file":  "app/src/main/java/com/example/sudoku/MainActivity.java",
+                      "sha256":  "BF8A9603E80D96E4B9C3C8910FAD3C2194ACD01AEE1D437B74AC96AFC0A1B747",
+                      "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487"
+                  },
+                  {
+                      "file":  "tests/android-shell.test.cjs",
+                      "sha256":  "F511688A484DF36B067BC8E28B2CA01CB80EBB29C5CB2D2DAB52C376886C26B0",
+                      "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487"
+                  },
+                  {
+                      "file":  "tests/browser/board-premium.cjs",
+                      "sha256":  "EDBC3297AFFB6C6FDF2BBF067773F0A29B951018DC8B9CFB647A601B65A6CEC0",
+                      "revision":  "df9b56d35619ed1fe8bff5f2c0a335be7d0c3bbc"
+                  },
+                  {
+                      "file":  "tests/browser/integration.cjs",
+                      "sha256":  "2AD0B2A5A71E59AF2B699BA10B2B8F28BC54A02F58587B8027EA3D9045A85FBB",
+                      "revision":  "df9b56d35619ed1fe8bff5f2c0a335be7d0c3bbc"
+                  },
+                  {
+                      "file":  "tests/browser/lan-ui.cjs",
+                      "sha256":  "220220981A0D40949123BB9645946F354F624AF2DDDE77BE24679D62D01B5882",
+                      "revision":  "6626d66a925b2106e327f84f5658f66643ef02bc"
+                  },
+                  {
+                      "file":  "tests/browser/paper.cjs",
+                      "sha256":  "725D2BBBFA45712447C6936CA9BC47A04137C1EE8EAD00D9751D047EF829ED8C",
+                      "revision":  "df9b56d35619ed1fe8bff5f2c0a335be7d0c3bbc"
+                  },
+                  {
+                      "file":  "tests/browser/room.cjs",
+                      "sha256":  "919C225DDB8C7034DB03F43CABFDC899D5EEF2A1500745D58C25264FF0EC0BBD",
+                      "revision":  "df9b56d35619ed1fe8bff5f2c0a335be7d0c3bbc"
+                  },
+                  {
+                      "file":  "tests/local-qa.cjs",
+                      "sha256":  "6C75B7A6A1AD02CCD952B22F2A691CC84FE0C858328518C62E43AE6A42FEC974",
+                      "revision":  "df9b56d35619ed1fe8bff5f2c0a335be7d0c3bbc"
+                  }
+              ]
+}
