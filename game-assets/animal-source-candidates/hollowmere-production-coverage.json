@@ -1,0 +1,653 @@
+{
+  "schema_version": 1,
+  "owner_direction": "approved revised natural textured art; exact asset and runtime validation still required",
+  "project_review_commit": "7afc3d549243482c3a92fe59652ba641d8fca725",
+  "species": [
+    {
+      "species": "dog",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "beagle-dog",
+      "source_sha256": "eef311094e3db110c6f2dfae757e042ab1e96f3c138b716019f0d7f074f2387e",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "beagle-mobile-v4.glb",
+          "sha256": "0f2d515afdb0ab3c6ecc726e240de23b2a7536f4a9346afb18744a2ba6941c8d",
+          "bytes": 2182700
+        },
+        {
+          "file": "beagle-close-v4.glb",
+          "sha256": "9dc0a1c990c638dfac68586958719c0a22a53354539e8ecd651d69e65b0faf07",
+          "bytes": 2375340
+        }
+      ],
+      "limits": "original compact dog live; beagle candidate ordinary gait; sit/eat/drink residual deformation blocked"
+    },
+    {
+      "species": "cat",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "american-shorthair-cat",
+      "source_sha256": "e7eb76981590d325889a8ca48828f696821d838c2a54134ad43b167a4886fe2a",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified_alternate_standing_source",
+      "tested_tiers": [
+        {
+          "file": "cat-mobile-v3.glb",
+          "sha256": "ea54abaa5b9cc4bed93bdfc67c2fe231801fd41991fb06a0c4e9769095089593",
+          "bytes": 4162112
+        },
+        {
+          "file": "cat-close-v3.glb",
+          "sha256": "cda00339a9012ccd0963cd11e589c65531d077dba0f4944325588dff1b784324",
+          "bytes": 4461996
+        }
+      ],
+      "limits": "Standing Russian Blue alternate source; no live AI yet; seven independently validated native clips. Exact source differs from seated American Shorthair candidate."
+    },
+    {
+      "species": "horse",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "brown-horse",
+      "source_sha256": "4e583bef94d0a9c7b3135c60adb87abd22f8c68356f0592c4252c26111c092c5",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "horse-candidate.glb",
+          "sha256": "5bb33561d1c34dfebc7de68154e7c147eed883b0f7032d8c5d7e9522886aef01",
+          "bytes": 2836684
+        },
+        {
+          "file": "horse-candidate.glb",
+          "sha256": "972374ba1b7b0ee6b98366d0474608db817211db9f3cd55eed639cd1aa844cc9",
+          "bytes": 3631680
+        }
+      ],
+      "limits": "native 14 imported; idle/walk/trot/run safe candidate only; prone/turn/action requires specific checks"
+    },
+    {
+      "species": "donkey",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "donkey",
+      "source_sha256": "2f67d3de3c4a01b046c38ea35cc513f1c4e5ad5f45b06de4ad76a60374b1ecbe",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "donkey-mobile.glb",
+          "sha256": "a7e3aa263959a7c0207f8282eed9dead459f1f9076b885f287a6029c01ef4311",
+          "bytes": 2673724
+        },
+        {
+          "file": "donkey-close.glb",
+          "sha256": "7ab6ceabab96d95ba13bd468f6e7fa01c3f3db8ab090213fb48b2cf4cd33d2f2",
+          "bytes": 2126444
+        }
+      ],
+      "limits": "Distinct adult donkey source; native 25-joint ordinary idle/walk/trot/alert/inspect; sex unverified; no live AI/world integration."
+    },
+    {
+      "species": "cow",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "holstein-cow",
+      "source_sha256": "b6939616929023b30fde4c5cdfb7a71ca03f413a3a9e1acd76908032fc18729d",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified_target_contact",
+      "tested_tiers": [
+        {
+          "file": "cow-candidate.glb",
+          "sha256": "78d728aeb19233b75f4c2e21d3d955dc51114b66d6e3f298fa66dec0d3a38f5f",
+          "bytes": 949444
+        },
+        {
+          "file": "cow-candidate.glb",
+          "sha256": "c893c8df783b34fe25bee9fa9cc841ef6432575a361a97b13846ff1afad77bfd",
+          "bytes": 3794436
+        }
+      ],
+      "limits": "Female Holstein, native 17312 + 724 contact checks; safe ordinary idle/walk and raised hay .355m / trough .430m only. No ground graze or trot."
+    },
+    {
+      "species": "bull",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "bull",
+      "source_sha256": "5f2693e9f396e2d801c34c14d751b4f5346d772359c6891090fe026151f56dfa",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "bull-mobile.glb",
+          "sha256": "6564a2e4390ae852d677b2c91d17bcab24dcf25763a10387d73199bdc9afb732",
+          "bytes": 1733556
+        },
+        {
+          "file": "bull-close.glb",
+          "sha256": "c27014401e937ae9079fc60b606f7cc445ee39d9e71b00ab8049c89d8ce723ea",
+          "bytes": 1655112
+        }
+      ],
+      "limits": "Distinct bull source, 3200/19456 triangles, native idle/walk/trot with contact verified. In-game camera and live AI still pending."
+    },
+    {
+      "species": "pig",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "berkshire-pig",
+      "source_sha256": "5dc6f82554fc0969a945760c62b5f27d1ca1154ac4df8bd1b9d9c308a1b496f3",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "pig-mobile.glb",
+          "sha256": "8a2e90a30ad21d427ee30c458d035a97a6cbedcb193d79fcf544db8f3ef01ded",
+          "bytes": 2319276
+        },
+        {
+          "file": "pig-close.glb",
+          "sha256": "f583a1f4c2e215a298598be3f1ead02b30c2926c230134387d3743aee8b106a8",
+          "bytes": 1915256
+        }
+      ],
+      "limits": "adult source morphology, safe idle/walk/trot/alert/sniff"
+    },
+    {
+      "species": "sheep",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "black-faced-sheep",
+      "source_sha256": "868958f2e36abc31126bea993c7d4409d0753dc8f012636040928dbb3c688fe8",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "integrated_debug_route",
+      "tested_tiers": [
+        {
+          "file": "sheep_v4_normal.glb",
+          "sha256": "aebb623806b21c1da2c5a19ad27faf6550a18e56ee12df08376aac3811bc8c59",
+          "bytes": 773080
+        },
+        {
+          "file": "sheep_v4_mobile.glb",
+          "sha256": "28c7c7e962a268d990ddd1fd19fe21361146bdd9138b2fb6af155add21cd50e9",
+          "bytes": 964096
+        },
+        {
+          "file": "sheep_v4.glb",
+          "sha256": "dddf186901337a1ad197cdf4b9bcd7558862887b9cd7d055b94807b067a22027",
+          "bytes": 2203724
+        }
+      ],
+      "limits": "adult visual family; real idle/walk/trot/run/head-lowering; no full sex anatomy or ground feeding contact approved"
+    },
+    {
+      "species": "goat",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "billy-goat",
+      "source_sha256": "bc29711dedba3947a948f46cc299938b090c3201ce8a8e5946082a5d10ff2429",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "goat-mobile.glb",
+          "sha256": "f63b2010fcc721ef1abeeaa8a7c4f4c423d485108773f6be94b8127f2764ffa7",
+          "bytes": 3633760
+        },
+        {
+          "file": "goat-close.glb",
+          "sha256": "0df87350ed0573b3e05b1494e1d8fbe04862ad60ebe195f3124b56972b2364de",
+          "bytes": 2630576
+        }
+      ],
+      "limits": "adult male only, safe idle/walk/trot/alert/browse-height"
+    },
+    {
+      "species": "chicken",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "bantam-chicken",
+      "source_sha256": "04ee92fcd06e8e7178df253ba96f65608541a6804aed17d61ab67a9faa99653b",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "integrated_debug_route_hen_only",
+      "tested_tiers": [
+        {
+          "file": "hen_v5_normal.glb",
+          "sha256": "4fab460e3490e3ca65890f316acbdb87e93804925cd3c4770ca23af0045a3911",
+          "bytes": 696200
+        },
+        {
+          "file": "hen_v5_mobile.glb",
+          "sha256": "17c854c915a5e023e1b043efaa9170961ee6d7e265446f6b493684734bee6707",
+          "bytes": 789700
+        },
+        {
+          "file": "hen_v5.glb",
+          "sha256": "5c03ca4198628d5a86d676f99d81166428b6a2f9a3c7ee7e0faa1939188548e7",
+          "bytes": 1776152
+        },
+        {
+          "file": "rooster-normal.glb",
+          "sha256": "d95bd4a63565f8b32e6ca3390c070198bcfe73a4bbac7fdc18fdf2ef364bd03a",
+          "bytes": 695848
+        },
+        {
+          "file": "rooster-candidate.glb",
+          "sha256": "78abf4641ccaa15e6fb22844c8394b15b07852fd0c1207e087c57736c904645e",
+          "bytes": 1850804
+        }
+      ],
+      "limits": "Hen live in conditional review route; actual rooster sex morphology rig and native clips validated separately, live integration/breeding pending."
+    },
+    {
+      "species": "duck",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "mallard-duck",
+      "source_sha256": "0415b1a016a9198413c677dcc372fa276d8d12dac2bb37dd7147d0d50acbd989",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_ground_only",
+      "tested_tiers": [
+        {
+          "file": "duck.glb",
+          "sha256": "5db2fce921c3a9e5d7ed25fce8991780417ba4677e0830c38e8176256986c52b",
+          "bytes": 1056504
+        },
+        {
+          "file": "duck.glb",
+          "sha256": "24b06ce20e123883dc1c67b740a81e3a7d477062c49eff93e5a35627df217f38",
+          "bytes": 1726060
+        }
+      ],
+      "limits": "six safe ground clips; no swim/fly; dry habitat only"
+    },
+    {
+      "species": "rabbit",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "cottontail-rabbit",
+      "source_sha256": "a8c59008566740d56f7a4e30be1603aefd2219d2e4125fd8476f7d96339e78e3",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "wolf",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "gray-wolf",
+      "source_sha256": "d1406aaa131ce0f1df333f97f3b42ec08e78f0d697a2da44c7e9b03e6d3e3e33",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "wolf_mature_mobile_8weight.glb",
+          "sha256": "b8bd0ee111e2081351fef409e47bdb17aee61cef89e431954e450b4935e10bc0",
+          "bytes": 4343140
+        },
+        {
+          "file": "wolf_mature_high_8weight.glb",
+          "sha256": "d2a5886c2056cb1c9c16e49c33a1cfc8760918a3c0aab9f66de75682f6752f90",
+          "bytes": 3435904
+        }
+      ],
+      "limits": "native five clips, measured floor/weight, separate live summon and wildlife route pending"
+    },
+    {
+      "species": "bear",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "grizzly-bear",
+      "source_sha256": "a1f61dac1def8eb02f841e7ec752aa9935945abdecf1c8989f8b9e5bf690415f",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "deer",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "black-tailed-deer",
+      "source_sha256": "944800f0a5398ae95050ab6ad757b1828577044ec4814f0360ade7ddf41a9b3c",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "deer-mobile.glb",
+          "sha256": "f66482aa2fb0cc5cc9f589035dfcb5477d11fefad194c4315df700df228c60d7",
+          "bytes": 3774680
+        },
+        {
+          "file": "deer-close.glb",
+          "sha256": "a7cb7c11de42fa03e450460c1fa23ad5e217916837aa6140e44fd043d64bde30",
+          "bytes": 2704884
+        }
+      ],
+      "limits": "male adult buck, idle/walk/trot/alert and browse-height only, actual placement candidate not actor"
+    },
+    {
+      "species": "elk",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "elk-bull",
+      "source_sha256": "5ccbd676b46be693401116379e64568ac13d6c86e425235e2ee0a3b2efe23803",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "elk-mobile.glb",
+          "sha256": "9e68ca95d886a52e3c2b90c9dfdfc1cdc7a1001eff19a45ce746753d0f71b403",
+          "bytes": 3587484
+        },
+        {
+          "file": "elk-close.glb",
+          "sha256": "e2f1762f13e9651383422853f97b89f909b2a85551918b2bd910abf47ffa7b50",
+          "bytes": 2567516
+        }
+      ],
+      "limits": "adult male only, safe idle/walk/trot/alert/browse-height"
+    },
+    {
+      "species": "fox",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "red-fox",
+      "source_sha256": "e8f2ba85d8eab8d468e0c2e0adad13c6845276c60f52c43c887041303ba870ab",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "integrated_debug_route",
+      "tested_tiers": [
+        {
+          "file": "fox_normal.glb",
+          "sha256": "373778450d61747611172b8d69af9b7e769bdb9bbb23207e700b155a3b7eb071",
+          "bytes": 1051500
+        },
+        {
+          "file": "fox_anatomy.glb",
+          "sha256": "5d0614d71a1ebf768a5bb018f12b057bc0c227cb1ed56549441b6869c8ffd04d",
+          "bytes": 4839616
+        }
+      ],
+      "limits": "native idle/walk/trot/run/eat/look only, actual retreat and forage, no combat/jump/death"
+    },
+    {
+      "species": "boar",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "wild-boar",
+      "source_sha256": "7b0a5b2a02b54ff356dad8936289fb12259dd20697e3e1ba8626032f0f5b40a1",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "boar-mobile.glb",
+          "sha256": "1eefdcf0b70bca3bfda4b0f021d95827a36f5169982b594bdf8f34e222d4f6d1",
+          "bytes": 3842224
+        },
+        {
+          "file": "boar-close.glb",
+          "sha256": "b9a2b004277754fa5b115f3a1f18a5079cfed2a1829b295399d5bcdc0981c5fa",
+          "bytes": 2812016
+        }
+      ],
+      "limits": "adult tusked male, safe idle/walk/trot/alert/sniff"
+    },
+    {
+      "species": "mountain lion",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "mountain-lion",
+      "source_sha256": "acc6f3c49195a2cf052c0498edbd48f1f226b80315461332127e2ed7559f8e6c",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "squirrel",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "red-squirrel",
+      "source_sha256": "78f39e8a2aa0ef9eac6bc5eddbace74834a14993996d8d846ba3cc7734d5d6fa",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "raccoon",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "raccoon",
+      "source_sha256": "8a33205d31c5afa7bdc016ea6679041479725e1cf3fb2fb4d463a42065102d10",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "bison",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "american-bison",
+      "source_sha256": "03170a87625291e42f5f3370814facec40695d9ebe77f1bfaa63a0ced363cb13",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "bison-mobile.glb",
+          "sha256": "21fcf6a1227f5a616082f713850f2d573b741fbbc289f72ba8bfa129dfc921df",
+          "bytes": 3857772
+        },
+        {
+          "file": "bison-close.glb",
+          "sha256": "ab32c3c7f18142f90ef01de2d2b40d98179c1d2585260d545ea195770005860d",
+          "bytes": 2931948
+        }
+      ],
+      "limits": "Distinct bison source, 3200/19524 triangles, native idle/walk/trot with contact verified. Live world integration/camera review pending."
+    },
+    {
+      "species": "eagle",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "bald-eagle",
+      "source_sha256": "95b859edff6a638ec3b8b33307793ced86d5889abe7fe4f2ec6489b93886f528",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_perched_only",
+      "tested_tiers": [
+        {
+          "file": "eagle.glb",
+          "sha256": "2c047c3dead3946a78a7d8a0f4acecae5464cb111fcfe3d117af0bde71f4569e",
+          "bytes": 1063316
+        },
+        {
+          "file": "eagle.glb",
+          "sha256": "2d2fd91c2f6731bfb6f9fc95fc583c7caf5ad59f53fdc08f07b4b5cef4353403",
+          "bytes": 1737336
+        }
+      ],
+      "limits": "four stationary clips, no walk/run/fly until authentic rig"
+    },
+    {
+      "species": "hawk",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "hawk",
+      "source_sha256": "fae0dab6fbdbeb3b012a8a157afe374c13c166805cdd930ace6703139a2ce57c",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "owl",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "barn-owl",
+      "source_sha256": "d8cb600b65b0be40eb93d50de0fe4c3f68ba2460c5008db63b8e831a12863aa2",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "raven",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "common-raven",
+      "source_sha256": "73c3932f16a11afa17345cf584260a53a8d40c62ecf6c7671b5d016a8b3736a8",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "crow",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "black-crow",
+      "source_sha256": "bf4cadfe1a2e0ac2d96c14dd1a531bde61ed79b569c6ace5addba83ad991baa9",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "songbird",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "robin",
+      "source_sha256": "1bf51e57bac3cac345cd20030f08b8dd5df72698832f8774b2003d6efd7e731e",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "vulture",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "griffon-vulture",
+      "source_sha256": "689a83fd74c8c584d7f21c91ad7f733ad7dfeaafead13bb0f37ba5cbe8de2f6d",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "fish",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "rainbow-trout",
+      "source_sha256": "0754cb4fd906a126fc4a965044fa0222202a0f4157c4578597a6abf825721f3a",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "integrated_debug_route",
+      "tested_tiers": [
+        {
+          "file": "trout-normal.glb",
+          "sha256": "38edb47c33fa7cbef091fc46224ca8a00284fb6bb2df805564d2cc1b55a95c9c",
+          "bytes": 495744
+        }
+      ],
+      "limits": "Physical freshwater habitat and three true 3D swimming trout, combined 86,680 native checks and original 173,360 checks, no fishing or Android."
+    },
+    {
+      "species": "frog",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "frog",
+      "source_sha256": "14496656613f5ffcf6929ca5e6adfa837188e59a1f928daec19f2048bfca00d9",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "turtle",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "turtle",
+      "source_sha256": "97c6afc5fafcce9530167f1070948a154b770cec49efc7046a352126cd42e421",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "source_static_land_turtle_plus_separate_marine_candidate",
+      "tested_tiers": [
+        {
+          "file": "sea-turtle.glb",
+          "sha256": "27c7b8ce30825402f901ae2cb51782b4085bfee6d00cb5b484d6a4ec324a9bd0",
+          "bytes": 1071628
+        },
+        {
+          "file": "sea-turtle.glb",
+          "sha256": "e94aaf1a10b1b136515120d8a14bc29ea22ee3d5ecf747e4e731857fea24376b",
+          "bytes": 2063520
+        }
+      ],
+      "limits": "green sea turtle marine library only, not freshwater Hollowmere"
+    },
+    {
+      "species": "crocodile",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "crocodile",
+      "source_sha256": "afc3a4479606ea308f99cb89a6f6fcabc4f35e97de5145abe55a953c38dfc5dc",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "dragon",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "green-dragon",
+      "source_sha256": "3170ca936bbe8913abaef89f1b175629de2270bf9c660a1155bed78fe1ecf5d5",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "dragon-mobile.glb",
+          "sha256": "47df230a5980e3c87ebf2ad8a7480d040fcc325df997fb242ae666792e413626",
+          "bytes": 2842740
+        },
+        {
+          "file": "dragon-close.glb",
+          "sha256": "fc91c839fa9d99fe187a912f166f28f7ee2d7353c52f385255dffacf10c4416a",
+          "bytes": 6743324
+        }
+      ],
+      "limits": "Authentic CC0 green dragon, matte muted forest treatment, 40-joint native idle/walk/alert/wingbeat, 32620/0. No flight or combat runtime."
+    },
+    {
+      "species": "griffin",
+      "source_status": "NOT_ACQUIRED",
+      "source_slug": null,
+      "source_sha256": null,
+      "source_license": null,
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "direwolf",
+      "source_status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+      "source_slug": "dire-wolf",
+      "source_sha256": "cdebae7d276e45ed9e10ed29b217d19e4d515d7e942f7c26f32419e0509f8a82",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "giant spider",
+      "source_status": "BASE_MESH_ONLY_NOT_EXACT_REQUESTED_CREATURE",
+      "source_slug": "wolf-spider",
+      "source_sha256": "6565bbd3f7b9f75f5985eefe9ef426d4e17ccb9451cdc58b0eafa61cb9f74499",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "magical stag",
+      "source_status": "BASE_MESH_ONLY_NOT_EXACT_REQUESTED_CREATURE",
+      "source_slug": "white-tailed-deer-buck",
+      "source_sha256": "3e74a1cefcafcd00cfd7b157515e3115a69a88b992e375b41855c135c4181dd1",
+      "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "wyvern",
+      "source_status": "NOT_ACQUIRED",
+      "source_slug": null,
+      "source_sha256": null,
+      "source_license": null,
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    },
+    {
+      "species": "elemental beast",
+      "source_status": "NOT_ACQUIRED",
+      "source_slug": null,
+      "source_sha256": null,
+      "source_license": null,
+      "game_route_status": "not_rigged_or_missing_exact_source",
+      "tested_tiers": [],
+      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+    }
+  ]
+}

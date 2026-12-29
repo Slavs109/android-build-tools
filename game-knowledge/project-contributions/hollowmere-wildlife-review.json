@@ -3,18 +3,10 @@
   "status": "owner_art_direction_approved_integrated_debug_preview_not_release",
   "project": "Slavs109/Hollowmere",
   "branch": "animal-overhaul-review",
-  "commit": "a341baa118a2ab81037fbd632479f55b7f0fa0f2",
+  "commit": "7afc3d549243482c3a92fe59652ba641d8fca725",
   "base_main": "6b89af7064909333a995516fc1ecbaaecd9a1c47",
   "approval": "2026-12-28 owner explicitly approved revised natural textured fantasy animal direction; final rig integration and device gates still required",
   "canonical_immutable_source": [
-    {
-      "path": "main.gd",
-      "git_blob": "69bb3e7435e780a0f18ee53c237b15e4a1e6d0ba",
-      "sha256": "9e8ae76b5c1b8341d8097de6a8d92a5e9637d9f8a25c8a41abc17815d3901536",
-      "bytes": 149503,
-      "ownership": "Slavs109 studio original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/main.gd"
-    },
     {
       "path": "docs/ANIMAL_MOTION_PREVIEW.md",
       "git_blob": "ca9f731c1f198e6957e777a949d3d015a0f9516e",
@@ -352,14 +344,6 @@
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/studio/animal_revised_capture.gd"
     },
     {
-      "path": "docs/asset-provenance.json",
-      "git_blob": "ff6e770c345e58f5c9c9b4ef48eb80d2e82667f7",
-      "sha256": "7cecf1713db96d0ddca04bb27f30b937b86c900d7dc486ab15d3f38e735c9f74",
-      "bytes": 112288,
-      "ownership": "Slavs109 studio original or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/docs/asset-provenance.json"
-    },
-    {
       "path": "docs/ANIMAL_REVISED_ASSET_RECEIPT.json",
       "git_blob": "1c317d3d2dbd9f60add1f840487621ea3e2291a1",
       "sha256": "c605d28e4f4768e7ac5f5dc28c6f27283f6ef82555b8651724320eea1051ef7d",
@@ -534,6 +518,118 @@
       "bytes": 696200,
       "ownership": "Slavs109 studio original or project-scoped documentation",
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/a341baa118a2ab81037fbd632479f55b7f0fa0f2/assets/animal_revised/hen_v5_normal.glb"
+    },
+    {
+      "path": "main.gd",
+      "git_blob": "eb0fafc07b1c0063aa2dd2b71eb0044e6510aefe",
+      "sha256": "ec95bc06be8ab0791a060419b7d287eb312ba6df163a0eea7b26e2d1d6c59e67",
+      "bytes": 150256,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/main.gd"
+    },
+    {
+      "path": "art/pond_habitat.gd",
+      "git_blob": "b840e93040da7eeb1a1c6fbf3462f38d3dcedb56",
+      "sha256": "30b046b3ef72aa8732d403b6a8fcf484cf9f3ee420e758c22788d23da8d831e2",
+      "bytes": 18688,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/art/pond_habitat.gd"
+    },
+    {
+      "path": "art/pond_fish.gd",
+      "git_blob": "7988581ed59d96fc1aab79db8a7794553b22f682",
+      "sha256": "e4c69f392dc78e660f189430354d6cc0f545297e45afab95ba53a544e92ff6a8",
+      "bytes": 8282,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/art/pond_fish.gd"
+    },
+    {
+      "path": "tests/pond_site_many_seeds_test.gd",
+      "git_blob": "c689c681b050824353823ceb69e32b7fa7ebd885",
+      "sha256": "26bb392c9ec0ba63c50244f21ac68bbf560898bd65c356e5f1f39e13d777a830",
+      "bytes": 1670,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/tests/pond_site_many_seeds_test.gd"
+    },
+    {
+      "path": "tests/pond_runtime_test.gd",
+      "git_blob": "a42627b7f35ac7609425c027819d279a2c50be61",
+      "sha256": "55636c7c833db79df95775589eb7436c398f6331fdb4abed9b8483cc4960f6f0",
+      "bytes": 6516,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/tests/pond_runtime_test.gd"
+    },
+    {
+      "path": "tests/pond_fish_runtime_test.gd",
+      "git_blob": "c23f3a22003b60d15c8c3e62b30918f7922d676c",
+      "sha256": "c14776c37bc2947a4f1b008841a2bf90f56f81a95c9cc0d0bdd669696f9e4ce1",
+      "bytes": 6600,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/tests/pond_fish_runtime_test.gd"
+    },
+    {
+      "path": "studio/pond_capture.gd",
+      "git_blob": "5f5132fa75aa81fe6d371d3ae4545213c9ca206b",
+      "sha256": "3f19901067c6e7aa8db53a42225e16b268ada53ffe021602d913bc2ae002a8ac",
+      "bytes": 4090,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/studio/pond_capture.gd"
+    },
+    {
+      "path": "studio/pond_fish_capture.gd",
+      "git_blob": "8a2e35a741925a89793536e2efec22cb9c02536e",
+      "sha256": "3dc679cb16ac849b703f7f745caf3c3bf0de1e2ee25c0759885c5b6850d140a3",
+      "bytes": 2668,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/studio/pond_fish_capture.gd"
+    },
+    {
+      "path": "docs/POND_FISH_PREVIEW.md",
+      "git_blob": "792ca746aa510b3bdd4d3deb706904f85ae64007",
+      "sha256": "a35ba02b7e14c8c7661a698e451ab0db5c79b33744e2fa81e4249a74ab3da8c0",
+      "bytes": 4267,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/docs/POND_FISH_PREVIEW.md"
+    },
+    {
+      "path": "docs/POND_HABITAT_PREVIEW.md",
+      "git_blob": "2a0d5d7458ff5fb812872db910039405d6808e88",
+      "sha256": "cb1295801cb04f9ee3512a20e477fb1624a356216d23462eab02e41fe4320281",
+      "bytes": 4072,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/docs/POND_HABITAT_PREVIEW.md"
+    },
+    {
+      "path": "assets/animal_aquatic/MINT_CC0_NOTICE.txt",
+      "git_blob": "06cbe0ec427b6521104bb0d5f759be3dbacb2511",
+      "sha256": "5ef198959a38dfe90a936b3c03b2fccb20981162e6de700d00a74d57f1f15145",
+      "bytes": 717,
+      "ownership": "Studio original provenance notice",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/assets/animal_aquatic/MINT_CC0_NOTICE.txt"
+    },
+    {
+      "path": "assets/animal_aquatic/trout-normal.glb",
+      "git_blob": "f4b1f3776396e0f9075fcb2fc8230112cadabd24",
+      "sha256": "38edb47c33fa7cbef091fc46224ca8a00284fb6bb2df805564d2cc1b55a95c9c",
+      "bytes": 495744,
+      "ownership": "Mint CC0-1.0 source geometry/material; studio original fitted rig and authored motion",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/assets/animal_aquatic/trout-normal.glb"
+    },
+    {
+      "path": "assets/animal_aquatic/trout-normal.glb.import",
+      "git_blob": "ef5f6f799ec26d8e3c7d6cfcdc82c8904be3870b",
+      "sha256": "4ba280d4ac80064ccbbd625575cd5356a7f6dd3cfb782f990c64914914b14bc1",
+      "bytes": 1224,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/assets/animal_aquatic/trout-normal.glb.import"
+    },
+    {
+      "path": "docs/asset-provenance.json",
+      "git_blob": "d34477716404e47ae9a12263518078eca075ac04",
+      "sha256": "5edd068abb5ca730d1924de04cd951c771fe70cb78ca6c4b70016936591f0433",
+      "bytes": 113791,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/7afc3d549243482c3a92fe59652ba641d8fca725/docs/asset-provenance.json"
     }
   ],
   "upstream_motion": {
@@ -569,7 +665,7 @@
     "external_source_animation_checks": 5439,
     "full_rig_adapter_checks": 2598,
     "source_species_profiles": 40,
-    "actual_integrated_species": 3,
+    "actual_integrated_species": 4,
     "android_device_verified": false,
     "production_release": false,
     "preview_sidecar_persistence_checks": 24,
@@ -581,7 +677,7 @@
     "fox_high_normal_inspection_checks": 6,
     "seeded_layout_pairs": 7,
     "revised_game_campaign": "35/35, 0 falls/stalls/unreachable, player save roundtrip, escort and Watch",
-    "source_asset_records": 112,
+    "source_asset_records": 114,
     "desktop_matched_primitive_delta_percent": {
       "square": -2.07,
       "sheep": -5.07,
@@ -591,14 +687,22 @@
     "active_revised_species": [
       "sheep",
       "chicken (hen)",
-      "fox"
+      "fox",
+      "rainbow trout (three live aquatic bodies; explicit pond and fish flags)"
     ],
-    "original_dog_preserved": true
+    "original_dog_preserved": true,
+    "original_regression_suites": 44,
+    "original_regression_checks": 30648,
+    "original_regression_failures": 0,
+    "pond_site_checks": 49,
+    "pond_combined_runtime_checks": 1403,
+    "trout_combined_checks": 86680,
+    "trout_source_native_checks": 173360
   },
   "parity": {
     "codex": "Read pinned Hollowmere docs, stage candidates only, run studio/run_wildlife_preview_tests.sh (Godot 4.8), same source and license audit.",
     "claude_code": "Identical pinned Hollowmere docs, same source, tests, approval gate and local free tooling. Do not auto-promote art. No third-party provider, runtime plugin or paid service activated."
   },
-  "storage": "Actual revised game GLBs canonical at immutable review commit (eight high/middle/normal assets). Editable original sheep/hen packed Blender sources and build scripts are staged in this studio branch commit 572b03f95d3ed382c680bbd64654e67f6887b306. Owner approved revised direction. Current route is debug-only and distinct preview saved data; native device/production signer and full roster remain outstanding.",
-  "previous_source_commit": "d5a28668f95ee9b953da12082c55685a723c7637"
+  "storage": "Actual revised game assets canonical at immutable review commit. Editable original sheep/hen sources and build tools staged in studio commit 572b03f95d3ed382c680bbd64654e67f6887b306. Original pond and aquatic runtime, exact CC0 trout receipt and tests now staged. Full roster, Android, stable signer and release still outstanding.",
+  "previous_source_commit": "a341baa118a2ab81037fbd632479f55b7f0fa0f2"
 }
