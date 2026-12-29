@@ -1,0 +1,194 @@
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+FROG_NATIVE {"bones":21,"motion":{"alert":{"basis":0.312823072075844,"translation":0.0120160942897201},"crouch":{"basis":0.350730359554291,"translation":0.0283393189311028},"hop":{"basis":0.531913742423058,"translation":0.0854387953877449},"idle":{"basis":0.0859999656677246,"translation":0.0107190711423755}},"tier":"mobile","triangles":3500,"verts":3125,"weights_per_vertex":8}
+FROG_NATIVE {"bones":21,"motion":{"alert":{"basis":0.312823072075844,"translation":0.0120160942897201},"crouch":{"basis":0.350730359554291,"translation":0.0283393189311028},"hop":{"basis":0.531913742423058,"translation":0.0854387953877449},"idle":{"basis":0.0859999656677246,"translation":0.0107190711423755}},"tier":"close","triangles":17882,"verts":12240,"weights_per_vertex":8}
+HOP_SAMPLE {"floor":true,"p":0.0222222222222222,"state":"prepare","tick":0,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.0444444444444445,"state":"prepare","tick":1,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.0666666666666667,"state":"prepare","tick":2,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.0888888888888889,"state":"prepare","tick":3,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.111111111111111,"state":"prepare","tick":4,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.133333333333333,"state":"prepare","tick":5,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.155555555555556,"state":"prepare","tick":6,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.177777777777778,"state":"prepare","tick":7,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":true,"p":0.2,"state":"air","tick":8,"trial":0,"velocity":[0.0,2.05999994277954,0.899999976158142],"xyz":[0.0,0.000833327881991863,-1.0]}
+HOP_SAMPLE {"floor":false,"p":0.225,"state":"air","tick":9,"trial":0,"velocity":[0.0,1.89666664600372,0.899999976158142],"xyz":[0.0,0.0324444361031055,-0.985000014305115]}
+HOP_SAMPLE {"floor":false,"p":0.25,"state":"air","tick":10,"trial":0,"velocity":[0.0,1.73333334922791,0.899999976158142],"xyz":[0.0,0.0613333284854889,-0.970000028610229]}
+HOP_SAMPLE {"floor":false,"p":0.275,"state":"air","tick":11,"trial":0,"velocity":[0.0,1.57000005245209,0.899999976158142],"xyz":[0.0,0.0874999985098839,-0.955000042915344]}
+HOP_SAMPLE {"floor":false,"p":0.3,"state":"air","tick":12,"trial":0,"velocity":[0.0,1.40666675567627,0.899999976158142],"xyz":[0.0,0.110944449901581,-0.940000057220459]}
+HOP_SAMPLE {"floor":false,"p":0.325,"state":"air","tick":13,"trial":0,"velocity":[0.0,1.24333345890045,0.899999976158142],"xyz":[0.0,0.131666675209999,-0.925000071525574]}
+HOP_SAMPLE {"floor":false,"p":0.35,"state":"air","tick":14,"trial":0,"velocity":[0.0,1.08000016212463,0.899999976158142],"xyz":[0.0,0.149666681885719,-0.910000085830688]}
+HOP_SAMPLE {"floor":false,"p":0.375,"state":"air","tick":15,"trial":0,"velocity":[0.0,0.916666805744171,0.899999976158142],"xyz":[0.0,0.164944469928741,-0.895000100135803]}
+HOP_SAMPLE {"floor":false,"p":0.4,"state":"air","tick":16,"trial":0,"velocity":[0.0,0.753333449363708,0.899999976158142],"xyz":[0.0,0.177500024437904,-0.880000114440918]}
+HOP_SAMPLE {"floor":false,"p":0.425,"state":"air","tick":17,"trial":0,"velocity":[0.0,0.590000092983246,0.899999976158142],"xyz":[0.0,0.187333360314369,-0.865000128746033]}
+HOP_SAMPLE {"floor":false,"p":0.45,"state":"air","tick":18,"trial":0,"velocity":[0.0,0.426666766405106,0.899999976158142],"xyz":[0.0,0.194444477558136,-0.850000143051147]}
+HOP_SAMPLE {"floor":false,"p":0.475,"state":"air","tick":19,"trial":0,"velocity":[0.0,0.263333439826965,0.899999976158142],"xyz":[0.0,0.198833376169205,-0.835000157356262]}
+HOP_SAMPLE {"floor":false,"p":0.5,"state":"air","tick":20,"trial":0,"velocity":[0.0,0.100000105798244,0.899999976158142],"xyz":[0.0,0.200500041246414,-0.820000171661377]}
+HOP_SAMPLE {"floor":false,"p":0.525,"state":"air","tick":21,"trial":0,"velocity":[0.0,-0.0633332282304764,0.899999976158142],"xyz":[0.0,0.199444487690926,-0.805000185966492]}
+HOP_SAMPLE {"floor":false,"p":0.55,"state":"air","tick":22,"trial":0,"velocity":[0.0,-0.226666554808617,0.899999976158142],"xyz":[0.0,0.195666715502739,-0.790000200271606]}
+HOP_SAMPLE {"floor":false,"p":0.575,"state":"air","tick":23,"trial":0,"velocity":[0.0,-0.389999896287918,0.899999976158142],"xyz":[0.0,0.189166709780693,-0.775000214576721]}
+HOP_SAMPLE {"floor":false,"p":0.6,"state":"air","tick":24,"trial":0,"velocity":[0.0,-0.553333222866058,0.899999976158142],"xyz":[0.0,0.179944485425949,-0.760000228881836]}
+HOP_SAMPLE {"floor":false,"p":0.625,"state":"air","tick":25,"trial":0,"velocity":[0.0,-0.716666579246521,0.899999976158142],"xyz":[0.0,0.168000042438507,-0.745000243186951]}
+HOP_SAMPLE {"floor":false,"p":0.65,"state":"air","tick":26,"trial":0,"velocity":[0.0,-0.879999935626984,0.899999976158142],"xyz":[0.0,0.153333380818367,-0.730000257492065]}
+HOP_SAMPLE {"floor":false,"p":0.675,"state":"air","tick":27,"trial":0,"velocity":[0.0,-1.04333329200745,0.899999976158142],"xyz":[0.0,0.135944485664368,-0.71500027179718]}
+HOP_SAMPLE {"floor":false,"p":0.7,"state":"air","tick":28,"trial":0,"velocity":[0.0,-1.20666658878326,0.899999976158142],"xyz":[0.0,0.11583337187767,-0.700000286102295]}
+HOP_SAMPLE {"floor":false,"p":0.725,"state":"air","tick":29,"trial":0,"velocity":[0.0,-1.36999988555908,0.899999976158142],"xyz":[0.0,0.0930000394582748,-0.68500030040741]}
+HOP_SAMPLE {"floor":false,"p":0.75,"state":"air","tick":30,"trial":0,"velocity":[0.0,-1.5333331823349,0.899999976158142],"xyz":[0.0,0.0674444884061813,-0.670000314712524]}
+HOP_SAMPLE {"floor":false,"p":0.775,"state":"air","tick":31,"trial":0,"velocity":[0.0,-1.69666647911072,0.899999976158142],"xyz":[0.0,0.0391667112708092,-0.655000329017639]}
+HOP_SAMPLE {"floor":false,"p":0.8,"state":"air","tick":32,"trial":0,"velocity":[0.0,-1.85999977588654,0.899999976158142],"xyz":[0.0,0.0081667136400938,-0.640000343322754]}
+HOP_SAMPLE {"floor":true,"p":0.8,"state":"recover","tick":33,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000897006189916283,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.822222222222222,"state":"recover","tick":34,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.844444444444445,"state":"recover","tick":35,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.866666666666667,"state":"recover","tick":36,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.888888888888889,"state":"recover","tick":37,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.911111111111111,"state":"recover","tick":38,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.933333333333333,"state":"recover","tick":39,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.955555555555556,"state":"recover","tick":40,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.977777777777778,"state":"recover","tick":41,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.0,"state":"idle","tick":42,"trial":0,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_TRIAL {"airborne_ticks":24,"airtime":0.416666666666667,"apex":0.199666713364422,"distance":0.374999642372131,"land_collisions":2,"trial":0}
+HOP_SAMPLE {"floor":true,"p":0.0222222222222222,"state":"prepare","tick":0,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.0444444444444445,"state":"prepare","tick":1,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.0666666666666667,"state":"prepare","tick":2,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.0888888888888889,"state":"prepare","tick":3,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.111111111111111,"state":"prepare","tick":4,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.133333333333333,"state":"prepare","tick":5,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.155555555555556,"state":"prepare","tick":6,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.177777777777778,"state":"prepare","tick":7,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":true,"p":0.2,"state":"air","tick":8,"trial":1,"velocity":[0.0,2.05999994277954,0.899999976158142],"xyz":[0.0,0.0000636727781966329,-0.625000357627869]}
+HOP_SAMPLE {"floor":false,"p":0.225,"state":"air","tick":9,"trial":1,"velocity":[0.0,1.89666664600372,0.899999976158142],"xyz":[0.0,0.0317716337740421,-0.609954416751862]}
+HOP_SAMPLE {"floor":false,"p":0.25,"state":"air","tick":10,"trial":1,"velocity":[0.0,1.73333334922791,0.899999976158142],"xyz":[0.0,0.0606605261564255,-0.594954431056976]}
+HOP_SAMPLE {"floor":false,"p":0.275,"state":"air","tick":11,"trial":1,"velocity":[0.0,1.57000005245209,0.899999976158142],"xyz":[0.0,0.0868271961808205,-0.579954445362091]}
+HOP_SAMPLE {"floor":false,"p":0.3,"state":"air","tick":12,"trial":1,"velocity":[0.0,1.40666675567627,0.899999976158142],"xyz":[0.0,0.110271647572517,-0.564954459667206]}
+HOP_SAMPLE {"floor":false,"p":0.325,"state":"air","tick":13,"trial":1,"velocity":[0.0,1.24333345890045,0.899999976158142],"xyz":[0.0,0.130993872880936,-0.549954473972321]}
+HOP_SAMPLE {"floor":false,"p":0.35,"state":"air","tick":14,"trial":1,"velocity":[0.0,1.08000016212463,0.899999976158142],"xyz":[0.0,0.148993879556656,-0.534954488277435]}
+HOP_SAMPLE {"floor":false,"p":0.375,"state":"air","tick":15,"trial":1,"velocity":[0.0,0.916666805744171,0.899999976158142],"xyz":[0.0,0.164271652698517,-0.51995450258255]}
+HOP_SAMPLE {"floor":false,"p":0.4,"state":"air","tick":16,"trial":1,"velocity":[0.0,0.753333449363708,0.899999976158142],"xyz":[0.0,0.17682720720768,-0.504954516887665]}
+HOP_SAMPLE {"floor":false,"p":0.425,"state":"air","tick":17,"trial":1,"velocity":[0.0,0.590000092983246,0.899999976158142],"xyz":[0.0,0.186660543084145,-0.48995453119278]}
+HOP_SAMPLE {"floor":false,"p":0.45,"state":"air","tick":18,"trial":1,"velocity":[0.0,0.426666766405106,0.899999976158142],"xyz":[0.0,0.193771660327911,-0.474954515695572]}
+HOP_SAMPLE {"floor":false,"p":0.475,"state":"air","tick":19,"trial":1,"velocity":[0.0,0.263333439826965,0.899999976158142],"xyz":[0.0,0.19816055893898,-0.459954500198364]}
+HOP_SAMPLE {"floor":false,"p":0.5,"state":"air","tick":20,"trial":1,"velocity":[0.0,0.100000105798244,0.899999976158142],"xyz":[0.0,0.19982722401619,-0.444954514503479]}
+HOP_SAMPLE {"floor":false,"p":0.525,"state":"air","tick":21,"trial":1,"velocity":[0.0,-0.0633332282304764,0.899999976158142],"xyz":[0.0,0.198771670460701,-0.429954528808594]}
+HOP_SAMPLE {"floor":false,"p":0.55,"state":"air","tick":22,"trial":1,"velocity":[0.0,-0.226666554808617,0.899999976158142],"xyz":[0.0,0.194993898272514,-0.414954513311386]}
+HOP_SAMPLE {"floor":false,"p":0.575,"state":"air","tick":23,"trial":1,"velocity":[0.0,-0.389999896287918,0.899999976158142],"xyz":[0.0,0.188493892550468,-0.399954497814178]}
+HOP_SAMPLE {"floor":false,"p":0.6,"state":"air","tick":24,"trial":1,"velocity":[0.0,-0.553333222866058,0.899999976158142],"xyz":[0.0,0.179271668195724,-0.384954482316971]}
+HOP_SAMPLE {"floor":false,"p":0.625,"state":"air","tick":25,"trial":1,"velocity":[0.0,-0.716666579246521,0.899999976158142],"xyz":[0.0,0.167327225208282,-0.369954466819763]}
+HOP_SAMPLE {"floor":false,"p":0.65,"state":"air","tick":26,"trial":1,"velocity":[0.0,-0.879999935626984,0.899999976158142],"xyz":[0.0,0.152660563588142,-0.354954451322556]}
+HOP_SAMPLE {"floor":false,"p":0.675,"state":"air","tick":27,"trial":1,"velocity":[0.0,-1.04333329200745,0.899999976158142],"xyz":[0.0,0.135271668434143,-0.339954435825348]}
+HOP_SAMPLE {"floor":false,"p":0.7,"state":"air","tick":28,"trial":1,"velocity":[0.0,-1.20666658878326,0.899999976158142],"xyz":[0.0,0.115160554647446,-0.324954450130463]}
+HOP_SAMPLE {"floor":false,"p":0.725,"state":"air","tick":29,"trial":1,"velocity":[0.0,-1.36999988555908,0.899999976158142],"xyz":[0.0,0.0923272222280502,-0.309954464435577]}
+HOP_SAMPLE {"floor":false,"p":0.75,"state":"air","tick":30,"trial":1,"velocity":[0.0,-1.5333331823349,0.899999976158142],"xyz":[0.0,0.0667716711759567,-0.294954478740692]}
+HOP_SAMPLE {"floor":false,"p":0.775,"state":"air","tick":31,"trial":1,"velocity":[0.0,-1.69666647911072,0.899999976158142],"xyz":[0.0,0.0384938940405846,-0.279954463243484]}
+HOP_SAMPLE {"floor":false,"p":0.8,"state":"air","tick":32,"trial":1,"velocity":[0.0,-1.85999977588654,0.899999976158142],"xyz":[0.0,0.00749389640986919,-0.264954447746277]}
+HOP_SAMPLE {"floor":true,"p":0.8,"state":"recover","tick":33,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.822222222222222,"state":"recover","tick":34,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.844444444444445,"state":"recover","tick":35,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.866666666666667,"state":"recover","tick":36,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.888888888888889,"state":"recover","tick":37,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.911111111111111,"state":"recover","tick":38,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.933333333333333,"state":"recover","tick":39,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.955555555555556,"state":"recover","tick":40,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.977777777777778,"state":"recover","tick":41,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.0,"state":"idle","tick":42,"trial":1,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_TRIAL {"airborne_ticks":24,"airtime":0.416666666666667,"apex":0.199763551237993,"distance":0.375045910477638,"land_collisions":2,"trial":1}
+HOP_SAMPLE {"floor":true,"p":0.0222222222222222,"state":"prepare","tick":0,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.0444444444444445,"state":"prepare","tick":1,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.0666666666666667,"state":"prepare","tick":2,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.0888888888888889,"state":"prepare","tick":3,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.111111111111111,"state":"prepare","tick":4,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.133333333333333,"state":"prepare","tick":5,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.155555555555556,"state":"prepare","tick":6,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.177777777777778,"state":"prepare","tick":7,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":true,"p":0.2,"state":"air","tick":8,"trial":2,"velocity":[0.0,2.05999994277954,0.899999976158142],"xyz":[0.0,0.000224188959691674,-0.24995444715023]}
+HOP_SAMPLE {"floor":false,"p":0.225,"state":"air","tick":9,"trial":2,"velocity":[0.0,1.89666664600372,0.899999976158142],"xyz":[0.0,0.0318352952599525,-0.234954446554184]}
+HOP_SAMPLE {"floor":false,"p":0.25,"state":"air","tick":10,"trial":2,"velocity":[0.0,1.73333334922791,0.899999976158142],"xyz":[0.0,0.0607241839170456,-0.219954445958138]}
+HOP_SAMPLE {"floor":false,"p":0.275,"state":"air","tick":11,"trial":2,"velocity":[0.0,1.57000005245209,0.899999976158142],"xyz":[0.0,0.0868908539414406,-0.204954445362091]}
+HOP_SAMPLE {"floor":false,"p":0.3,"state":"air","tick":12,"trial":2,"velocity":[0.0,1.40666675567627,0.899999976158142],"xyz":[0.0,0.110335305333138,-0.189954444766045]}
+HOP_SAMPLE {"floor":false,"p":0.325,"state":"air","tick":13,"trial":2,"velocity":[0.0,1.24333345890045,0.899999976158142],"xyz":[0.0,0.131057530641556,-0.174954444169998]}
+HOP_SAMPLE {"floor":false,"p":0.35,"state":"air","tick":14,"trial":2,"velocity":[0.0,1.08000016212463,0.899999976158142],"xyz":[0.0,0.149057537317276,-0.159954443573952]}
+HOP_SAMPLE {"floor":false,"p":0.375,"state":"air","tick":15,"trial":2,"velocity":[0.0,0.916666805744171,0.899999976158142],"xyz":[0.0,0.164335310459137,-0.144954442977905]}
+HOP_SAMPLE {"floor":false,"p":0.4,"state":"air","tick":16,"trial":2,"velocity":[0.0,0.753333449363708,0.899999976158142],"xyz":[0.0,0.1768908649683,-0.129954442381859]}
+HOP_SAMPLE {"floor":false,"p":0.425,"state":"air","tick":17,"trial":2,"velocity":[0.0,0.590000092983246,0.899999976158142],"xyz":[0.0,0.186724200844765,-0.114954441785812]}
+HOP_SAMPLE {"floor":false,"p":0.45,"state":"air","tick":18,"trial":2,"velocity":[0.0,0.426666766405106,0.899999976158142],"xyz":[0.0,0.193835318088531,-0.0999544411897659]}
+HOP_SAMPLE {"floor":false,"p":0.475,"state":"air","tick":19,"trial":2,"velocity":[0.0,0.263333439826965,0.899999976158142],"xyz":[0.0,0.1982242166996,-0.0849544405937195]}
+HOP_SAMPLE {"floor":false,"p":0.5,"state":"air","tick":20,"trial":2,"velocity":[0.0,0.100000105798244,0.899999976158142],"xyz":[0.0,0.19989088177681,-0.069954439997673]}
+HOP_SAMPLE {"floor":false,"p":0.525,"state":"air","tick":21,"trial":2,"velocity":[0.0,-0.0633332282304764,0.899999976158142],"xyz":[0.0,0.198835328221321,-0.0549544394016266]}
+HOP_SAMPLE {"floor":false,"p":0.55,"state":"air","tick":22,"trial":2,"velocity":[0.0,-0.226666554808617,0.899999976158142],"xyz":[0.0,0.195057556033134,-0.0399544388055801]}
+HOP_SAMPLE {"floor":false,"p":0.575,"state":"air","tick":23,"trial":2,"velocity":[0.0,-0.389999896287918,0.899999976158142],"xyz":[0.0,0.188557550311089,-0.0249544382095337]}
+HOP_SAMPLE {"floor":false,"p":0.6,"state":"air","tick":24,"trial":2,"velocity":[0.0,-0.553333222866058,0.899999976158142],"xyz":[0.0,0.179335325956345,-0.00995443575084209]}
+HOP_SAMPLE {"floor":false,"p":0.625,"state":"air","tick":25,"trial":2,"velocity":[0.0,-0.716666579246521,0.899999976158142],"xyz":[0.0,0.167390882968903,0.00504556577652693]}
+HOP_SAMPLE {"floor":false,"p":0.65,"state":"air","tick":26,"trial":2,"velocity":[0.0,-0.879999935626984,0.899999976158142],"xyz":[0.0,0.152724221348763,0.020045567303896]}
+HOP_SAMPLE {"floor":false,"p":0.675,"state":"air","tick":27,"trial":2,"velocity":[0.0,-1.04333329200745,0.899999976158142],"xyz":[0.0,0.135335326194763,0.0350455678999424]}
+HOP_SAMPLE {"floor":false,"p":0.7,"state":"air","tick":28,"trial":2,"velocity":[0.0,-1.20666658878326,0.899999976158142],"xyz":[0.0,0.115224212408066,0.0500455684959888]}
+HOP_SAMPLE {"floor":false,"p":0.725,"state":"air","tick":29,"trial":2,"velocity":[0.0,-1.36999988555908,0.899999976158142],"xyz":[0.0,0.0923908799886703,0.065045565366745]}
+HOP_SAMPLE {"floor":false,"p":0.75,"state":"air","tick":30,"trial":2,"velocity":[0.0,-1.5333331823349,0.899999976158142],"xyz":[0.0,0.0668353289365768,0.0800455659627914]}
+HOP_SAMPLE {"floor":false,"p":0.775,"state":"air","tick":31,"trial":2,"velocity":[0.0,-1.69666647911072,0.899999976158142],"xyz":[0.0,0.0385575518012047,0.0950455665588379]}
+HOP_SAMPLE {"floor":false,"p":0.8,"state":"air","tick":32,"trial":2,"velocity":[0.0,-1.85999977588654,0.899999976158142],"xyz":[0.0,0.00755755417048931,0.110045567154884]}
+HOP_SAMPLE {"floor":true,"p":0.8,"state":"recover","tick":33,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.822222222222222,"state":"recover","tick":34,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.844444444444445,"state":"recover","tick":35,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.866666666666667,"state":"recover","tick":36,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.888888888888889,"state":"recover","tick":37,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.911111111111111,"state":"recover","tick":38,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.933333333333333,"state":"recover","tick":39,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.955555555555556,"state":"recover","tick":40,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.977777777777778,"state":"recover","tick":41,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_SAMPLE {"floor":true,"p":0.0,"state":"idle","tick":42,"trial":2,"velocity":[0.0,0.0,0.0],"xyz":[0.0,0.000287846720311791,0.125045567750931]}
+HOP_TRIAL {"airborne_ticks":24,"airtime":0.416666666666667,"apex":0.199666692817118,"distance":0.375000014901161,"land_collisions":2,"trial":2}
+FROG_NATIVE_COMPLETE checks=19736 failures=0

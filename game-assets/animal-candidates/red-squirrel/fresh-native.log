@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+res://assets/animal_lookdev/squirrel-high.glb idle floor_min=0.00000000558794 floor_max=0.00000000558794 motion=0.30691915750504
+res://assets/animal_lookdev/squirrel-high.glb sniff floor_min=0.00000000558794 floor_max=0.00000000558794 motion=0.30789187550545
+res://assets/animal_lookdev/squirrel-high.glb alert floor_min=0.00000000558794 floor_max=0.00000000558794 motion=0.34292954206467
+res://assets/animal_lookdev/squirrel-high.glb tail_flick floor_min=0.00000000558794 floor_max=0.00000000558794 motion=0.41984713077545
+res://assets/animal_lookdev/squirrel-high.glb startle_hop floor_min=0.00000000558794 floor_max=0.04668813943863 motion=0.25685262680054
+res://assets/animal_lookdev/squirrel-normal.glb idle floor_min=-0.0002993355447 floor_max=0.0 motion=0.30691915750504
+res://assets/animal_lookdev/squirrel-normal.glb sniff floor_min=-0.0002993355447 floor_max=0.0 motion=0.30789187550545
+res://assets/animal_lookdev/squirrel-normal.glb alert floor_min=-0.0002993355447 floor_max=0.0 motion=0.34292954206467
+res://assets/animal_lookdev/squirrel-normal.glb tail_flick floor_min=-0.0002993355447 floor_max=0.0 motion=0.41984713077545
+res://assets/animal_lookdev/squirrel-normal.glb startle_hop floor_min=-0.0002993355447 floor_max=0.04659611359239 motion=0.25685262680054
+SQUIRREL_NATIVE_RECOVERY_TEST checks=3536 failures=0

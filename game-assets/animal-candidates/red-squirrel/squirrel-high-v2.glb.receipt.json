@@ -1,0 +1,167 @@
+{
+  "source_url": "https://mint.gg/free-3d-models/red-squirrel",
+  "source_sha256": "78f39e8a2aa0ef9eac6bc5eddbace74834a14993996d8d846ba3cc7734d5d6fa",
+  "tier_sha256": "78f39e8a2aa0ef9eac6bc5eddbace74834a14993996d8d846ba3cc7734d5d6fa",
+  "derived_sha256": "f0951cc61b3329d2f3102a32b3f216537caf5cd747ffe16adbbf21435b38c45d",
+  "license": "CC0 source, studio authored original rig/animation",
+  "bones": 29,
+  "triangles": 18750,
+  "source_pose": "naturally seated upright on hind paws; five-bone bowed tail; startle hop is one-shot in-place, not normal gait",
+  "clips": {
+    "idle": 3.2,
+    "sniff": 1.7,
+    "alert": 1.45,
+    "tail_flick": 1.6,
+    "startle_hop": 0.65
+  },
+  "max_discarded_weight": 0.04971040871146881,
+  "raw_landmarks": {
+    "root": [
+      0,
+      -0.42,
+      -0.12
+    ],
+    "spine": [
+      0,
+      -0.3,
+      0.1
+    ],
+    "chest": [
+      0,
+      -0.15,
+      0.39
+    ],
+    "neck": [
+      0,
+      0.02,
+      0.5
+    ],
+    "head": [
+      0,
+      0.19,
+      0.69
+    ],
+    "jaw": [
+      0,
+      0.02,
+      0.83
+    ],
+    "tail1": [
+      0,
+      -0.48,
+      -0.35
+    ],
+    "tail2": [
+      0,
+      -0.4,
+      -0.66
+    ],
+    "tail3": [
+      0,
+      -0.04,
+      -0.61
+    ],
+    "tail4": [
+      0,
+      0.35,
+      -0.37
+    ],
+    "tail5": [
+      0,
+      0.66,
+      -0.42
+    ],
+    "ear1_l": [
+      0.15,
+      0.39,
+      0.48
+    ],
+    "ear2_l": [
+      0.19,
+      0.59,
+      0.47
+    ],
+    "fore1_l": [
+      0.21,
+      -0.16,
+      0.38
+    ],
+    "fore2_l": [
+      0.23,
+      -0.28,
+      0.51
+    ],
+    "fore3_l": [
+      0.24,
+      -0.22,
+      0.69
+    ],
+    "hind1_l": [
+      0.22,
+      -0.38,
+      0.02
+    ],
+    "hind2_l": [
+      0.28,
+      -0.6,
+      0.22
+    ],
+    "hind3_l": [
+      0.25,
+      -0.77,
+      0.07
+    ],
+    "hind4_l": [
+      0.25,
+      -0.81,
+      0.3
+    ],
+    "ear1_r": [
+      -0.15,
+      0.39,
+      0.48
+    ],
+    "ear2_r": [
+      -0.19,
+      0.59,
+      0.47
+    ],
+    "fore1_r": [
+      -0.21,
+      -0.16,
+      0.38
+    ],
+    "fore2_r": [
+      -0.23,
+      -0.28,
+      0.51
+    ],
+    "fore3_r": [
+      -0.24,
+      -0.22,
+      0.69
+    ],
+    "hind1_r": [
+      -0.22,
+      -0.38,
+      0.02
+    ],
+    "hind2_r": [
+      -0.28,
+      -0.6,
+      0.22
+    ],
+    "hind3_r": [
+      -0.25,
+      -0.77,
+      0.07
+    ],
+    "hind4_r": [
+      -0.25,
+      -0.81,
+      0.3
+    ]
+  },
+  "v1_source_sha256": "6bac3bd07f18e50c37c8f332f2959da96dd7ef3e8429955b09843afc7bed9ca9",
+  "material_revision": "subdued natural red-orange fur toward russet; near-neutral areas preserved; existing skin, mesh and animation buffer bytes unchanged"
+}

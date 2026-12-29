@@ -1,0 +1,16 @@
+{
+  "mobile": {
+    "triangles": 3500,
+    "welded_vertices": 1752,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "degenerate_welded_edges": 0
+  },
+  "close": {
+    "triangles": 17882,
+    "welded_vertices": 8943,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "degenerate_welded_edges": 0
+  }
+}

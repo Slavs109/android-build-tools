@@ -1,0 +1,43 @@
+{
+  "species": "squirrel",
+  "slug": "red-squirrel",
+  "title": "Red Squirrel 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+  "source_page": "https://mint.gg/free-3d-models/red-squirrel",
+  "artifact_url": "https://cdn.mint.gg/owned-artifacts/c7353d62759cf378d80ea4dcc142001d1025e75ff203131ebab5b62e8235946d",
+  "sha256": "78f39e8a2aa0ef9eac6bc5eddbace74834a14993996d8d846ba3cc7734d5d6fa",
+  "page_sha256": "da1b25b4d73a79094f229be853dde16d261a53ec02b1188277fbacbfb35235a7",
+  "bytes": 2772920,
+  "triangles": 18750,
+  "textures": 3,
+  "meshes": 1,
+  "asset_metadata": {
+    "generator": "pygltflib@v1.16.5",
+    "version": "2.0"
+  },
+  "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+  "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+  "previous_attempts": [],
+  "family": "small mammal custom",
+  "images": [
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "name": "orm",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "name": "normal",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    }
+  ],
+  "primitives": 1,
+  "source_vertex_count": 14257
+}

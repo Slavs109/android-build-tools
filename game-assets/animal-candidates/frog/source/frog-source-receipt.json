@@ -1,0 +1,52 @@
+{
+  "species": "frog",
+  "slug": "frog",
+  "title": "Frog 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+  "source_page": "https://mint.gg/free-3d-models/frog",
+  "artifact_url": "https://cdn.mint.gg/owned-artifacts/78a722d967b8329f51cebd7ab95737f0fcf09ebcad9e80dcbce5a57085d02480",
+  "sha256": "14496656613f5ffcf6929ca5e6adfa837188e59a1f928daec19f2048bfca00d9",
+  "page_sha256": "f07d263ab1efe21b2fa3a4b79218f1a50bd47766ed91877ccf6d8d3d3c14ee26",
+  "bytes": 1346080,
+  "triangles": 19530,
+  "textures": 3,
+  "meshes": 1,
+  "asset_metadata": {
+    "generator": "pygltflib@v1.16.5",
+    "version": "2.0"
+  },
+  "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+  "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+  "previous_attempts": [
+    [
+      "green-frog",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "tree-frog",
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "family": "amphibian",
+  "images": [
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "name": "orm",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "name": "normal",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    }
+  ],
+  "primitives": 1,
+  "source_vertex_count": 13182
+}
