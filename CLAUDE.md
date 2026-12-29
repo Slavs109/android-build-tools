@@ -118,3 +118,7 @@ Follow [executable asset pipeline](docs/executable-asset-pipeline.md) and [creat
 
 ## Visual R&D and production economics
 Follow [visual R&D and production economics](docs/visual-rnd-and-production-economics.md): controlled tool pilots, evidence-based sourcing, asset tiers, adaptive animation, contextual behaviors, composition review, cross-game asset contracts, golden scene benchmarking and stopping rules. Prioritize verified reusable deliverables and preserve existing approvals.
+
+
+## Production execution and delivery
+Follow [production execution and delivery](docs/production-execution-and-delivery.md): concrete definition of done, dependency planning, cross-agent handoffs, compatibility matrix, transition and event synchronization tests, early performance budgets, damage systems where appropriate, gameplay-camera reviews and evidence-backed delivery and implementation tracking. Preserve existing approvals and prioritize verified end-to-end pilots.
