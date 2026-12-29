@@ -3,7 +3,7 @@
   "status": "owner_art_direction_approved_integrated_debug_preview_not_release",
   "project": "Slavs109/Hollowmere",
   "branch": "animal-overhaul-review",
-  "commit": "ae52bf900005bb6eff36c4df09dc4fe5d20945b0",
+  "commit": "ebed87e45d83a648e5e28aaff67f236b1de2dbbb",
   "base_main": "6b89af7064909333a995516fc1ecbaaecd9a1c47",
   "approval": "2026-12-28 owner explicitly approved revised natural textured fantasy animal direction; final rig integration and device gates still required",
   "canonical_immutable_source": [
@@ -672,28 +672,12 @@
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/art/duck_floor.json"
     },
     {
-      "path": "assets/animal_revised/MINT_CC0_NOTICE.txt",
-      "git_blob": "6760f8e056e64074d6210646eed2759e7e6df389",
-      "sha256": "a6675d4f54a23e5986f986eca0107b47190e5318a8dd9ee77913ad1ffaac214b",
-      "bytes": 5133,
-      "ownership": "Studio original source or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/assets/animal_revised/MINT_CC0_NOTICE.txt"
-    },
-    {
       "path": "assets/animal_revised/duck_high.glb.import",
       "git_blob": "dbf88f4a5ee3bc16a3d161514a91416cb5b96d6b",
       "sha256": "5a417654d8dfe8c18276dd3a060587ff3a9e3824c93a9896e7f70bca50cf8e5e",
       "bytes": 1216,
       "ownership": "Studio original source or project-scoped documentation",
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/assets/animal_revised/duck_high.glb.import"
-    },
-    {
-      "path": "art/animal_rig_adapter.gd",
-      "git_blob": "2d92cfdfd3b8ff818555143d45a32874026c6f3d",
-      "sha256": "0ee612e828cdd982f2a36f2fdf9a154888727b7eb1ea52a89b869e302f38ea20",
-      "bytes": 17532,
-      "ownership": "Studio original source or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/art/animal_rig_adapter.gd"
     },
     {
       "path": "assets/animal_revised/duck_normal.glb.import",
@@ -816,14 +800,6 @@
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/assets/animals/expanded/pig-close.glb.import"
     },
     {
-      "path": "docs/asset-provenance.json",
-      "git_blob": "026e513b0381ba8b5c0ff089ef42561b5dac3cc7",
-      "sha256": "b7ae1d5a1eaeae15b49e93f9b1a69d9f27f43f9a7a9c041259c78a33746843c4",
-      "bytes": 128200,
-      "ownership": "Studio original source or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/docs/asset-provenance.json"
-    },
-    {
       "path": "studio/wildlife_expanded_persistence_test.gd",
       "git_blob": "ad5789cc68e2be2baccf4ca3953847c4c663e1fb",
       "sha256": "3454d4d15d455255c0670a50d03731f60c79e8accde5f23a4abd2b757d2afa43",
@@ -838,22 +814,6 @@
       "bytes": 4565,
       "ownership": "Studio original source or project-scoped documentation",
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/studio/animal_expanded_capture.gd"
-    },
-    {
-      "path": "export_presets.cfg",
-      "git_blob": "87424e4bde48b6343239dfbcb675458551910b86",
-      "sha256": "81b170db22f4e63957be8acc11547dd8f618c9973b8f23efdfecdd98a3fd3e94",
-      "bytes": 865,
-      "ownership": "Studio original source or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/export_presets.cfg"
-    },
-    {
-      "path": "wildlife/asset_route.gd",
-      "git_blob": "ed0e8b8c60f315806a37682c6fb87375fc63f926",
-      "sha256": "eaf36473bf35eb87ec60776c9d3dc5625f62ee1893910afb1d00baf7e11ab5ed",
-      "bytes": 18159,
-      "ownership": "Studio original source or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/wildlife/asset_route.gd"
     },
     {
       "path": "studio/wildlife_expanded_seed_test.gd",
@@ -976,14 +936,6 @@
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/wildlife/runtime.gd"
     },
     {
-      "path": "main.gd",
-      "git_blob": "e063ec6a056c41af6715efaf0f6584847d69630e",
-      "sha256": "15e33734a7c7f1786fb1ef456dce869ff09a65cb7ba16b48ba3b1b6f50101015",
-      "bytes": 151822,
-      "ownership": "Studio original source or project-scoped documentation",
-      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/main.gd"
-    },
-    {
       "path": "studio/wildlife_expanded_scene_test.gd",
       "git_blob": "086401d58408e08af9e795e8c42732175810f3c1",
       "sha256": "525889f48cad23e61417a834da05c9bde9082412a5fe0554d738bfc47d0cb768",
@@ -1038,6 +990,150 @@
       "bytes": 2874,
       "ownership": "Studio original source or project-scoped documentation",
       "source_url": "https://github.com/Slavs109/Hollowmere/blob/ae52bf900005bb6eff36c4df09dc4fe5d20945b0/docs/ANIMAL_EXPANDED_COMBINED_REVIEW.md"
+    },
+    {
+      "path": "art/animal_rig_adapter.gd",
+      "git_blob": "455348d426a49ff8689afbe064af86a4dcd07551",
+      "sha256": "3fd1bfe8d26a7c108b4b0d7fa68ff93b050b4bfe1c3188974762c9273bb1ffc8",
+      "bytes": 17980,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/art/animal_rig_adapter.gd"
+    },
+    {
+      "path": "wildlife/asset_route.gd",
+      "git_blob": "382368f50cf93ea681b25c17a76492db8f3e7e28",
+      "sha256": "9fea147e8db6e5fc4481cb5a2e92ab184c942a6818d00f29d4cc96cdeee9117a",
+      "bytes": 18849,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/wildlife/asset_route.gd"
+    },
+    {
+      "path": "rpg/effect_visuals.gd",
+      "git_blob": "1cb41af16ec1956a4c4192abafa8be093fdc714e",
+      "sha256": "b4a854e63476e61e0779c5da9acb562cd16fef3d2f26c9cf3be54b923be5777c",
+      "bytes": 8734,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/rpg/effect_visuals.gd"
+    },
+    {
+      "path": "rpg/combat_runtime.gd",
+      "git_blob": "8927e8f5363cdb0013b592e241fabd478488f61f",
+      "sha256": "1735b79aba681edfc90b7bee16e3e880d65a569becdad026d0b3a63022bb97f4",
+      "bytes": 43060,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/rpg/combat_runtime.gd"
+    },
+    {
+      "path": "export_presets.cfg",
+      "git_blob": "4723be2c65f412b603d25d79879c5eece48b7f1c",
+      "sha256": "99519180ca3b34a50c32d3f1830d9a1cdefb0f8da1832375ac4584d95eeba18c",
+      "bytes": 1809,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/export_presets.cfg"
+    },
+    {
+      "path": "main.gd",
+      "git_blob": "2268e09af89df7d15e9605adf0313b00dba8abaa",
+      "sha256": "3e5ce347212da7f5b8b22606a3d35be559311cbfdf4d8f376768d6464a1232be",
+      "bytes": 151954,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/main.gd"
+    },
+    {
+      "path": "docs/INTERNAL_WILDLIFE_APK_REVIEW.md",
+      "git_blob": "0a99df0255006c200f944c3706e538c90c7dd12c",
+      "sha256": "efafd27ae8035940cc64f9568008450815bf262b1ab44fa674fe2c69f5a9b1d7",
+      "bytes": 1993,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/docs/INTERNAL_WILDLIFE_APK_REVIEW.md"
+    },
+    {
+      "path": "docs/REVISED_COMPANION_REVIEW.md",
+      "git_blob": "02248479aa8d13e382fae3a7e9ece6af92918c6d",
+      "sha256": "21cfe499e36a06c8b89b196458f9efbf02473ee519ee8de412ce7cfbd8cde50a",
+      "bytes": 6269,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/docs/REVISED_COMPANION_REVIEW.md"
+    },
+    {
+      "path": "docs/asset-provenance.json",
+      "git_blob": "7d5c9041039e064826f88eaf8427d4780926d5a7",
+      "sha256": "0c4fd500bf580e8aa6a8bf0bc5321b51b30043b6c79c33fb1fe92c81a7bb9163",
+      "bytes": 131371,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/docs/asset-provenance.json"
+    },
+    {
+      "path": "studio/revised_wolf_contact_test.gd",
+      "git_blob": "92629462c429b05255494d29b43b825543c3188f",
+      "sha256": "43d9146b5375d19a945b461fdf045ca91baeba8d3681d7be2c2267fd45e5df17",
+      "bytes": 6886,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/studio/revised_wolf_contact_test.gd"
+    },
+    {
+      "path": "assets/animal_revised/MINT_CC0_NOTICE.txt",
+      "git_blob": "85e4ebf02ec7b3f1fd2604860fc43ebdfd7c1dd6",
+      "sha256": "b1e9dac9c84dd210ef5c55d8a42ba988a6d4cbd200db104ade6acc8e5f922b5b",
+      "bytes": 5965,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/MINT_CC0_NOTICE.txt"
+    },
+    {
+      "path": "studio/revised_companion_visual_test.gd",
+      "git_blob": "6b7aa67f95e1e06b1a3523e20c99dd8c702362bb",
+      "sha256": "54cb468bbb592d058f1d1ecd93d3d1c8d1aa840f4f017d49eaba1658ef607234",
+      "bytes": 11228,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/studio/revised_companion_visual_test.gd"
+    },
+    {
+      "path": "assets/animal_revised/beagle_v4.glb.import",
+      "git_blob": "503897fee106a14d1aa6ad768652135b5895827a",
+      "sha256": "969aac58b372fbb7d048f606951572da05c99e2dc593765368ec23ccbd29269c",
+      "bytes": 1217,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/beagle_v4.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/beagle_v4_mobile.glb",
+      "git_blob": "605b3fdead3206bca77dc5ef4d7c53e9a6dd5a39",
+      "sha256": "0f2d515afdb0ab3c6ecc726e240de23b2a7536f4a9346afb18744a2ba6941c8d",
+      "bytes": 2182700,
+      "ownership": "Exact CC0 static source geometry and texture; original studio fitted rig and authored motion",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/beagle_v4_mobile.glb"
+    },
+    {
+      "path": "assets/animal_revised/beagle_v4.glb",
+      "git_blob": "30204eb476773b27a9eb340e1657c07c2672774e",
+      "sha256": "9dc0a1c990c638dfac68586958719c0a22a53354539e8ecd651d69e65b0faf07",
+      "bytes": 2375340,
+      "ownership": "Exact CC0 static source geometry and texture; original studio fitted rig and authored motion",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/beagle_v4.glb"
+    },
+    {
+      "path": "assets/animal_revised/wolf_mature_v2_mobile.glb.import",
+      "git_blob": "d38011e55c97eb703fa0d319d1bac5f32f116616",
+      "sha256": "9243a3867d26cbfd2886734c4927fa8226083797598dc711d99f4fbf47065b78",
+      "bytes": 1253,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/wolf_mature_v2_mobile.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/beagle_v4_mobile.glb.import",
+      "git_blob": "6d7e8a4da3f9ee28c501d7cda701faf9df0a5f22",
+      "sha256": "c6b0f10d25213d8bf2d3466b1cf92a9ec2d0bfebcb85d611804878ee0637eb84",
+      "bytes": 1237,
+      "ownership": "Slavs109 studio original or project-scoped documentation",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/beagle_v4_mobile.glb.import"
+    },
+    {
+      "path": "assets/animal_revised/wolf_mature_v2_mobile.glb",
+      "git_blob": "ecc7f2f8baf389db0cd7f206b7ba04213fb16cda",
+      "sha256": "b8bd0ee111e2081351fef409e47bdb17aee61cef89e431954e450b4935e10bc0",
+      "bytes": 4343140,
+      "ownership": "Exact CC0 static source geometry and texture; original studio fitted rig and authored motion",
+      "source_url": "https://github.com/Slavs109/Hollowmere/blob/ebed87e45d83a648e5e28aaff67f236b1de2dbbb/assets/animal_revised/wolf_mature_v2_mobile.glb"
     }
   ],
   "upstream_motion": {
@@ -1073,7 +1169,7 @@
     "external_source_animation_checks": 5439,
     "full_rig_adapter_checks": 2598,
     "source_species_profiles": 40,
-    "actual_integrated_species": 10,
+    "actual_integrated_species": 12,
     "android_device_verified": false,
     "production_release": false,
     "preview_sidecar_persistence_checks": 24,
@@ -1085,7 +1181,7 @@
     "fox_high_normal_inspection_checks": 6,
     "seeded_layout_pairs": 7,
     "revised_game_campaign": "35/35, 0 falls/stalls/unreachable, player save roundtrip, escort and Watch",
-    "source_asset_records": 129,
+    "source_asset_records": 132,
     "desktop_matched_primitive_delta_percent": {
       "square": -2.07,
       "sheep": -5.07,
@@ -1102,7 +1198,9 @@
       "elk",
       "goat",
       "pig",
-      "boar"
+      "boar",
+      "dog (existing beagle companion)",
+      "wolf (existing RPG summon visual only)"
     ],
     "original_dog_preserved": true,
     "original_regression_suites": 44,
@@ -1123,12 +1221,26 @@
     "expanded_scene_checks": 57,
     "expanded_fresh_save_checks": 9,
     "expanded_inspection_checks": 12,
-    "combined_campaign": "35/35, 91 HP, no stalls/falls/unreachable; before only subsequent modal/namespace repairs"
+    "combined_campaign": "35/35, 91 HP, no stalls/falls/unreachable; before only subsequent modal/namespace repairs",
+    "companion_paired_checks": 436,
+    "actual_wolf_contact_checks": 14,
+    "exact_final_campaign": "35/35, 61 HP, escort attempt1/2 waves/courier68, watch, two raiders, respawn/save roundtrip, no falls/stuck/unreachable",
+    "private_review_apk": {
+      "package": "com.slavs109.hollowmere.wildlifereview",
+      "version": "1.0.0-wildlife-review",
+      "version_code": 13,
+      "size": 172684460,
+      "sha256": "9900fb09e073a2e0c021310b73ef0ada7e16d1590928c6c9601ae0d5bba0a0a8",
+      "certificate_sha256": "6d598ac5b912b664280aa3fb2901db98e8bca27132ab57193931100edefdf150",
+      "crc_entries": 494,
+      "desktop_compiled_no_flags_activation_checks": 29,
+      "android_native_verified": false
+    }
   },
   "parity": {
     "codex": "Read pinned Hollowmere docs, stage candidates only, run studio/run_wildlife_preview_tests.sh (Godot 4.8), same source and license audit.",
     "claude_code": "Identical pinned Hollowmere docs, same source, tests, approval gate and local free tooling. Do not auto-promote art. No third-party provider, runtime plugin or paid service activated."
   },
-  "storage": "Actual revised, expanded and aquatic game source canonical at immutable review commit. Reusable original sheep/hen, green dragon, giant spider and grizzly normal GLBs/author scripts are stored in this studio review branch. Remaining candidate rigs are not certified game-ready until actual world integration and mobile QA. Main remains untouched.",
-  "previous_source_commit": "7afc3d549243482c3a92fe59652ba641d8fca725"
+  "storage": "Actual revised, expanded, aquatic and companion game source immutable at review commit. Signed private separate-package APK passed desktop compiled payload activation and integrity; no native Android or public release. Shared original reusable assets staged independently. Main RC10 untouched.",
+  "previous_source_commit": "ae52bf900005bb6eff36c4df09dc4fe5d20945b0"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner_direction": "approved revised natural textured art; exact asset and runtime validation still required",
-  "project_review_commit": "ae52bf900005bb6eff36c4df09dc4fe5d20945b0",
+  "project_review_commit": "ebed87e45d83a648e5e28aaff67f236b1de2dbbb",
   "species": [
     {
       "species": "dog",
@@ -9,7 +9,7 @@
       "source_slug": "beagle-dog",
       "source_sha256": "eef311094e3db110c6f2dfae757e042ab1e96f3c138b716019f0d7f074f2387e",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route",
       "tested_tiers": [
         {
           "file": "beagle-mobile-v4.glb",
@@ -22,7 +22,7 @@
           "bytes": 2375340
         }
       ],
-      "limits": "original compact dog live; beagle candidate ordinary gait; sit/eat/drink residual deformation blocked"
+      "limits": "Actual opt-in beagle companion role and native ordinary gait, original needs and save behavior verified. No sit/eat/drink visual claims; physical Android pending."
     },
     {
       "species": "cat",
@@ -276,7 +276,7 @@
       "source_slug": "gray-wolf",
       "source_sha256": "d1406aaa131ce0f1df333f97f3b42ec08e78f0d697a2da44c7e9b03e6d3e3e33",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route_summon_only",
       "tested_tiers": [
         {
           "file": "wolf_mature_mobile_8weight.glb",
@@ -289,7 +289,7 @@
           "bytes": 3435904
         }
       ],
-      "limits": "native five clips, measured floor/weight, separate live summon and wildlife route pending"
+      "limits": "Actual existing wolf RPG summon appearance and motion only; paired combat traces identical and native world paw contact verified. No wild wolf spawn, bite visual or new gameplay claim."
     },
     {
       "species": "bear",
@@ -578,9 +578,20 @@
       "source_slug": "frog",
       "source_sha256": "14496656613f5ffcf6929ca5e6adfa837188e59a1f928daec19f2048bfca00d9",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "rig_work_in_progress",
-      "tested_tiers": [],
-      "limits": "Actual 21-joint native and Jolt hop proof, source fused platform rejected; corrected topology retest underway. No live world spawn or swim."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "frog-mobile.glb",
+          "bytes": 1997896,
+          "sha256": "c679b5cfcb7b8aacb1110031235e8d9426b8a23cc26fd3fdf8cf36fa1d4cd2c8"
+        },
+        {
+          "file": "frog-close.glb",
+          "bytes": 4389424,
+          "sha256": "d680f1c4a374afc1fbf3c8de2b093d6d81d5e5b4a874ecfe966a56064c178467"
+        }
+      ],
+      "limits": "Authentic CC0 frog corrected base topology, 21 joints, actual Jolt physical hop and 19736/0 native. No pond world spawn or swimming."
     },
     {
       "species": "turtle",
