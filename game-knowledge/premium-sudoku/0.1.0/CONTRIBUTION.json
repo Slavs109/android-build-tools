@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "project": "Slavs109/Sodoku",
+  "branch": "premium-sudoku",
+  "commit": "0e32611a54b6e7d9d619eb3a7618deb8dac99973",
+  "tree": "bec8062ebc0b1cb69da1dbe158c24128891efba2",
+  "status": "master candidate, prototype owner approval pending; not a release",
+  "canonical": "source project",
+  "reusable_engine": "game-core/sudoku-classic/0.1.0",
+  "shared_asset_kit": "game-assets/premium-sudoku-royal/0.1.0",
+  "exception": "Project-specific UI, native wrapper, build, screenshots and copied OFL fonts maintained as exact source references to avoid divergence and duplicate distribution; every blob registered. Private preview signing key excluded.",
+  "verified": "13 Node tests, 20 actual browser assertions, signed internal package v2/v3; native device checks pending.",
+  "files": [
+    {
+      "path": "premium-sudoku/.agents/skills/studio-resource-router/SKILL.md",
+      "git_blob": "b5e68987f18b10dc2c3924aa2678b0d14b2c90da",
+      "sha256": "777190b80d4442b22c0ef57287923ac37b4b3d296258482e3ef6d0807991602d",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.agents/skills/studio-resource-router/SKILL.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.claude/skills/studio-resource-router/SKILL.md",
+      "git_blob": "b5e68987f18b10dc2c3924aa2678b0d14b2c90da",
+      "sha256": "777190b80d4442b22c0ef57287923ac37b4b3d296258482e3ef6d0807991602d",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.claude/skills/studio-resource-router/SKILL.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.gitignore",
+      "git_blob": "4d936723b3ab0954abc4393ff1b913c938850dc8",
+      "sha256": "deaeca0e521bc918771981a5bf155f733110e588376bfa897038a1300013cbea",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.gitignore",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.maestro/classic.yaml",
+      "git_blob": "3b3108b44d562b5a1ac262af64fe1d7673c3b2b0",
+      "sha256": "642be3c2dbc6a137a92fc61b4c8114535761b39e7e5bc1c1694d8c32115c6ba3",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.maestro/classic.yaml",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.studio/authoring/audio_original.py",
+      "git_blob": "0054ef7b0f1186714813d2f1cf39df11538887f9",
+      "sha256": "f0e21be97b88295eb894e41ae93ff0bc885cd8175bf8b0005a98376a6f8b2892",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.studio/authoring/audio_original.py",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.studio/authoring/materials.py",
+      "git_blob": "dfcf91b2305bd05f7e349b2c44628bbac1d3bbfa",
+      "sha256": "1696c960eb1744e541259f62ce94b177e3c879196d4fadee9a721475344da01f",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.studio/authoring/materials.py",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.studio/build-preview.sh",
+      "git_blob": "8b6e713a72000e4590cd1551c61316ad1eb32e02",
+      "sha256": "bc86cc5218b5627729da792641f99dba2e243f7663ca7091e6e513ce0e9b1d06",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.studio/build-preview.sh",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.studio/resource-profile.json",
+      "git_blob": "74e0cff5162650477d1f4e87633b89f06bd392e6",
+      "sha256": "00392721c695a2dc04509d7db5ddf25cbe6a8366106ac20573348213b8082c5c",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.studio/resource-profile.json",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.studio/resource-router.py",
+      "git_blob": "36d26c8a6b825475f2341ec37ce39ffecab81c74",
+      "sha256": "399be2b94356416a8e666e4eab48e7ac337e40d64653568ec37972370fe6020d",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.studio/resource-router.py",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/.studio/resource-routes.json",
+      "git_blob": "98ae67a5591e20ade24b57ca4438770f71cff30c",
+      "sha256": "02286a5df596465078329ad1cd1c05fe7173262014056937dca70a07cef0f9aa",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/.studio/resource-routes.json",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/AGENTS.md",
+      "git_blob": "06d43072a2347e491d596ff8e36b2f818b93ba67",
+      "sha256": "b34533b0ea3f0e2b6cab8b973e765e678965f0da2e2581f999b45f51659065c4",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/AGENTS.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/ART_BIBLE.md",
+      "git_blob": "c3d98be496523f4ae73abdf3828be18b6eaeb324",
+      "sha256": "7d3cbd59e2c6684837416edb67b8fe2ff5327789e884065a63309f9f88dca03e",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/ART_BIBLE.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/CLAUDE.md",
+      "git_blob": "26b93bcf6e4c9a64362f9f6333dbdafd2040996d",
+      "sha256": "7aa67e3d4d6feeb829954817ed721a177793a5edf3a4e0faeda6fac9ec30b1de",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/CLAUDE.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/GAME_ASSETS.csv",
+      "git_blob": "03bb5c00b00e90d2158d023cbc9ef2a483ab2b03",
+      "sha256": "0317a7426dfc995c7fc89aa24c66275f81a460148ae248e91099c44244f538ed",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/GAME_ASSETS.csv",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/GAME_DESIGN.md",
+      "git_blob": "9fca09817e027816d5855483bfbc881db5f5fb9c",
+      "sha256": "83fc6fd97f02e626329606fae5a3dea711bf7786c94d5f0f62ac29edab049dfb",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/GAME_DESIGN.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/PROJECT_STATE.md",
+      "git_blob": "f14f0363491bd38c91b607f15149ed5b49fbd694",
+      "sha256": "1e157dfc2b9bd24bb1c383058bb106df99970310d4ba05467a3f0119ebbe1a90",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/PROJECT_STATE.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/README.md",
+      "git_blob": "b009e4a3ee6d8a9ba817b274e6ab2a55147d6c49",
+      "sha256": "515cd5f9d42660f13c4b4de4c9719ddb8cf20e5c6b899b7f1d421499cadc76db",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/README.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/REFERENCES.md",
+      "git_blob": "08f04eeef4395e13cf4c8eb66a04a16c56bc08db",
+      "sha256": "456299a6dab743bebeb05ffd271d094333bed2498584b8c25e94fb94986974e8",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/REFERENCES.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/TEST_REPORT.md",
+      "git_blob": "578542e514635f3cbdca6e780cd9abd416e766f6",
+      "sha256": "ad843e31ad544b32ceab48dba0cc1ddc13da938339013af92eebe11ca7e5f818",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/TEST_REPORT.md",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/build.gradle",
+      "git_blob": "fa4740e933b1cb392316685e417c03ba26f31498",
+      "sha256": "dda099d0c66d9f44cbbfd61bf1f217facc98e68d6217073d28bb156692529097",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/build.gradle",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/AndroidManifest.xml",
+      "git_blob": "cc74e6f84f1c65be64f9c71cea481f9278f5492d",
+      "sha256": "f2c871879835c935f1555380c0d29b69595301c01d7bfab3e5e87c50340a0593",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/AndroidManifest.xml",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/app.js",
+      "git_blob": "0bb0f043ee058831918305dfc8e2325a76740a2f",
+      "sha256": "8711171578c40ce45a00ec28d0b47eec628674eabb80a56f5fa0f1d7ca7b6463",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/app.js",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/art/ivory.webp",
+      "git_blob": "874e719145eccabefad42a725c3a58c4628007b9",
+      "sha256": "ae98f368ca33926edb45362a44d47453e49fad01646f2d7851b96aa19a4b0a87",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/art/ivory.webp",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/art/walnut.webp",
+      "git_blob": "ee949ece26724a65696ccb6186d2e0560382bccd",
+      "sha256": "00f2c679c320c9b66e33f8a28492f0dcbb12a42e4565683cdf059482b8ad4b93",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/art/walnut.webp",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/audio/fireplace.ogg",
+      "git_blob": "e643111e1c889b6450eef98e08907db9f40f3a48",
+      "sha256": "7423df9282e80befd38d106491402c63b5d793b48bec68b8910b2b9029a3a0a3",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/audio/fireplace.ogg",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/audio/music.ogg",
+      "git_blob": "58341c2a543e69c00d28ed375acb22946e381c73",
+      "sha256": "19f389a034f9811a9f17f4425c777625bfa6a1a5e1e8a205baef88fc45432904",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/audio/music.ogg",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/engine.js",
+      "git_blob": "9b762aa2a990795db70233c99f358b4b664e9398",
+      "sha256": "2dc0bd6ca0f7aeebe0a81dd14e7ef30b3016441d2a669d2fe951874004ff89ef",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/engine.js",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/fonts/atkinson.woff2",
+      "git_blob": "a9ca4bd6ffda7092b397871cd3b5ad38a372046d",
+      "sha256": "18b2a1a39a2fa298b0ba5390aca68462669826c90925656f1c1f6796e0e1bbaf",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/fonts/atkinson.woff2",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/fonts/atkinsonhyperlegiblenext-OFL.txt",
+      "git_blob": "88955733b80000358ef3e5521f3369b276e066a9",
+      "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/fonts/atkinsonhyperlegiblenext-OFL.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/fonts/fraunces-OFL.txt",
+      "git_blob": "22fa7ce5733434d0c634f6e55116f410858e938c",
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/fonts/fraunces-OFL.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/fonts/fraunces-latin-opsz-normal.woff2",
+      "git_blob": "cb295bf0e09bde54e1846be5553ddcf0e089e680",
+      "sha256": "7234ed860a9cc83045413c4faee63c960a8f2d1917adcf728119307d56e0d783",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/fonts/fraunces-latin-opsz-normal.woff2",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/index.html",
+      "git_blob": "750e93c3176d6d1b014b382c18e4d6d564f12866",
+      "sha256": "ea7f8bfe975c84c300c4fd851a70eebd9ee9818ae0dcef17b21976d3243c02e9",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/index.html",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/state.js",
+      "git_blob": "96e35d3294aa8a61067e03829e39c5b1fc15aac5",
+      "sha256": "4f844c7ca752395083af04aa328ee961d4584272860b67aff5f834b9c8d1dbb8",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/state.js",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/assets/style.css",
+      "git_blob": "6915d4cdcedc446799ce9098027e992832c46d6d",
+      "sha256": "60fb92da1016197de49d30db6d892d64fad66edab1ee8cf2c5672f24f9942179",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/assets/style.css",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/java/com/slavs109/premiumsudoku/MainActivity.java",
+      "git_blob": "94aa79759b32deb1bb9c9a351021ce80ee795b57",
+      "sha256": "4fddbb786c71408f4fdc27ed791301141a0f49922c3910a05c2c571baeb023b1",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/java/com/slavs109/premiumsudoku/MainActivity.java",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/app/src/main/res/drawable/ic_app.xml",
+      "git_blob": "d38026327a434da849b4b57bfed9fb7e1527c455",
+      "sha256": "aff566984e27fbdfcd32de01877cf2fe914c4df095f5e93962e1c8376846aeac",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/app/src/main/res/drawable/ic_app.xml",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/build.gradle",
+      "git_blob": "e5ce0d95c7f5f20385cd3f1bbfe77db777662d94",
+      "sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/build.gradle",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/01-home-portrait.png",
+      "git_blob": "6ba5aa8ad87293620b99caffb3df6e648044361b",
+      "sha256": "eb51d514f3e53adcabac7312b4341c9eea0ef155652f936dfff9541f22235a8c",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/01-home-portrait.png",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/02-board-portrait.png",
+      "git_blob": "732ea8f3eab6236d76491274977c8b561b8e896a",
+      "sha256": "a22c4ac74033262de3b1a139d4a7de631b31d70a9449724aa15ac2215ae15449",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/02-board-portrait.png",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/03-explained-hint.png",
+      "git_blob": "5e1c5ca9982f01fa44ec83c33d1018757b94f936",
+      "sha256": "f7d556a0b3bb8aa8bbbba67ba1bf8a1af02fc3274ce08267fc3d6b6698e14c5c",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/03-explained-hint.png",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/04-settings-es.png",
+      "git_blob": "2ea46422db94fefb113d3ed6c890bd319595f15f",
+      "sha256": "78f3743e907e798b595469717fc354f98d2b332a8aeca6c1f5503d38dca5b482",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/04-settings-es.png",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/05-landscape-es.png",
+      "git_blob": "404c2bc4179eb2064649bb0a9cb4f829b8694eb8",
+      "sha256": "8a4722753fd07994e623457563c10401d266b03f9e0fe4405b583d27be48aaae",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/05-landscape-es.png",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/06-victory-portrait.png",
+      "git_blob": "8ccf3f3c147a8332e9748d081b397a0cf71e446a",
+      "sha256": "dd5dc72a8484a5b499d1916f839165a0c05696c44e7814d277b53d0f39ef5a94",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/06-victory-portrait.png",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/apk.sha256",
+      "git_blob": "f48b5cadf3753b8ee7dd7783b3be7b4574db04f5",
+      "sha256": "4ff6ebe3e01322457cfe51293005807164c4b1d5ab05655176740018efaa2e0e",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/apk.sha256",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/badging.txt",
+      "git_blob": "4a0da719d13cad25f12ca928e376b918eb5ac56e",
+      "sha256": "b3058c50bcf6db5ce717f6c1233294d74d15b7bd4cb0bab16e1089428281b992",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/badging.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/browser-results.json",
+      "git_blob": "cf56535a5f4a050fc66802cfc286621601bc1e31",
+      "sha256": "ddbc97a31cec8c0e80894bd3c149684a57a3b94639852b15d8ed43dc9760458f",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/browser-results.json",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/build.log",
+      "git_blob": "ea700c6bf7a5e14d7e3d0c54434f25cebd899c02",
+      "sha256": "897545cb77ec6d4c8a8bbfe72b83ad080d9bfbeabb689a835ef46d8292d23f63",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/build.log",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/node-tests.txt",
+      "git_blob": "edaeb490b8c1e04159dab3759c50089a2b2c018a",
+      "sha256": "52c1ee7f4499f36722178eed4dd004a5a315bb929c330d9c865507ab5b9ce3b5",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/node-tests.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/permissions.txt",
+      "git_blob": "931f5c7646a6d337f89f3f3be766d64ae1bc3322",
+      "sha256": "62b111cbf45f27fc012f03b20c3fdef484bf41ac6664d842f27750b5a78acf18",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/permissions.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/resource-router.txt",
+      "git_blob": "8c0af731bb3a38fd3117f3bc16c3bb614566a277",
+      "sha256": "e0d3ae5460a85699b40216c1a25070ccd6cf968933fa0dd55481173a1e8f0a96",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/resource-router.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/signature.txt",
+      "git_blob": "9ffc6d3cbfbdeded77ec381c3a221a4bdc32f5c0",
+      "sha256": "55522d174e02383618098a6b892d743daeae3aec9073e7967d3673ee83128aab",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/signature.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/evidence/zip-integrity.txt",
+      "git_blob": "d09ea450a5caafa9316056f14a28e6007f31a88c",
+      "sha256": "2479ff779c050a2d0bec615cda1350a26828c4450e27cf0c7edaf74b3e6e2dfd",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/evidence/zip-integrity.txt",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/game-workflow.json",
+      "git_blob": "aa8f5717079a2f12c7f44f3bd7482dd1a81fe0e3",
+      "sha256": "031168a94e00f6229b0359a49c1bbd85730e78d7ab3c9ff5abf71d31b5f8e248",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/game-workflow.json",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/gradle.properties",
+      "git_blob": "3c5e11311bd5f328c2ef0eef1cf06eda2eaf7eae",
+      "sha256": "4d4c82226865844bdc85391d907a383da4a35d3a3f5348985d5ec3997ab932fe",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/gradle.properties",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/settings.gradle",
+      "git_blob": "53d38dc8153da2f391701de56be010d8c03be11f",
+      "sha256": "f82083a3ec7e280d0e44cb7d3710863a55176dc14b8ac40fb718bebb95455585",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/settings.gradle",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/tests/browser/master.cjs",
+      "git_blob": "07512c8687641be61ae74cf4520c8199dad61209",
+      "sha256": "e920640f16fabe392e5439be4cc215de1f4ecda20c0587dbc62f38cc796be12e",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/tests/browser/master.cjs",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/tests/engine.test.cjs",
+      "git_blob": "80d247ecc3c47df41b0610f020aa021d3959e493",
+      "sha256": "f53ddb080cf786a58cdd1f3c89721eb64fc48ffdb66bde8537bde8c8c65002f0",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/tests/engine.test.cjs",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    },
+    {
+      "path": "premium-sudoku/tests/state.test.cjs",
+      "git_blob": "7b3e90acd783cbfb46aac8386404fbb9c72c9f90",
+      "sha256": "29115d87be55d6a9d833d3bf76f3ec2c5e1202faa877646aac8f77055e3becfa",
+      "immutable_reference": "https://github.com/Slavs109/Sodoku/blob/0e32611a54b6e7d9d619eb3a7618deb8dac99973/premium-sudoku/tests/state.test.cjs",
+      "verification": "master candidate; see exact test report",
+      "rights": "studio project; embedded OFL font and third-party router licenses preserved in canonical source"
+    }
+  ]
+}
