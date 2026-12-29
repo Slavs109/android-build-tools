@@ -94,3 +94,7 @@ For compatible approved humanoid work, consult [the shared MakeHuman and MPFB2 r
 
 ## Mandatory independent AI gameplay testing
 For every meaningful game build, follow [AI playtesting standard](docs/ai-playtesting-standard.md). Run applicable player-persona, engine regression, installed APK, visual and performance tests; record reproducible evidence and fix confirmed in-scope defects before release. Claude and Codex use the same role definitions and evidence, with scripted fallback when AI runtimes are unavailable. Candidate tools require verified source, license, security and compatibility before adoption. Preserve existing stage approvals and release gates; never equate automated gameplay with human enjoyment.
+
+
+## Mandatory art and animation preproduction
+Follow [art and animation preproduction](docs/art-animation-preproduction.md) for compatible new games and major visual updates. Front-load reference targets, art bible, golden master assets, modular rig/equipment contracts and a reusable asset test gym. Parallelize reversible art and gameplay experiments, but require approved in-engine vertical-slice samples before batch production. Use identical Claude/Codex roles, independent visual and motion review, measured mobile budgets and shared asset contribution. Preserve existing stage approvals, art direction and release gates.
