@@ -1,0 +1,53 @@
+{
+  "project": "Slavs109/Sodoku",
+  "branch": "premium-sudoku",
+  "source_commit": "a3ebcb2ad7284158481496c638d672d6e4153408",
+  "source_tree": "74de5de1b8245ce2b110352043e9e51afd88a750",
+  "version": "0.1.2-master",
+  "checks": {
+    "node": 21,
+    "browser": 43,
+    "independent_hard_hints": {
+      "seeds": 30,
+      "applied_moves": 1923,
+      "logical_eliminations": 242
+    }
+  },
+  "signed_apk_sha256": "cf14ee87693b7ef7e522fcd2e1bb809b37d62ad018416481f41c37ce5335cd15",
+  "license": "Original studio code; old Arcade untouched",
+  "status": "development master, Android runtime and owner approval pending",
+  "components": [
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/app/src/main/AndroidManifest.xml",
+      "sha": "ccdccda633970310502e80a35b41571b22354952"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/RELIABILITY_REVIEW_REPAIR.md",
+      "sha": "e2c3b56eda5d2e23edd4ef088811a5e7a7da210f"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/app/src/main/assets/app.js",
+      "sha": "7ef655d3322bdf685a5dfa3b5c7407bdcb631495"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/app/src/main/assets/engine.js",
+      "sha": "6465b72d2612c50a8a629b2a42f58ed512212914"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/app/src/main/java/com/slavs109/premiumsudoku/MainActivity.java",
+      "sha": "318965b60c171efcd515950c09806dc79b5d0ab8"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/app/src/main/assets/state.js",
+      "sha": "cdf1e3c72b95c9011c55052710f5b2802541a442"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/tests/browser/master.cjs",
+      "sha": "4a73a8732369378efa65624838ae175b85ac3b75"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.1.2/components/tests/state.test.cjs",
+      "sha": "58ca6fa95b14524a5db9ec00b6a6d8cbd83182c7"
+    }
+  ]
+}
