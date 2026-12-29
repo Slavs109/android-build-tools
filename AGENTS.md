@@ -195,3 +195,7 @@ Follow [premium visual foundation](docs/premium-visual-foundation.md) for compat
 
 ## Studio visual engine and reference fidelity
 Follow [studio visual engine](docs/studio-visual-engine.md): measure actual model fidelity to approved references, reuse professional character production and motion capture workflows, standardize anatomy, hair, clothing, interaction animation, environmental kits and rendering profiles. Enforce technical asset gates and evidence-based visual defect backlog. Extend Sprite-studio and the shared test gym toward a verified showcase APK, starting with one approved character and scene. Preserve all existing approvals and Claude/Codex parity; do not claim planned systems are implemented.
+
+
+## First-build acceleration and continuous standards improvement
+Follow [first-build acceleration](docs/first-build-acceleration.md). Bootstrap from verified shared modules, use visual DNA and animation grammar, asset sourcing, semantic environments, VFX/audio/UI libraries, early profiling, selective comparative review, shared learning and evidence-backed dashboards. When the owner asks “what else” in studio improvement discussions, propose new actionable improvements and commit them to shared standards without waiting for a separate Add. Preserve existing approvals and distinguish documented requirements from implemented systems.
