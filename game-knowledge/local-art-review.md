@@ -1,0 +1,13 @@
+# Local art review v1
+
+The canonical studio-owned implementation lives in android-build-tools under studio-runtime/control/lab. Git records the introducing commit and author. No independent redistribution license is granted for new studio code. Claude and Codex use the same localhost /lab/ interface and JSON evidence.
+
+Compare two versions with orbit, zoom, mesh toggles, tint, texture visibility, morph weights, skeleton overlay and animation clips. Export each outfit, weapon or armor option as a named mesh, or export separate model versions. Animals and creatures use the same GLB workflow. Use trusted self-contained GLB files up to 64 MiB with embedded PNG/JPEG textures. External buffers, Draco, Meshopt and KTX2 decoders are unsupported. Keep model complexity reasonable for integrated graphics. Use a browser with WebGL2.
+
+Select Pending to request a review. Record reviewer and rationale in notes and use Approved or Rejected for the exact displayed variation. These are local artistic decisions and do not publish or edit originals. The append-only UI stores decisions and model revisions by SHA-256 in IndexedDB for this browser profile and origin. Other machines and other origins have independent data. Browser cleanup or quota eviction can remove drafts. Export JSON and archive original GLBs separately with the asset passport. JSON includes configuration and digest, without file bytes. Technical, licensing, mobile and production gates remain separate.
+
+The included CC0 Army Chess example is copied unchanged from Slavs109/Sodoku commit 1b9c67e441104f57622cc8baef35f7169a4d3162 at app/src/main/assets/chess/army-models.js. Source SHA-256 is 37477a8d1c7ed6774b59318573ac9f1f23e6aa563167ec791acc761c44193ed7. See art/army-chess/ARMY_CHESS_ASSETS.md and create-army-models.py there for licensing and editable source. The six static figures have no skin or clips. Lab lighting and palette are preview settings.
+
+The checked-in offline lab.js bundles source.js and three 0.180.0 under the adjacent MIT notice. To rebuild, install three@0.180.0, esbuild@0.25.12 and playwright-core@1.56.1 into a separate npm prefix with --ignore-scripts. Set NODE_PATH to that prefix's node_modules and run node build.cjs then node test.cjs from the lab directory with Chrome installed. Serve only index.html, lab.css, army-models.js and lab.js for runtime. No external service is required.
+
+Local Chrome smoke tests with a temporary profile and software rendering passed for both panels, mesh visibility, review persistence, switching miniatures, GLB upload, clip pause and revision reload. Rigged characters, production textures, morphs, artistic fidelity and physical GPU performance still need representative assets and independent review.

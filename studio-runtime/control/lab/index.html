@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art review · Slavs109</title><link rel="stylesheet" href="lab.css">
+<script defer src="army-models.js"></script><script defer src="lab.js"></script></head>
+<body><header><a href="/">← Studio</a><span>SLAVS109 &nbsp; / &nbsp; ART DIRECTION</span></header>
+<h1>Asset comparison</h1>
+<p>Drag to orbit · Scroll to zoom · Drop a self-contained GLB on either model to compare characters, creatures or gear.</p>
+<main></main>
+<template><section>
+<div class="row"><b></b><select aria-label="Asset version" class="versions"></select><label class="button">Import GLB<input hidden type="file" accept=".glb"></label></div>
+<div class="stage"></div>
+<output></output>
+<div class="row"><label><input type="checkbox" class="rig"> Rig</label><select class="clips" aria-label="Animation"></select><button class="play">Pause</button><button class="reset">Reframe</button></div>
+<details><summary>Equipment, materials &amp; morphs</summary><div class="parts"></div></details>
+<textarea placeholder="Review notes and reviewer name" aria-label="Review notes"></textarea>
+<div class="row"><button>Pending</button><button>Approved</button><button>Rejected</button></div>
+</section></template>
+<h2>Decision history</h2><p>Local to this browser and address. Decisions cover the recorded appearance only. Original files stay unchanged.</p>
+<button id="export">Export review JSON</button><ol></ol></body></html>
