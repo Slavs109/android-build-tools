@@ -19,7 +19,7 @@ function Invoke-Checked($program,[string[]]$arguments){
  $ErrorActionPreference="Continue"
  & $program @arguments 2>&1 | ForEach-Object { "$_" } | Tee-Object -FilePath $log -Append
  if($LASTEXITCODE){throw "$program exited $LASTEXITCODE"}
- if($program -eq $adb -and (Select-String -Path $log -Pattern '^Error:|^Failure \[')){throw 'Android command reported an error'}
+ if($program -eq $adb -and (Test-Path $log) -and (Select-String -Path $log -Pattern '^Error:|^Failure \[')){throw 'Android command reported an error'}
 }
 function Confirm-Device {
  $name=& $adb -s $Serial emu avd name
@@ -96,7 +96,15 @@ try {
   Confirm-Device
   Test-Package
   Invoke-Checked $adb @('-s',$Serial,'install','-r',$Apk)
-  Invoke-Checked $adb @('-s',$Serial,'shell','am','start','-W','-a','android.intent.action.MAIN','-c','android.intent.category.LAUNCHER','-p',$Package)
+  $launch=($meta|Where-Object {$_ -like 'launchable-activity:*'}|Select-Object -First 1)
+  if($launch -notmatch "^launchable-activity: name='([a-zA-Z0-9_.]+)'"){throw 'Missing launcher activity'}
+  Invoke-Checked $adb @('-s',$Serial,'shell','am','start','-W','-n',"$Package/$($Matches[1])")
+  Start-Sleep -Seconds 8
+  $appPid=& $adb -s $Serial shell pidof -s $Package
+  if(!$appPid -or !(& $adb -s $Serial shell dumpsys window|Select-String "mCurrentFocus=.* $([regex]::Escape($Package))/")){
+   throw 'Application did not remain in foreground. Inspect logcat crash buffer.'
+  }
+  Invoke-Checked $adb @('-s',$Serial,'logcat','-d',"--pid=$appPid",'*:E')
  }
  'inspect' {
   Confirm-Device

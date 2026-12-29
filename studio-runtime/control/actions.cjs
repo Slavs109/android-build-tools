@@ -5,10 +5,10 @@ const root=path.resolve(process.env.STUDIO_ROOT||'C:/GameStudio')
 const at=(...p)=>path.join(root,...p)
 const queue=at('Logs','development-tasks.json')
 const repo=at('Repositories','Sodoku')
-const branch='puzzle-arcade', commit='fa60299782754c523ab7c0e958cdd5aa29997487'
+const branch='puzzle-arcade', commit='d58f16872781a77561bf7c41bd26d447ada18261'
 // Local approval includes exact checkout line endings. Change these only after code review.
 const namesHash='163616f175715030a3890c204385950a14ea9a5e4075c14c2faee6338bef1f80'
-const contentHash='7da6c9194b5a66a2d38c5923a861be0a05618f136f88eea5d67dbaaf098a608b'
+const contentHash='59f0bec4b90f27008ec7a9c741e9178c8337fa92c21c0c3eb93b05caa3f59ed2'
 const nonce=crypto.randomBytes(32).toString('hex')
 const git='C:/Program Files/Git/cmd/git.exe'
 const now=()=>new Date().toISOString()
