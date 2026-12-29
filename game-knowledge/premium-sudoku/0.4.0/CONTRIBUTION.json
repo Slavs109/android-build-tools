@@ -1,0 +1,63 @@
+{
+  "source_repository": "Slavs109/Sodoku",
+  "source_branch": "premium-sudoku",
+  "base_commit": "4213d1df9e2c0e362141548d5d6058d9d2b785de",
+  "release": "0.4.0-master",
+  "preview_only": true,
+  "license": "Original studio project-specific code; inherited asset licensing unchanged; no new dependencies.",
+  "verification": {
+    "apk_sha256": "b56bc6761e45df839ee5b2d64434159f8d6d48b605b5ab13e28b2e32817be03e",
+    "exact_assets": 17,
+    "node_tests": 62,
+    "browser_assertions": 160,
+    "independent_calendars": 418,
+    "android_install_verified": false
+  },
+  "components": [
+    {
+      "path": "CHALLENGE_MODES.md",
+      "git_blob": "1e1d7ca9219d00a6c480bb94d9fd5815f759c5aa",
+      "bytes": 5279
+    },
+    {
+      "path": "app/src/main/assets/app.js",
+      "git_blob": "a8e82b68345c199548af97432ed956fe796dd671",
+      "bytes": 58303
+    },
+    {
+      "path": "app/src/main/assets/challenges.js",
+      "git_blob": "25e05a0c358b05cc48b70f4c91a9e92f1604e233",
+      "bytes": 2334
+    },
+    {
+      "path": "app/src/main/assets/index.html",
+      "git_blob": "2c95564628e95abfec37e590a8da31fa7812ac07",
+      "bytes": 7263
+    },
+    {
+      "path": "app/src/main/assets/state.js",
+      "git_blob": "bec51d30b8ce2ef58faeae94bc8ba0a87e7a0232",
+      "bytes": 21723
+    },
+    {
+      "path": "app/src/main/assets/style.css",
+      "git_blob": "241988565586bf641a2dec89c105f00da14f2125",
+      "bytes": 32077
+    },
+    {
+      "path": "tests/browser/challenges.cjs",
+      "git_blob": "381987ff23e791204a0f247f308ddcd5624b5245",
+      "bytes": 11129
+    },
+    {
+      "path": "tests/calendar-sweep.test.cjs",
+      "git_blob": "b8b10ebf858ef758dfdbaa740edf4cec5d97ad1c",
+      "bytes": 1976
+    },
+    {
+      "path": "tests/challenges.test.cjs",
+      "git_blob": "6da159ce44d41b45d84a3fcc18d958df3064c729",
+      "bytes": 10703
+    }
+  ]
+}
