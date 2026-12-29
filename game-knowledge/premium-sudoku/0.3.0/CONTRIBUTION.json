@@ -1,0 +1,58 @@
+{
+  "project": "Slavs109/Sodoku",
+  "branch": "premium-sudoku",
+  "source_commit": "4213d1df9e2c0e362141548d5d6058d9d2b785de",
+  "source_tree": "e9bb57ff5ffa690fd0eab36e7610a3eb5b76e88d",
+  "version": "0.3.0-master",
+  "checks": {
+    "node": 52,
+    "browser": 117,
+    "academy_lessons": 16,
+    "independent_new_tests": 39
+  },
+  "signed_apk_sha256": "baf3a8751172d0486cae0fd3d973556d1dfdbb6062c27acb65134edad16266b3",
+  "license": "Original studio code and seeded proof exercises",
+  "status": "development master, Android runtime and owner approved art pending, scoped feature UX 81",
+  "components": [
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/CUSTOM_AND_ACADEMY.md",
+      "sha": "1062ea3c2832423929c343789227cebbf406d935"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/app/src/main/assets/state.js",
+      "sha": "de531cec5d17c540352b12bdb3b502e341405bb4"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/app/src/main/assets/app.js",
+      "sha": "7e7fe2dacf557241d8050a0fe3e205ec596dcc2f"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/app/src/main/assets/academy.js",
+      "sha": "961c9e96b7fee159a4ca96a41cc1e55c69884c42"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/app/src/main/assets/custom.js",
+      "sha": "a0aa8aae672ff97b7a6498feb87ee494fcdc314d"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/app/src/main/assets/style.css",
+      "sha": "f3c578c6245c0f19947305a8d82157de1e7d4d4a"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/app/src/main/assets/index.html",
+      "sha": "2e8f62a57b3cbd643a7355ab7f4df5b851ddc297"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/tests/custom.test.cjs",
+      "sha": "94996403ccc589638ecaf17e6835f34282f0d215"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/tests/academy.test.cjs",
+      "sha": "999d9444327ef220ced1282cacc687cce76c7674"
+    },
+    {
+      "path": "game-knowledge/premium-sudoku/0.3.0/components/tests/browser/custom-academy.cjs",
+      "sha": "4c7b62aa92ac99da466cd01e8b11995ec46db968"
+    }
+  ]
+}
