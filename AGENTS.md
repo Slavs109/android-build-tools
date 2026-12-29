@@ -187,3 +187,7 @@ For every meaningful game build, follow [AI playtesting standard](docs/ai-playte
 
 ## Mandatory art and animation preproduction
 Follow [art and animation preproduction](docs/art-animation-preproduction.md) for compatible new games and major visual updates. Front-load reference targets, art bible, golden master assets, modular rig/equipment contracts and a reusable asset test gym. Parallelize reversible art and gameplay experiments, but require approved in-engine vertical-slice samples before batch production. Use identical Claude/Codex roles, independent visual and motion review, measured mobile budgets and shared asset contribution. Preserve existing stage approvals, art direction and release gates.
+
+
+## Premium visual foundation and asset automation
+Follow [premium visual foundation](docs/premium-visual-foundation.md) for compatible game and asset work. Reuse or pilot the premium starter kit, golden assets, motion analysis, actual-model visual repair loop, procedural generators, asset gym/browser, automated asset processing, visual regression and configurable game-feel/cinematography modules. Require independent evidence and owner-approved vertical slice before scaling; apply identical Claude/Codex roles and existing mobile, licensing, shared contribution and release gates. Planned infrastructure is not implemented until verified.
