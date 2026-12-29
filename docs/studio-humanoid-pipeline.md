@@ -38,3 +38,13 @@ The script intentionally fails closed on missing/mismatched add-on and existing 
 
 ## Successful follow-up pilot — 2026-12-28
 The certificate issue was resolved using the workspace's trusted CA bundle (TLS verification remained enabled). Checked out the exact pinned MPFB source, built its Blender extension package and installed it into an isolated local Blender 4.3.2 user directory; preflight returned ready=true. Downloaded official CC0 system assets, reviewed their pack metadata and upstream asset license, generated a dressed MPFB preset and actually ran the shared pilot runner successfully. The [Sprite Studio source and pilot evidence](https://github.com/Slavs109/Sprite-studio/tree/94b41c42189af3665c37d8d555f7edc7463b4be7/assets/3d/mpfb-ranger-pilot) contains reproducible scripts, preset, logs and provenance. The user-facing review archive and actual render were saved separately; binaries are not yet in GitHub. 22 modular meshes, 53-joint MPFB donor rig, 39,178 triangles, three original pilot clips; GLB imported into isolated Godot 4.8 and all three clips played/seeked in a headless smoke test. CPU Cycles render inspected. Current sample is not canonical 43-joint retargeted, exceeds existing citizen triangle baseline, and requires wardrobe/deformation review, actual gameplay/mobile validation and exact owner art approval before bulk production. Prior blocker evidence above is historical, not current. No existing assets or game releases changed.
+
+## Lessons from the premium witch prototype — 2026-12-28
+
+Reference implementation: Sprite-studio branch `premium-witch-v1`, `assets/3d/premium-witch`. The owner has not yet approved its look; do not copy the style into bulk production before that.
+
+- **Audit winding before export.** Run `python3 scripts/glb_winding_audit.py model.glb`. Blender draws back faces, Godot culls them, so inside-out parts pass every Blender render and fail in the engine.
+- **Review in the engine as well as in Blender.** Take a Godot screenshot with a sky or reflection source; metals look black without one.
+- **Use the CC0 base data directly.** MPFB's `base.obj`, targets, UV masks and weight tables give real eyelids, lips, teeth and expression units without running the GPL add-on.
+- **Keep fingers out of clips.** Store grip angles in the manifest and pose the finger joints on equip, so one clip works for empty and full hands.
+- **Skirts need a drape constraint, not only capsules.** Keep each skirt chain outside both legs' silhouette and cap its lag; hide legwear that a long skirt covers.
