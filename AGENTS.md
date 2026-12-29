@@ -191,3 +191,7 @@ Follow [art and animation preproduction](docs/art-animation-preproduction.md) fo
 
 ## Premium visual foundation and asset automation
 Follow [premium visual foundation](docs/premium-visual-foundation.md) for compatible game and asset work. Reuse or pilot the premium starter kit, golden assets, motion analysis, actual-model visual repair loop, procedural generators, asset gym/browser, automated asset processing, visual regression and configurable game-feel/cinematography modules. Require independent evidence and owner-approved vertical slice before scaling; apply identical Claude/Codex roles and existing mobile, licensing, shared contribution and release gates. Planned infrastructure is not implemented until verified.
+
+
+## Studio visual engine and reference fidelity
+Follow [studio visual engine](docs/studio-visual-engine.md): measure actual model fidelity to approved references, reuse professional character production and motion capture workflows, standardize anatomy, hair, clothing, interaction animation, environmental kits and rendering profiles. Enforce technical asset gates and evidence-based visual defect backlog. Extend Sprite-studio and the shared test gym toward a verified showcase APK, starting with one approved character and scene. Preserve all existing approvals and Claude/Codex parity; do not claim planned systems are implemented.
