@@ -1,0 +1,55 @@
+{
+  "project": "Fablestead",
+  "version": "0.6.0-prototype",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_commit": "675a61b23b4b6618469e1d1983a6c87730b5223e",
+  "source_branch": "fablestead-prototype",
+  "standard_commit": "c1edcb25672cb47a956dc6f71576950ceb77ed63",
+  "status": "project-scoped native economy policy, onboarding and resident presentation patterns, not generic drop-in",
+  "validation": {
+    "source_checks": 20138,
+    "packaged_checks": 19989,
+    "rendered_ui_checks": 874,
+    "standards_checks": 32,
+    "android_native": "pending"
+  },
+  "notes": "Original code and synthetic fixture only. Old saved policy retained. Existing original assets private; no public rights assumed. Desktop native testing, Android device verification pending.",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/.studio/run-checks.sh",
+      "git_blob_sha": "f4a0b4b2128e8d1175cf1021bb8e489a9e99e045"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/main.gd",
+      "git_blob_sha": "5ab9e60bda5fc438ea9ede7901a6f22e038c922b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/sim/village_sim.gd",
+      "git_blob_sha": "a0846f439cb0ae51c2c085f7ef8d784e77fcb6bc"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/tests/budget_policy_test.gd",
+      "git_blob_sha": "a1ca2f65ebc2bbae236e1cd79a745fae19b51edd"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/tests/fixtures/v05-slot.json",
+      "git_blob_sha": "7f4e556913bb0e35c4f9e4c256707af569f3f8a5"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/tests/ui_onboarding_pilot_test.gd",
+      "git_blob_sha": "7830fd3a6e87c95065c9ceff6ae8694d556c1dd3"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/tests/v05_upgrade_pilot_test.gd",
+      "git_blob_sha": "73c3821c110b8f7ca26388a96d721fa5f880fd2b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/tests/village_life_pilot_test.gd",
+      "git_blob_sha": "06ea34ad381bce94bf362f0b2a69130fd8688a73"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.6.0/components/ui/village_view.gd",
+      "git_blob_sha": "a907c95b4c91e1839560c85ca998fae3a41b3b3b"
+    }
+  ]
+}
