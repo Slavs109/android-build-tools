@@ -1,0 +1,53 @@
+{
+  "project": "Fablestead",
+  "version": "0.2.0-prototype",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_branch": "fablestead-prototype",
+  "source_commit": "1240f02a2e30b745b4ac2b9ba108162416cef5b6",
+  "status": "project-scoped original reusable components; not certified generic drop-in libraries",
+  "validation": {
+    "source_checks": 7489,
+    "packaged_checks": 7375,
+    "rendered_checks": 200,
+    "android_native": "pending"
+  },
+  "notes": "Use source project's Godot 4.8 scene, fixtures and licensing context. Draft artwork excluded; original code only. Shared branch separate from main. Keep Claude and Codex synchronized with source AGENTS.md and CLAUDE.md.",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/audio/village_audio.gd",
+      "git_blob_sha": "7272c0e3114c5d105a069d9dc7696c76f30b7574"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/sim/village_sim.gd",
+      "git_blob_sha": "c1ab966b2dffd1fb55271e4be2cd53f39853837c"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/tests/audio_test.gd",
+      "git_blob_sha": "edc76af6f1b50a436bf58faba4630149446471cb"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/tests/founding_test.gd",
+      "git_blob_sha": "afb8bcf42f2a48385471c70a435ee9ae4e6138d2"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/tests/legacy_ui_migration.gd",
+      "git_blob_sha": "d6cc0b99bb0285b92521be1b7febd11bfd3b5d26"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/tests/sim_test.gd",
+      "git_blob_sha": "35855bf51acbc14940482a22f1369328cc7d1df4"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/tests/ui_founding_test.gd",
+      "git_blob_sha": "2c16db0ff7980cb3ee1b8b5bebab6802b1972de0"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/tests/ui_scene_test.gd",
+      "git_blob_sha": "9211e588e2418f8b6d956400518f68394804b1d6"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.2.0/components/ui/village_view.gd",
+      "git_blob_sha": "ee3df023f107cd749a940823caa805e83bc1bac1"
+    }
+  ]
+}
