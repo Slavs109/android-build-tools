@@ -1,0 +1,183 @@
+{
+  "status": "staged_original_rigged_candidate_library_not_production",
+  "source_license": "CC0-1.0 exact upstream static geometry and textures; original studio rig and authored motions, no third-party paid asset",
+  "source_receipts": [
+    {
+      "slug": "grizzly-bear",
+      "source_page": "https://mint.gg/free-3d-models/grizzly-bear",
+      "asset": "https://cdn.mint.gg/owned-artifacts/31ea41d294f91b5ce3e12106ef10b72d5cf69a1c091bab0a577a5a811b2b7ae1",
+      "sha256": "a1f61dac1def8eb02f841e7ec752aa9935945abdecf1c8989f8b9e5bf690415f",
+      "page_sha256": "568d71d6c879803e9da7f3d2434d061da15e75e94014e6e28854d0c453f4b534",
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights"
+    },
+    {
+      "slug": "green-dragon",
+      "source_page": "https://mint.gg/free-3d-models/green-dragon",
+      "asset": "https://cdn.mint.gg/owned-artifacts/5eb4f55e2190d477e4a581c69bda7687ae40ba6cb2ddea5b094cb803e8ffaff6",
+      "sha256": "3170ca936bbe8913abaef89f1b175629de2270bf9c660a1155bed78fe1ecf5d5",
+      "page_sha256": "93127aad62aafd6d0549410a36b3be0c888c19177cd616f47414638020647947",
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights"
+    },
+    {
+      "slug": "wolf-spider",
+      "source_page": "https://mint.gg/free-3d-models/wolf-spider",
+      "asset": "https://cdn.mint.gg/owned-artifacts/3c3250032d3a28bffc01251e6caa8158a22ca33d31f64943421bcba46d623dac",
+      "sha256": "6565bbd3f7b9f75f5985eefe9ef426d4e17ccb9451cdc58b0eafa61cb9f74499",
+      "page_sha256": "845a6d86345bcd5001adf6fb7ebd2694912c33691e73562c6ff653e77aa9bbbf",
+      "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights"
+    }
+  ],
+  "files": [
+    {
+      "path": "game-assets/animal-candidates/giant-spider/normal.glb",
+      "bytes": 1208584,
+      "git_sha": "e6138108f77b3b353d0137320074f2e628b1a055",
+      "sha256": "2c96012afb0acde2ced799e2e2611fa7f8dae325a7602374a78744bc2c0208e8"
+    },
+    {
+      "path": "game-assets/animal-candidates/giant-spider/build_spider.py",
+      "bytes": 7755,
+      "git_sha": "e79d94b46fc118af62559dc1937d81448bfae927",
+      "sha256": "7ebc9a37dd9229585b7f69282b0b7da3c1cf185e16bacbe3076fc1a83b407682"
+    },
+    {
+      "path": "game-assets/animal-candidates/giant-spider/cpu_skin.py",
+      "bytes": 4341,
+      "git_sha": "8804388404641bf34a053f39c7a311477a73e6f2",
+      "sha256": "3c5decbab60ee30b5312a034795ecb2a55d51fe30f77608f37922023735d6f07"
+    },
+    {
+      "path": "game-assets/animal-candidates/giant-spider/README.md",
+      "bytes": 4148,
+      "git_sha": "9cba7ce4699d00171644aff40fcd17b914ac4f2b",
+      "sha256": "3147aa667856690aabe631a6317d0489326cd0f91ba4f94ac4a029405f53a177"
+    },
+    {
+      "path": "game-assets/animal-candidates/giant-spider/spider_high_floor.json",
+      "bytes": 3342,
+      "git_sha": "305a16e0595b98ae4eca195b9c3b4d067f21b9ff",
+      "sha256": "c6882aee71e17887db4fe92bb93c231fd09e99136842da73b7c905f88c7397f8"
+    },
+    {
+      "path": "game-assets/animal-candidates/giant-spider/spider_low_floor.json",
+      "bytes": 3430,
+      "git_sha": "d383707a75cb55b316d2b29a084308bbe9aa0375",
+      "sha256": "53016991094c5aed14d8c9368b67c5d087e4b2f3637022a0ab8d8836c09eda8d"
+    },
+    {
+      "path": "game-assets/animal-candidates/grizzly-bear/normal.glb",
+      "bytes": 981460,
+      "git_sha": "0e3a67a4de946dd20180749d20a93164937409c2",
+      "sha256": "f62e1a04e7ef15d44548b09a2fc8a8fe7e7844050a2d1d15b2c8433aff8a3b6c"
+    },
+    {
+      "path": "game-assets/animal-candidates/grizzly-bear/build_bear.py",
+      "bytes": 11980,
+      "git_sha": "11936c815fee8ef9a25424212ec7617f1558cd56",
+      "sha256": "064b15c39dbb13fb07cb16a731a19956166f2b61338f8f360049d4fbbd74f903"
+    },
+    {
+      "path": "game-assets/animal-candidates/grizzly-bear/README.md",
+      "bytes": 3008,
+      "git_sha": "707927544c69c76cf06d1f54a1d24a91748c21d1",
+      "sha256": "87999256a476c5686e09c0aea7a565123d0f8f77e39aee25acf8836431b685c0"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/normal.glb",
+      "bytes": 2842740,
+      "git_sha": "9bcc13ed7fdf86344a1257892259a4933f50182a",
+      "sha256": "47df230a5980e3c87ebf2ad8a7480d040fcc325df997fb242ae666792e413626"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/README.md",
+      "bytes": 4340,
+      "git_sha": "783698920fcd4109190014ebe842ccae52d5ebde",
+      "sha256": "d6e4bbd849e3caa23a1cbbed6f41b4dcb007a6726bfce5333567cee2c69f9fb5"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/REBUILD.sh",
+      "bytes": 1259,
+      "git_sha": "80cadf2e5eff23f0b6f32e8c44807ebe07d9fe2e",
+      "sha256": "d18146729f68beb81c8094eda39b3c900c20c3233acfc180e972517fadecbf36"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/dragon_asset_registry.json",
+      "bytes": 3127,
+      "git_sha": "18e27ed35fbcc08f16c3ab3ec0ab955f79625964",
+      "sha256": "96646292e69e571e18e6f8e1bb25c4bee7206b47a04591a88842618a95bb05d4"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/texture_lod.py",
+      "bytes": 2068,
+      "git_sha": "d1947beda2c352607ed2f024d236fef407e3c187",
+      "sha256": "f9618d55ba05aa9a13f43eed292b199b1a5bcb0c5f81a5cad5c9ce9296e1f331"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/wolf_contact_gait.py",
+      "bytes": 10318,
+      "git_sha": "94d49f69f47332fdd1e018121856bf83b9f2172c",
+      "sha256": "755921478cb2731b13d13e06a62a9242b255758d47d3fcb86523240a6d54b3a4"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/compact_glb.py",
+      "bytes": 3646,
+      "git_sha": "4a85c80ade74a28c34cbca398a5d726359fc5364",
+      "sha256": "71d4588b03cbad4b6ac928421ac2f9662e7f36c2e0bb875dc2b8fa4ab8d2ac01"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/revise_canid.py",
+      "bytes": 10453,
+      "git_sha": "59ced610e33e36193d917b5a10314cb2a49dad79",
+      "sha256": "fc0d60b51be6adebcb127acc9ff546918e84896b9ae913fdc6f6fe73802278ec"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/prepare_candidates.py",
+      "bytes": 4882,
+      "git_sha": "527c266a9c10db6e69e7acece46c3945634e8cad",
+      "sha256": "e86e1adf9d3e5743652a47bbdbcdbd926d95f3b80cfce3a71d94010277fa7c8b"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/inspect_source_blender.py",
+      "bytes": 655,
+      "git_sha": "76806a233dde1efb3dd4249f022a4774eede9f78",
+      "sha256": "d32f7d8e467e653a7bb584cb702ca1e87d2f3ff6ba43ccb72fd0e98c0cc1aa94"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/verify_dragon.py",
+      "bytes": 4775,
+      "git_sha": "ac745974aec3fa0f4d836da132d8a5976bbde55d",
+      "sha256": "f7b0bfe769d75fe0c27ba7ec7b97b661e6df418bb687c23888723be6c50efb5d"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/rig_mint_wolf.py",
+      "bytes": 10569,
+      "git_sha": "467e2b582cc210a437842fe451baede09a341214",
+      "sha256": "37e78d6d92e9613692a6e9e4a0d857583bde0fcf6f85972b145354ffc5cd76ff"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/decimate_static_wolf.py",
+      "bytes": 1042,
+      "git_sha": "27f0d7d1da34db50ae2427c642ae6e1d23b8a566",
+      "sha256": "d3f1a9725241ad4821ea4c51945e2c63876731a1f7b618236b0eb51f7991e17d"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/refine_dragon_material.py",
+      "bytes": 2343,
+      "git_sha": "136ba4faa9d18c41b855c907afedd50051f50a7d",
+      "sha256": "26fe8559c8997ab1725876069bf23c6ed64900e42a3def333cae3326747fdc17"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/rig_dragon.py",
+      "bytes": 12143,
+      "git_sha": "7eb608ac4d85698fd3774250112cb43ef50bcb8c",
+      "sha256": "41c2884c7a03571dee0b9f4b21f768e84248d1ff75cb88fe8105982845886e8b"
+    },
+    {
+      "path": "game-assets/animal-candidates/green-dragon/scripts/save_editable.py",
+      "bytes": 538,
+      "git_sha": "b8035e1662db0f3aed2fc13e12ba09471e9144eb",
+      "sha256": "af814f2affea5af7b1d0f983519c59e8ec59aefc7ac915fad9cb46cfb889a50d"
+    }
+  ],
+  "restrictions": "Native desktop evidence and normal-camera measurements only. No Android, world AI, combat or flying gameplay claims; integration only through explicit validated project adapter."
+}

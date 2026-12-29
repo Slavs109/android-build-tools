@@ -1,0 +1,21 @@
+# Hollowmere mature green dragon — rigged native candidate
+Anatomy, motion, art source and review for the approved muted semi-realistic fantasy direction, staged only. Not promoted, no claim this creature is an approved production world actor.
+
+## Provenance
+Exact verified CC0-1.0 static textured source: [Mint Green Dragon](https://mint.gg/free-3d-models/green-dragon). Source GLB SHA256 3170ca936bbe8913abaef89f1b175629de2270bf9c660a1155bed78fe1ecf5d5; saved exact page SHA256 93127aad62aafd6d0549410a36b3be0c888c19177cd616f47414638020647947. Source 19,272 tris, 3 × 2K maps, no rig or animation. Original saved in source/ along with exact license page. Project-owned fitted rig, native motion, skin and matte material adaptations built here. Mesh2Motion dragon donor was evaluated but not reused: native 99-bone rig has different rest proportions/membrane segmentation. No license inheritance from donor. Do not call this four-legged dragon a wyvern.
+
+## Native assets
+- final/dragon-mobile.glb — 6,500 triangles, 1K color/ORM/normal, independently fitted 40-joint skeleton, 8 influence skin, idle (3.2s), walk (1.4s), alert (1.35s), wingbeat (1.25s). Exact SHA 47df230a5980e3c87ebf2ad8a7480d040fcc325df997fb242ae666792e413626.
+- final/dragon-close.glb — original 19,272 triangles, 2K maps, same fitted joint hierarchy and clips, SHA fc91c839fa9d99fe187a912f166f28f7ee2d7353c52f385255dffacf10c4416a.
+- editable/ — original Blender-supported model, skeleton, all four native actions, packed textures. Four legs, neck/spine, six tail segments, jaw, individually articulated wings/wing membrane with smooth topology-bound eight-way skin. Material adapted away from glossy cyan/chrome: muted forest olive palette, physically plausible .60-.95 roughness, zero metallic. Actual source scale details retained; no fake painted highlights.
+
+## Validation
+32,620/0 native Godot 4.8 checks confirm 40 actual skin binds, imported 8-influence arrays, normalized vertex weights, real clip bone motion and finite poses. Packed GLB CPU skin sampled at 49 positions per clip each tier. Close walk max edge ratio 1.675, only 0.011% stretched beyond 50%; mobile 1.407, 0%. Flat contact calibrated stance drift mobile2.38mm close2.50mm source scale; mobile minimum sole -0.151mm, maximum planted lift6.981mm; close +0.076mm minimum, maximum planted lift7.361mm. Source-to-game stage size scale ×2.25; scale contact deviations and speed accordingly. Exact clip loops close, no flying gameplay. Wingbeat mobile max edge ratio1.952 (0.420% >50% stretch), close2.153 (0.453%), physically visible membrane motion but residual stretch means flight polish still required. Ground wing spread rest pose; no folded-wing clip, no terrain-adaptive runtime IK, no physical fly/takeoff/land, AI, collision integration, mobile APK, boss behavior or wide creature coverage. No artificial wyvern derivative.
+
+Native GL Compatibility software gallery counters for actual 1280x720 captures: 4 draw calls each; mobile13,004 vs close28,912 primitives, 41.09 vs78.10MiB video-memory counters (not phone device performance). 59 actual final viewport screenshots, including ordinary Hollowmere scene with candidate at scale2.25 and no gameplay integration, plus staged gallery/contact/motion. Actual test/capture scripts in qa/ and full review figures separately.
+
+## Integration advice
+At scale 2.25 source half-width .95 gives wing span ~4.27m, body length3.85m. Do not put in normal narrow village traffic or add as a small pet. Use cleared fantasy encounter habitat with safe bounds; separate flight controller/volume and testing if actual flying is added. Native walk foot stance matched .18 source units per 1.4 seconds, so runtime walks at .128571*scale metres/second at playback speed1. Pace actor speed and animation rate together; avoid high rates or arbitrary root motion.
+
+## Rebuild
+Requires Blender 4.3.2, Python 3.x NumPy/SciPy/Pillow, Godot 4.8. Run REBUILD.sh from package root. Frozen Blender-decimated raw source provided to avoid nondeterministic decimation changes; script also shows how to generate a new raw low mesh. Rebuild authors native skin and clips, adapts textures and compacts exact active views. The script compares final outputs with preserved exact GLBs byte for byte. Internal reusable studio helper scripts are included with source.

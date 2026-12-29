@@ -1,0 +1,106 @@
+{
+  "id": "hollowmere.green_dragon.matte.fitted.v1",
+  "status": "STAGED_NATIVE_MODEL_CANDIDATE_NOT_WORLD_INTEGRATED",
+  "source": {
+    "species": "dragon",
+    "slug": "green-dragon",
+    "title": "Green Dragon 3D Model: Free GLB, FBX, OBJ, STL, USDZ | Mint",
+    "source_page": "https://mint.gg/free-3d-models/green-dragon",
+    "artifact_url": "https://cdn.mint.gg/owned-artifacts/5eb4f55e2190d477e4a581c69bda7687ae40ba6cb2ddea5b094cb803e8ffaff6",
+    "sha256": "3170ca936bbe8913abaef89f1b175629de2270bf9c660a1155bed78fe1ecf5d5",
+    "page_sha256": "93127aad62aafd6d0549410a36b3be0c888c19177cd616f47414638020647947",
+    "bytes": 1758688,
+    "triangles": 19272,
+    "textures": 3,
+    "meshes": 1,
+    "asset_metadata": {
+      "generator": "pygltflib@v1.16.5",
+      "version": "2.0"
+    },
+    "license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
+    "status": "STATIC_CANDIDATE_UNAPPROVED_UNRIGGED",
+    "previous_attempts": [
+      [
+        "dragon",
+        "missing exact canonical + explicit CC0 table and section + unique public owned-artifact"
+      ],
+      [
+        "red-dragon",
+        "HTTP Error 404: Not Found"
+      ]
+    ],
+    "family": "winged fantasy",
+    "images": [
+      {
+        "name": "diffuse",
+        "width": 2048,
+        "height": 2048,
+        "mode": "RGB"
+      },
+      {
+        "name": "orm",
+        "width": 2048,
+        "height": 2048,
+        "mode": "RGB"
+      },
+      {
+        "name": "normal",
+        "width": 2048,
+        "height": 2048,
+        "mode": "RGB"
+      }
+    ],
+    "primitives": 1,
+    "source_vertex_count": 17394
+  },
+  "derived": {
+    "mobile": {
+      "path": "dragon-mobile.glb",
+      "sha256": "47df230a5980e3c87ebf2ad8a7480d040fcc325df997fb242ae666792e413626",
+      "bytes": 2842740,
+      "triangles": 6500,
+      "texture_resolution": 1024,
+      "joints": 40,
+      "max_skin_influences": 8,
+      "motions": [
+        "idle",
+        "walk",
+        "alert",
+        "wingbeat"
+      ]
+    },
+    "close": {
+      "path": "dragon-close.glb",
+      "sha256": "fc91c839fa9d99fe187a912f166f28f7ee2d7353c52f385255dffacf10c4416a",
+      "bytes": 6743324,
+      "triangles": 19272,
+      "texture_resolution": 2048,
+      "joints": 40,
+      "max_skin_influences": 8,
+      "motions": [
+        "idle",
+        "walk",
+        "alert",
+        "wingbeat"
+      ]
+    }
+  },
+  "limits": [
+    "four-legged dragon only, not wyvern",
+    "wingbeat is visual grounded native animation only; no flight path, land/takeoff or glide gameplay",
+    "spread wing rest pose, no validated folding clip",
+    "actual ground foot contact measured on flat native coordinates, scaled errors with actor scale; no foot IK terrain runtime",
+    "no campaign spawn, collision, AI, damage behavior, Android test or final art approval claim"
+  ],
+  "native_motion_test": {
+    "checks": 32620,
+    "failures": 0
+  },
+  "actual_capture_count": 59,
+  "calibrated_walk": {
+    "source_units_per_cycle": 0.18,
+    "native_duration_s": 1.4,
+    "source_units_per_s": 0.1285714285714286,
+    "staged_actor_scale": 2.25
+  }
+}
