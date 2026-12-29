@@ -1,0 +1,665 @@
+{
+  "project": "Fablestead Rebuild",
+  "version": "0.3.0-rebuild",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_branch": "fablestead-rebuild",
+  "source_commit": "ff34d847a6931cfead306c87c3e5794cf62f534a",
+  "status": "original premium golden prototype candidate, exact owner approval pending; not production",
+  "validation": {
+    "source_checks": 1839,
+    "packaged_checks": 1726,
+    "independent_visual": 72,
+    "android": "software emulator retry pending"
+  },
+  "notes": "Original built-in generated illustrated RGBA artwork and native terrain texture; exact source atlas and authoring receipts retained owner-side; original CC0 studio 43-joint character source with 416 unique role/directional state frames, original procedural nonmusical ambient audio. No protected franchise assets/audio. Reusable component copy is project-scoped; no credentials included. Original source remains canonical.",
+  "files": [
+    {
+      "source_path": "fablestead-rebuild/.maestro/01-premium-village-navigation.yaml",
+      "git_blob": "ac88fb134a35837192644f3b92ffac6d234e998f",
+      "sha256": "839d6a89e341fad0eca5077f270c8ce4798af652d65e8787bc002c7c21bce73e",
+      "bytes": 625
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/README.md",
+      "git_blob": "c8366b56e5872ce7996ec1a1b499bd7047b9e412",
+      "sha256": "c83ea5bfd8cd4a5403e9d729ecbebf64220b4523a586eeea06152cc4747020a8",
+      "bytes": 3350
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/asset_validation.json",
+      "git_blob": "9d7adaa5facc91481a7e4803db107ae745d8bb22",
+      "sha256": "fe5573450441de722ed8873b9102f7c8f1ca9b4d5ac50a6694a2bece3e0c6251",
+      "bytes": 1905
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/bone_samples.json",
+      "git_blob": "23dbf4bb60ed71f886a1400407e9eb82a4dec728",
+      "sha256": "2143281e5ee573d578b452398e62c632c868ad7830e50f116556667729f03e88",
+      "bytes": 16971
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/pack_resident.py",
+      "git_blob": "35678e9d3b07d686c77f4fda16a53e16acb2ef8a",
+      "sha256": "27e5ff4f4ebb4c3b3ec073a30d6afe8ed4725028636752cec7de6f6fd8fcc962",
+      "bytes": 4316
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/render_resident.py",
+      "git_blob": "91ad7a07c639c600f12a8ca4c2956eaaf615e9ba",
+      "sha256": "ba48bb6aa9779d888e09269f0d1922078c06ae3f8f37d600ab8bdb40f3f77e6d",
+      "bytes": 3195
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/README.md",
+      "git_blob": "95d62bfbc9d1e950f05d2d15bbb5cf0d1f2757d7",
+      "sha256": "95bfa57282dda036c1ebad41fb7a8f8e041ad5bd11b9b4ddbce41a6eb20cd45c",
+      "bytes": 3513
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/asset_validation.json",
+      "git_blob": "3cac157c2c37d5578a7ad8081ff21e3038b0fb43",
+      "sha256": "7393a29ab69535ff58a4a7d93343839c562d43f72e78d611d218aaac3e5147b6",
+      "bytes": 6096
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/builder_bone_samples.json",
+      "git_blob": "686a4fbc47be20305e15421dcc8f79eb4edafcdf",
+      "sha256": "658bcb1e7265b597a270cea4e308613a4d1650e8cc629f3303a70e7551cab69e",
+      "bytes": 13306
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/check_farmer_projection.py",
+      "git_blob": "e1af05b38106cbb84f3b4dab0cd1072345c6e774",
+      "sha256": "f6bccc5bfc08ff912bc215e2ea1efd34f40aec05294304197f6db4141b686afc",
+      "bytes": 1292
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/farmer_bone_samples.json",
+      "git_blob": "ef1d99e2e3bae92d6771af60f9a81fc4e38ab994",
+      "sha256": "d95a557aec4cd9a450a353f21e690dc9bc1fb924fcef18790b33ad6ea0ac6bdf",
+      "bytes": 13270
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/guard_bone_samples.json",
+      "git_blob": "4c5a3a48e5aa1ff885cdbae9965a691f6cf24903",
+      "sha256": "5b614dfa6b17fab2b636ed54ea8f8401c0fb2bcab0e586151b634380667e4bb4",
+      "bytes": 13237
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/pack_v2.py",
+      "git_blob": "00abb236fc3b2d1ab7a295941d1aaa695b85cf69",
+      "sha256": "016a6bfb3923070e857d809ad2aff88223771e57918f4897249a9accb8d1f3d5",
+      "bytes": 5877
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/refine_models.py",
+      "git_blob": "4192f8f98ffe854b33b8293386cc5576959286c7",
+      "sha256": "e26eec3b967571eb9821c0f7b3a1e67f74550784003468628f514c8097375b7e",
+      "bytes": 3229
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/render_v2.py",
+      "git_blob": "95b68d825b91aef833aabb2c9c4198df7cb52bf5",
+      "sha256": "b006f9fd6c14bbe8d211987a3419b5391d4cabbfa12848b44ca0cc90b60f3767",
+      "bytes": 3471
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/anim/v2/resident_bone_samples.json",
+      "git_blob": "7458324cddcfb474634db88a80985e92fd423b24",
+      "sha256": "8cf08d448d8132bcb7ea0cb052805f326e211023982c0e6e71887b41a5b85dd5",
+      "bytes": 17739
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/premium/extract_atlas.py",
+      "git_blob": "c040afe12d5f0086f6cd049453885900dec97ba6",
+      "sha256": "f4f5b97cce498c929778a97e038fd156b6050205b3343505ed6ca582b472ec07",
+      "bytes": 3138
+    },
+    {
+      "source_path": "fablestead-rebuild/.studio/authoring/premium/forest_ambience.py",
+      "git_blob": "4314e932c8811c1dfba80377c22d9b16c32c6abc",
+      "sha256": "c7b3a91cd580ca8eecf1710b248be3d519f5c08f914ab9fce13c7f8585be816e",
+      "bytes": 1888
+    },
+    {
+      "source_path": "fablestead-rebuild/CHANGELOG.md",
+      "git_blob": "40d21d1e2e0fe25f55a07bdb14b6f316e95b06e9",
+      "sha256": "b8261dba6a246bbec92cd05a14bbc340b2dcfbab7da3f1d96d9b75f19b1cb092",
+      "bytes": 2346
+    },
+    {
+      "source_path": "fablestead-rebuild/PROJECT_STATE.md",
+      "git_blob": "b6c09c4782603ada4a9cc6450cd3d404a7a5d704",
+      "sha256": "e92fa7d922fe4802587805b94d93271019ac0757d1a53465bef380c43a00d850",
+      "bytes": 2081
+    },
+    {
+      "source_path": "fablestead-rebuild/TEST_REPORT.md",
+      "git_blob": "d6c501027ad7875b3d3e7299be2030b069ca8902",
+      "sha256": "012f5738c5f3396c098c36cd3b588edb1c5338e01675ca0d6895606c115c3ea7",
+      "bytes": 8489
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/builder_idle.png",
+      "git_blob": "7720e67fc5f7f9301fa865e02896da2775e6ae45",
+      "sha256": "816474d59930613ede85e26b7e18ada1de974a57672bb46f073e87d02428ef30",
+      "bytes": 297226
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/builder_idle.png.import",
+      "git_blob": "f36bcafaba3f64fb496b90fe7f9bf61e0e81bc04",
+      "sha256": "ab143f69d89f0b6048c509a98348492234d0ebb964f6e7c525ea299bb8958f80",
+      "bytes": 1080
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/builder_walk.png",
+      "git_blob": "a43f60a0663a8ab0ce8338e99565a82c5a5a737d",
+      "sha256": "4673526184d9dd595626c6c689a0e2c6735f6c39f57db7bb7cb996e596bc05ae",
+      "bytes": 304553
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/builder_walk.png.import",
+      "git_blob": "553dd0c1ec91754164a69f46e343cac699e2f5a6",
+      "sha256": "a2a4dfec4b3478006de753bf10180076df0bde1e8629715912a27f8d595226ad",
+      "bytes": 1080
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/builder_work.png",
+      "git_blob": "9d7ef5494da9683dc50a061f18dff81a9c51b29c",
+      "sha256": "d5ff277a4cb82a0ef489213b339dee0ae36bed42eecb5b99249902cbcc97a807",
+      "bytes": 307294
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/builder_work.png.import",
+      "git_blob": "3d17621b2b8e41077ea82a9f6d9454476b6e29be",
+      "sha256": "c8d15bfcbd74b0abaaee6947312a3a476cb70a0b8e8adf95f60769dc0879f28e",
+      "bytes": 1080
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/farmer_idle.png",
+      "git_blob": "49d4ab72f1ee8b681daacf90163dfad7c79b4c1b",
+      "sha256": "66be826867cc7c9ac4cd41e8f9a6badc5033a0c9e1c9923a23d9e2d7480a7451",
+      "bytes": 301913
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/farmer_idle.png.import",
+      "git_blob": "d1bba0aaf289363e4e3c10dedb59346310fa33ef",
+      "sha256": "2234c93b9135dbfae26878536a6683ad137ea9c1e0c358137439505f82e5ae0e",
+      "bytes": 1077
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/farmer_walk.png",
+      "git_blob": "41663a021a249377b13c0ae9659915395663270a",
+      "sha256": "466fb78cde847620f5c1b6ff23625e17b39fe41c6cea0a6a70954e93ec0f68d1",
+      "bytes": 307980
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/farmer_walk.png.import",
+      "git_blob": "f7e5a1cd028f9be2eb8ec471fcf9db31230d9102",
+      "sha256": "3e39176a719c506cc2f2814d6d065f371b2bd3be748cbbc2badac5c99788cb19",
+      "bytes": 1077
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/farmer_work.png",
+      "git_blob": "5f8ca3ba301f4a584e174397e03c0a08cb8bbcde",
+      "sha256": "45184fa7ac34b8c28fd0d783b4a942f1805d640beb7916d85e5ef210448d1182",
+      "bytes": 311699
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/farmer_work.png.import",
+      "git_blob": "e53faf9911a3a81f834cd7f403799db2ab9a0757",
+      "sha256": "b1cff1e2957e9ba0c5a78615d592fb563d4d87661887e3320d6c935664d6540b",
+      "bytes": 1076
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/guard_idle.png",
+      "git_blob": "58523355058221802d9e8f390b0047a6a7e0c96a",
+      "sha256": "4d5ac8718305152ecebbbc851d8748a7824c4fabb77a03a0f2f52f6f3dd5e0e8",
+      "bytes": 303851
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/guard_idle.png.import",
+      "git_blob": "3426c0b7e3ab4ff3361d47188d93f0785b1dd4b0",
+      "sha256": "7adc2a0543b60a1c3df46482c81e95d636e6dd3d27d900dfb97231180b2374da",
+      "bytes": 1074
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/guard_walk.png",
+      "git_blob": "4ec2a6cd8c090602a702fa6c3413f4de47c3d438",
+      "sha256": "fc66fc133a5f546f3acda2a4f40fe1dc30196b444b3e4ea069bcee718e1d78b6",
+      "bytes": 310530
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/guard_walk.png.import",
+      "git_blob": "1c619577e473269cc3da7bd266bb8dd16956c627",
+      "sha256": "30139c70f702b0fea398fbcf0fb3e43a77cb7bef99d5f8924ffb5c1bee6a2cc4",
+      "bytes": 1074
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/guard_work.png",
+      "git_blob": "916c1cd14daa3083cd0aa48f9d63993a05912458",
+      "sha256": "7cbcac6f20a15c0d08acd4ea0052a8f98579f60946b04c58ddbbf1b3b558289d",
+      "bytes": 289906
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/guard_work.png.import",
+      "git_blob": "bdd0db27958f74ee8f2fc4197b105909d784b82b",
+      "sha256": "6cbbaac78639892cd9830e31007ede284a5a767d3d6a10e41159e5c032e0f1e4",
+      "bytes": 1073
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_atlas.json",
+      "git_blob": "7ac43721b6ece34a5522dcac914137682e884811",
+      "sha256": "8884c7f8d54d174ee5864e15db17ef0ff9836e86a279133e09a5e31e0274237b",
+      "bytes": 6198
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_guard.png",
+      "git_blob": "1c1e9c88fe1f2d85f22124b153da9796ddfbea55",
+      "sha256": "50851e2dddea7e59143066100990c7e8b63fca204bf7ee45892baa7382d8ab81",
+      "bytes": 262564
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_guard.png.import",
+      "git_blob": "6d2f10427a89c9c6914fdc5fc07806e0c7572010",
+      "sha256": "0ca1628903a6ed6a4d68386783d92a31b4e30690d8aa5677a87c2d468e7450b6",
+      "bytes": 1086
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_idle.png",
+      "git_blob": "25e721382ad1e83ef160ec440e66bd797f253904",
+      "sha256": "200e300d8a375223daefe777ce7d422db229d4dd678f175773cef46e97b1259a",
+      "bytes": 280078
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_idle.png.import",
+      "git_blob": "6f1ca098281e465be7d42631b8147ed1bf3b8e19",
+      "sha256": "d95637440ff7f4413e588861a9a0d61116acba02f727b48603b942968f74766b",
+      "bytes": 1083
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_walk.png",
+      "git_blob": "ff7743245ede2894c04d9a711abf9ccffdc4da8c",
+      "sha256": "70947e50e360a1d111f3d7d307f5b07e8fc4caab4057ba6cb1293f2e0ad54e2b",
+      "bytes": 285434
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_walk.png.import",
+      "git_blob": "a330e6df20cf36055e4321e5e448fe7ea31fb721",
+      "sha256": "196223fa6d7b5c60f750abdb991de60bc7d48f91f4bdbe284832330721bce9a1",
+      "bytes": 1083
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_work.png",
+      "git_blob": "72a3e56878eda2650e93d98163d9637a067bf54d",
+      "sha256": "0ce6b38d8d734c9db104a855ac0a260885a575d0df025615a8afae0d2c171821",
+      "bytes": 282037
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/premium_v2/resident_work.png.import",
+      "git_blob": "61aed0794b7a63108d8c4e347aa99f422fd99c72",
+      "sha256": "fab66d78ce88c64d36f609e4a3a89701b339d73968159e69de5e7de9b93aa2bf",
+      "bytes": 1083
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_atlas.json",
+      "git_blob": "2f35702c64131a7d15ec6b0134f4e597f0dbbb24",
+      "sha256": "a3dab422c0d5d76cfeb1a6be06ee8e7eeb5bc1b20c7cb6ff5cb4213c8746d229",
+      "bytes": 1786
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_guard.png",
+      "git_blob": "22844281b408253181bcedd3b96f63f3093171ec",
+      "sha256": "1693ab09bf5a3af81f1bec912dee975b687c591a06e37fb4dd6371301bdca96a",
+      "bytes": 313169
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_guard.png.import",
+      "git_blob": "5a833077e9229d63bc976e8108a25bf9e9caae58",
+      "sha256": "f04493b40e079fa53a05222d24bd761a09bd352b2725ea888e556940f79ff8a1",
+      "bytes": 1075
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_idle.png",
+      "git_blob": "a8e0d8c181c89df1cf136e174c6dc213ab5b49b2",
+      "sha256": "20b0b8a9246decb30774855b4d66e9d3d3a8eca26f08536d373af6f20feefd98",
+      "bytes": 332074
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_idle.png.import",
+      "git_blob": "e53ac98bf6bd21fee5561ddf45f5f44ae9cfc955",
+      "sha256": "cd99e364a1937d508f6c95af11d6b5c0cb75603f1c9314d541a32c67593b339b",
+      "bytes": 1072
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_walk.png",
+      "git_blob": "c36f16991d0555a56fe2a4d3c4cb6b53d7cb4241",
+      "sha256": "f3a3d4536e5e7249435ee07c3f77acaaf9f747a1c393977969fdbc6e217ad5f0",
+      "bytes": 335396
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_walk.png.import",
+      "git_blob": "bf8d0adc4ef79889787ef464bf663361a7412594",
+      "sha256": "f661dd2e97cdd70bf651e78b455792f91000f0caac426fd511ef483462a1b55e",
+      "bytes": 1072
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_work.png",
+      "git_blob": "daded58f23261aa9fc87b7554340e9ffff39ed73",
+      "sha256": "0e93038eec6b3eccc0290c9cc08a312d8d1b05c32f1dabbd2f5ba527112fba50",
+      "bytes": 332399
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/animated/resident_work.png.import",
+      "git_blob": "0f5d6c83a3bc21598f5c1b6c9dacd02ba8698d48",
+      "sha256": "8fa4cdb0f5f1f7b070a2b72a8805ba6117ecf9940456b8467e38de87509f29d2",
+      "bytes": 1072
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/bakery.png",
+      "git_blob": "8f53b722dfc8fe273352d5c3f1b99f88512d6fe9",
+      "sha256": "848629bf16d47069ed35951bba78088c2da2fefef3822f92a52671981f4bc3bd",
+      "bytes": 606165
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/camp.png",
+      "git_blob": "07139f83a05f45ced29835ec3ffec4b35855a1c8",
+      "sha256": "bc02e0bfbd96665b1cd62ba496f14b72f8028e6b61dc499df04a896daeb5e27b",
+      "bytes": 507232
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/farm.png",
+      "git_blob": "b0b3fb88c1bf6ee79e95f0a2c21cbfc5e94add71",
+      "sha256": "5d58bcfd0829719bb273ad0215dff5278dd97eed05cbd53eaa1ed5ea1a9ac9a8",
+      "bytes": 374787
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/guard_post.png",
+      "git_blob": "ab7e4939a44c2e07db2994e0a5e2c490704b55e7",
+      "sha256": "dbc17bea78b0d11966c8bf29630ed91068735d02836995981ad272d060bea1d3",
+      "bytes": 316800
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/house.png",
+      "git_blob": "b470b8e99bd87fb259ee09c7764d4e20e7c3e8f6",
+      "sha256": "b0f4d7b688f64966a5f98e426a0e18cc5bc17260c462be104a8f7fcec6ce737e",
+      "bytes": 568711
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/lumber.png",
+      "git_blob": "e104c6190f0875d048e28c4fb7769b4dca2a1b54",
+      "sha256": "d96710b149a7823d6d3bcb30512ee65151f288f768853c588171518a12884e9d",
+      "bytes": 410591
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/lumber.png.import",
+      "git_blob": "6491b5d8e2a8c6c3a20556839552916978f9901d",
+      "sha256": "a7f042ec1580721cac9b3c7f39401decf4802970f2b09f4c1de93c8f1a6a9b31",
+      "bytes": 1041
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/manifest.json",
+      "git_blob": "c9d8b3f8797f09465a1bb514e67769ec2eaee575",
+      "sha256": "8ca253e42e4db3122ef839ca8d28c9eaf93860e20123b8f0698bba281205134e",
+      "bytes": 13355
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/market.png",
+      "git_blob": "27e0b1bbb2951361ab45703b2a2953edefb6f35e",
+      "sha256": "0003fcaf361b0fbba57ae320791c843c1de9830cfbd36b8d40edf266e431cb56",
+      "bytes": 436552
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/market.png.import",
+      "git_blob": "e73acfd0a51be26a091db93feb8a67879dbc3c93",
+      "sha256": "642aff459043d2e30d1b8f9f4aaed7b7773dfdd74dd7803dcca481c93afb0b2d",
+      "bytes": 1041
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/quarry.png",
+      "git_blob": "34c1a2e435b7914fd8dd78bffa30fc993fefad4d",
+      "sha256": "c5f837397d1b6193d0b0fb8a63652957fca86483ed03dfef30918671e4f8b055",
+      "bytes": 456312
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/quarry.png.import",
+      "git_blob": "f2f9fe36817a5da172bd59fe326bfc19851ac4df",
+      "sha256": "39ad5ccb4a72c4cd2039bb6a4515bcfdea9a637d46281a7692914b3f5401b178",
+      "bytes": 1042
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/storehouse.png",
+      "git_blob": "7418a37fe08d639dc109b08427bf09b266030a41",
+      "sha256": "eddb84d6cccda5675df33efd0437706908813bfffb4bc01aced8409b64addc0c",
+      "bytes": 578386
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/storehouse.png.import",
+      "git_blob": "4c01dfb03a9eaa2805cf2b72aaf20c4d799cff97",
+      "sha256": "73ab54694cb9663767557b1436c50de6a849e955c5bd35e1d2d3b4c3dbde0ec0",
+      "bytes": 1053
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/terrain_rocks.png",
+      "git_blob": "60f2ec144b5d3dbb2c14a2704ce900a210a57eb6",
+      "sha256": "6ce5e47a670db802a5a084c79741e28861291350a4ed96686ce7632515c1c96a",
+      "bytes": 275622
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/terrain_rocks.png.import",
+      "git_blob": "14763590f27c35056aebbe50f8bf79638ce14070",
+      "sha256": "925540be172fdbea4f538b884859a96f25f545e33491ef521c720c5b8c8e6cb4",
+      "bytes": 1063
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/tree_birch.png",
+      "git_blob": "ef9e1a9a777783cf352c2770695f590a202e4580",
+      "sha256": "266ec8012f28ef669637c2cf471769b95d3d105d76cd3bfa7e6a8a039ff9f0fc",
+      "bytes": 304728
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/tree_birch.png.import",
+      "git_blob": "7a1bcb247967efc69fe4b9a5433805294dce4b2c",
+      "sha256": "539fe72531b017356f632ce17e17b46971995c67ad35bd982eb7c9e7a0e1a078",
+      "bytes": 1054
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/tree_oak.png",
+      "git_blob": "80c1964d98189ecbce7993b14e0642f5dca93553",
+      "sha256": "fbc9ffa6a518af47c24e20da11b4f0b5db3ecafbb5db7a2e2aa503c18db41712",
+      "bytes": 438450
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/tree_oak.png.import",
+      "git_blob": "9379d3233c3a8c433aa9b1ec134d5ba3d361da03",
+      "sha256": "be0b8805958459fac24432323b453058c5b81afe4a3f4ba16148ba0921394316",
+      "bytes": 1048
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/tree_pine.png",
+      "git_blob": "86621e5d68902ffed5e5d00d8dda8ec788857d5d",
+      "sha256": "8c9c44cfa47d56110fdd473a944114e887f956997519537add0eb88849c70a34",
+      "bytes": 243451
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/tree_pine.png.import",
+      "git_blob": "06527082c33dfece6ffdc76ea0bb6378c767a2bd",
+      "sha256": "4a96cdc935d20910d98fe243685fa6b6b0fe2fc0ed130b080fd48729966123c6",
+      "bytes": 1051
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/well.png",
+      "git_blob": "a35c9ed142da13c08fa3654dda52786517489d47",
+      "sha256": "fdd6f96ae7b632e9e70079e9cbe36e68528a534db6b0bcbda5788ca551d09f92",
+      "bytes": 370524
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/lookdev/well.png.import",
+      "git_blob": "7e890cd732f8cdf2dcec9a61a3ca4f9cad1a43ff",
+      "sha256": "95504700d3df9a9712831d1b2202d81757f022ee6d464d85e6357461c49d065a",
+      "bytes": 1035
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/terrain/grass_albedo.png",
+      "git_blob": "b84ba6288f58c69e32d5e5c4750983754e7a48ff",
+      "sha256": "95a5655f9f328b457850b39149b7b2fd01cb2c32cae816ff884f2349526e1bff",
+      "bytes": 1206396
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/terrain/grass_albedo.png.import",
+      "git_blob": "e98bb625a3e7fa90fa60a720a59780e51536b6d4",
+      "sha256": "6f526f449614613fb2fb7d0f65a70fc2de231347047b8d556bc75d5e3d69216e",
+      "bytes": 1060
+    },
+    {
+      "source_path": "fablestead-rebuild/assets/terrain/manifest.json",
+      "git_blob": "dba7d6343fdb58fd2f437beb17de36455f42809e",
+      "sha256": "a3fe8c3f4726c64087cb20dfefbed2c7048a180b6d246a3a91a5c24ebf42aa98",
+      "bytes": 486
+    },
+    {
+      "source_path": "fablestead-rebuild/audio/ambience.gd",
+      "git_blob": "029020abf76eace31cc6342d1d9a5af7ae66e7ca",
+      "sha256": "4f7ad7ff5cd0412f0dbc9572b4cfb7774645b073cec42383a44313b8f68ff815",
+      "bytes": 1144
+    },
+    {
+      "source_path": "fablestead-rebuild/audio/ambience.gd.uid",
+      "git_blob": "682c0a9ed9e044f90004d721c70f957512ca5940",
+      "sha256": "ceba7179b45bb5d84b0b0628af6669448076f39421ed055deaf81987ddf233ae",
+      "bytes": 19
+    },
+    {
+      "source_path": "fablestead-rebuild/audio/forest_ambience.receipt.json",
+      "git_blob": "67293611255d4d7127804c394f5e6aad10fbe43e",
+      "sha256": "f86c17c3b6cc64fb610a1764dd7b50d80afeed2471b64f95202f324a1b3e3669",
+      "bytes": 215
+    },
+    {
+      "source_path": "fablestead-rebuild/audio/forest_ambience.wav",
+      "git_blob": "70916ce42f59cd3d9a15748e408c4cf2b5394f82",
+      "sha256": "0a0c6d8dbd5531a38d58edaa1a72ea2599ccc4ff2491273cede960695877e8bf",
+      "bytes": 2304044
+    },
+    {
+      "source_path": "fablestead-rebuild/audio/forest_ambience.wav.import",
+      "git_blob": "80ae3d420c12d732f6fc36d48a51e2d6c9148f78",
+      "sha256": "28cffac19b54535ec325609c4c14172a6eb74cf4db1f68dd5d68a6b596a7a908",
+      "bytes": 508
+    },
+    {
+      "source_path": "fablestead-rebuild/audio/village_feedback.gd",
+      "git_blob": "d1f5d66250be9c5b4327993a2f39c09b4d10ec5f",
+      "sha256": "56d2fb77aa7b6948f24e6a3c57417cb1a7f61390adab11abd657d4af0b016451",
+      "bytes": 5683
+    },
+    {
+      "source_path": "fablestead-rebuild/docs/ART_BIBLE.md",
+      "git_blob": "d0d8fe23d047a615b6c40740b14558acf065e1cb",
+      "sha256": "a5e480c1f1315487c0bde391808cf2831870d0a9d0f17828081fb5f373b684d0",
+      "bytes": 1825
+    },
+    {
+      "source_path": "fablestead-rebuild/docs/ASSET_PROVENANCE.md",
+      "git_blob": "080e7f22d40b15c896bff49ab5cababef4de2dcf",
+      "sha256": "00f6e06665215c262d438c5bfa2b49ac3631c1ddfc957a9a79d92a647fd6085a",
+      "bytes": 1786
+    },
+    {
+      "source_path": "fablestead-rebuild/docs/GOLD_STANDARD_REVIEW.md",
+      "git_blob": "7ad6de2a899ffe7fdb3ccbb79050a162e2d22b74",
+      "sha256": "3550f9e0ad7c5b75acfa7f7aafe16de6bffb85bccf2737f8904b1fef2f9f85b1",
+      "bytes": 3099
+    },
+    {
+      "source_path": "fablestead-rebuild/export_presets.cfg",
+      "git_blob": "bbf92ae96e6c908b80e9ec16603eddc5e4574058",
+      "sha256": "81bca56e79bbf56786f7739e7e87017339c7e84fabc1350b2f4a11c36734caf0",
+      "bytes": 663
+    },
+    {
+      "source_path": "fablestead-rebuild/main.gd",
+      "git_blob": "c14b2eb0bd6d2c30e3ae879d57c6f895848250de",
+      "sha256": "302207a3235e3987b3492b9db778b4d000a4b7de784d3cd58a46100c85026c0c",
+      "bytes": 57889
+    },
+    {
+      "source_path": "fablestead-rebuild/project.godot",
+      "git_blob": "7883e0032d91ce17c00010f842db3d865cd2f610",
+      "sha256": "f50d7e0d4597e4182e1e8a10095c0a5066fc7337b9b0b4e549673a8ac97d791c",
+      "bytes": 718
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/ambience_test.gd",
+      "git_blob": "a4be9d4561a9f1b190f7a5849124c1da7b454395",
+      "sha256": "657f495287c1854d780c21c5c1f320d89266f3960dcd4439c92d54c2cf9ef3f7",
+      "bytes": 2268
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/ambience_test.gd.uid",
+      "git_blob": "890ce0e40389252d22bb2d875861a2c336bb0bed",
+      "sha256": "d38d4247ac0577b0216f97b9b70b3854f5c7573c1128f5d10b9832c637120f13",
+      "bytes": 20
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/animated_resident_test.gd",
+      "git_blob": "763bfdef55272702dea5f8f6ee3b49834bf757a9",
+      "sha256": "aa15044e82e86e0f029e10c89401796184535ef4ff7d10cc18cd3c2a3528d921",
+      "bytes": 4791
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/animated_resident_test.gd.uid",
+      "git_blob": "377c6b7a92d2a70b41a871e117a0b79fa4151a11",
+      "sha256": "cf2e62a7e0b6438f82259ae9654d980cda844b0eb2f52b84c377a00f343f5fdd",
+      "bytes": 20
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/asset_pilot_test.gd",
+      "git_blob": "2365a5e44c6a88ab33faf0c5e5e0d9ee44355e6c",
+      "sha256": "1bab9919fe367ab4934516e32646bb7534fcd03867b2275ce2cc5f9f6cb7a682",
+      "bytes": 1528
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/premium_showcase_test.gd",
+      "git_blob": "80650e6653b0a9e5dd00905f2825234d0ab288ce",
+      "sha256": "576adb2fdff2c2db8a338eda6b4bed9544432db2632a27223ad63d7a57fdee00",
+      "bytes": 3341
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/premium_showcase_test.gd.uid",
+      "git_blob": "986e70bafa5469cbf338d6f0adcdd4a16971dd17",
+      "sha256": "24784263ef18a5c2d59c23363d85f0b000e5155d9b4d24b7a08ab4addd5ddbda",
+      "bytes": 20
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/recovery_save_test.gd",
+      "git_blob": "7b24c7f3a09778708fcb5df7b9ec1170d89a9dfa",
+      "sha256": "6323e70a7f823fa3df6bab13252e90663dcd14b60d19be658ba195440f019ea7",
+      "bytes": 5800
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/recovery_ui_test.gd",
+      "git_blob": "55ec041a74d2ad6473be4efaec4e5157583fdd0c",
+      "sha256": "6a820b46fdf3d6e4a81569d4d3cee3250c1e16fb3e8b3aa7c78b8708299303b9",
+      "bytes": 3164
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/ui_rebuild_test.gd",
+      "git_blob": "925d0117837ea30c8c9d2f1088aff8f59fcba1ec",
+      "sha256": "91eb5a747174f6280ac7949010244d04998be2d4bc04b645ec123a2176146ecb",
+      "bytes": 8908
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/world_view_test.gd",
+      "git_blob": "acac632ede60286971f55ba7662de8e3b90f9f5b",
+      "sha256": "32af005ca9460e05a56fe0dc36ab60091feb22d0105e26aeb882bdfa2347de5e",
+      "bytes": 7421
+    },
+    {
+      "source_path": "fablestead-rebuild/ui/world_view.gd",
+      "git_blob": "19fe9c70b986c664f0cba02dea2c36a984aa734b",
+      "sha256": "86be4e98bec8c5270229a5dea0f0037e933dc85bb1e3d3872d277c6591476c81",
+      "bytes": 52155
+    }
+  ]
+}

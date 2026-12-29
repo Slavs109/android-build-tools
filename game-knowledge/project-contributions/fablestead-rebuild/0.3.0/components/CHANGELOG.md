@@ -1,0 +1,20 @@
+# Rebuild changelog
+## 0.3.0-rebuild (code 3, internal golden art candidate)
+- Replace rejected primitive art with original hand-painted isometric architecture, farm, lumber camp, quarry, market, storehouse, conifer, oak, birch and moss-rock sprites. Continuous textured terrain, softer paths, canopy clearance and closer village camera.
+- Original CC0 43-joint resident, farmer, builder and guard rig family; 416 unique rendered V2 directional/state frames, smaller head proportions and distinct role gear. Runtime state and actual movement direction select clips; distance-based walking phase.
+- Refined dark forest/brass HUD and serif headings, all actual structure thumbnails, visible costs and sticky placement confirmation, explicit pause status.
+- Actual construction completion visual effects, original stereo environment ambience and distinct raid-result cues, reduced-motion and separate ambience settings.
+- No change to authoritative simulation/save schema or original package; prior recovery and charter gameplay remain. Source + exact compiled APK tests, actual native render evidence. Android/owner approval and full combat/population progression still pending; not production.
+
+## 0.2.0-rebuild (code 2, internal)
+- Actual emergency recovery and cancel/refund for incomplete construction; terminal loss freezes gameplay with restart path.
+- Prioritize essential production chains over duplicate sites.
+- Automatic saved settlement resume, atomic backup recovery, manual save isolation, confirmation before replace/cancel and persistent language. Hardened semantic save validation; compatible legacy v1 saves.
+- Stronger later threats, forecast staffed defense, actual raid rewards, and second village-charter milestone after establishing trade, storage and defense.
+- Source and compiled-APK regressions, real native touch/render review; Android install and owner approval remain deferred.
+
+## 0.1.0-rebuild (code 1)
+- Separate fresh Godot project and Android app, old Fablestead preserved.
+- Real construction/placement, autonomous workers, actual production chains, guard protection and scheduled threat, upgrade and isolated save.
+- Original colorful dimensional isometric golden assets and native HUD, compact controls and five SFX-only cues.
+- Exact signed prototype checks pass; device and owner prototype approval pending.
