@@ -1,0 +1,176 @@
+{
+  "project": "Slavs109/little-blacksmith",
+  "branch": "fablestead-rebuild",
+  "source_commit": "2711b89d30b63b094986716b5f7fd34ff8915fc9",
+  "source_tree": "93e8b6d6340d30039c2223c0687fbb60af3199a7",
+  "version": "0.4.0-rebuild",
+  "checks": {
+    "source": 2359,
+    "compiled": 2246
+  },
+  "signed_apk_sha256": "866f0ea78508cc13ee886b5f32dc18d9c960ab7a093045f77274662015ef2f35",
+  "license": "Original studio and CC0 rig assets; see component provenance",
+  "status": "development, Android emulator and owner approval pending",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/.studio/authoring/raid/README.md",
+      "sha": "2eca8dd9b35acaf4dd8003edebfaaa98d63ef7ce"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/.studio/authoring/raid/project_raid_bounds.py",
+      "sha": "a009a83d93764a5fa402d2a98805c670b4b77216"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/.studio/authoring/raid/pack_raid.py",
+      "sha": "bfae897244f1c863f0ae1f07eee49c6fc7b15231"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/.studio/authoring/raid/refine_raider.py",
+      "sha": "41313b6ed6cdccfc273c31e1f8e2cf64b0d4f162"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/.studio/authoring/raid/render_raid.py",
+      "sha": "793aaa2740209adeef3090b461d8f4281f7474a8"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_attack.png.import",
+      "sha": "af717b498d58a490afc3a468b52e133bf49a7f83"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/PROJECT_STATE.md",
+      "sha": "7eb9e32186914ef5fec5675619db224ad2147c57"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/CHANGELOG.md",
+      "sha": "6f15f130210dcc779a332eeffaf281d7ccb5130d"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/.studio/authoring/raid/shorten_guard.py",
+      "sha": "8f6ea68bde4bb4b092c9d828915c860b34933163"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_attack.png",
+      "sha": "ec683ecc3918ee815d983a86ab5b3df888bdf03a"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_ready.png.import",
+      "sha": "00f200f5b755229460987e50e44040ad72d5fc95"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_idle.png.import",
+      "sha": "075f8951676f37c394e7e55c8e6e7172f53c5b9f"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_idle.png",
+      "sha": "4d4d8c118cbfce57086f11edc02d98cc610e1c92"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_ready.png",
+      "sha": "ddefa92d2eadbcb11b31e18af69a4ff817444d25"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_walk.png",
+      "sha": "9bf979574b535da0a845803cdbe3eddc8be28e59"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_attack.png.import",
+      "sha": "c2d0bb3c37c14ca94fd42a33b50cf714c2561a4a"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/guard_walk.png.import",
+      "sha": "aba3c9aba401fdd1e6a02e7a6e0c0e1d71e1a828"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raid_atlas.json",
+      "sha": "5ee89cde605441ec6762eecb73e6d025fa919eef"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_attack.png",
+      "sha": "f13cd0d214a79ab9dc4d797962fb12ee1c329d60"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_death.png",
+      "sha": "6a3a96f20f18c150b6b4107e0d23127c49bf972c"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_death.png.import",
+      "sha": "8c32e48c2ac98c70f9b3f36879742bd8c22ba254"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_hurt.png.import",
+      "sha": "e1fd68bdaf11b4c5831f2343f7759243d2c30f4f"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_idle.png.import",
+      "sha": "76a6f94e1bacf76ff4092db0c2482d440254ef89"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_hurt.png",
+      "sha": "ef5b0006e1c50cf82b562581eab20d7b6812ab61"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_idle.png",
+      "sha": "a4f79523923735bd7fe52f055d41d68fed7a6f1c"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/docs/ASSET_PROVENANCE.md",
+      "sha": "9e14158efeeb8e8d7d7cc9d398de9c09e6dd6226"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_walk.png.import",
+      "sha": "6289c50788d70f52ba482930640b0c6832722271"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/export_presets.cfg",
+      "sha": "e2c74408726a8e7896d7c218bcdfdd351569e05b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/main.gd",
+      "sha": "f918aec06e6cbf4224fc92e1a75f937af9fb9716"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/assets/lookdev/raid/raider_walk.png",
+      "sha": "6f9fb3253688bd64af2fcf88a833448dc585ba6b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/tests/migration_test.gd.uid",
+      "sha": "0c73dca6a32946e6143d760f1b9c1a8a71fa3e0d"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/sim/world_sim.gd",
+      "sha": "aecfda5bc55be7459a574a369aca9c2f140f5430"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/project.godot",
+      "sha": "a9bc1d77b4d5ceb6b32fd5e8ca680b71ffa5f7f6"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/tests/migration_test.gd",
+      "sha": "3888eaaa9fccd88ce18c831a07efb336aec9e2da"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/tests/raid_sim_test.gd",
+      "sha": "333dbf35247d1cc0e8465dc1164532a89808ba39"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/tests/raid_visual_test.gd",
+      "sha": "32d0f3ad8a173276f485ceb54d91410731a19fb0"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/ui/world_view.gd",
+      "sha": "1cf23a8f51d40417c4bdb0edc5dba71d14dae163"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/tests/raid_visual_test.gd.uid",
+      "sha": "93b04568fccb3432081a251939536fd04fb66b02"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/tests/raid_sim_test.gd.uid",
+      "sha": "4c8497556fead02dadd5a208823e60552d90e12b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.4.0/components/TEST_REPORT.md",
+      "sha": "e721b6eccb22e829fb64694288584faa19982590"
+    }
+  ]
+}
