@@ -1,0 +1,88 @@
+{
+  "project": "Fablestead Rebuild",
+  "version": "0.2.0-rebuild",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_commit": "3e02e4b524119111623284ff9aa2784f9ec0c599",
+  "source_branch": "fablestead-rebuild",
+  "standard_commit": "c1edcb25672cb47a956dc6f71576950ceb77ed63",
+  "status": "project-scoped internal prototype; owner and Android gates pending",
+  "validation": {
+    "source_checks": 1268,
+    "packaged_checks": 1218,
+    "rendered_checks": 226,
+    "android_native": "pending"
+  },
+  "notes": "Original P0 recovery and autosave, semantic validation, second village milestone, defense forecast and regression tests. Source canonical in project branch; Godot 4.8; no new third-party assets or signing secrets. Previous unchanged shared contribution remains 0.1.0.",
+  "files": [
+    {
+      "source_path": "fablestead-rebuild/CHANGELOG.md",
+      "git_blob": "96495dc46e328831523302e5b5d473f36fd4a94c",
+      "bytes": 1172
+    },
+    {
+      "source_path": "fablestead-rebuild/PROJECT_STATE.md",
+      "git_blob": "8ea68e52f9029a36fc57bc48c0aba85338e77bff",
+      "bytes": 1602
+    },
+    {
+      "source_path": "fablestead-rebuild/README.md",
+      "git_blob": "bd47a79ae77b2c343580a1408e4b938a0c2fbd15",
+      "bytes": 1451
+    },
+    {
+      "source_path": "fablestead-rebuild/TEST_REPORT.md",
+      "git_blob": "0e48c55288c0285c7af0506e2105b41b69937bd7",
+      "bytes": 5718
+    },
+    {
+      "source_path": "fablestead-rebuild/export_presets.cfg",
+      "git_blob": "ba892785a3c1b02362004e59c59ac60bb9d8e0f3",
+      "bytes": 652
+    },
+    {
+      "source_path": "fablestead-rebuild/main.gd",
+      "git_blob": "f85d2161b69142b9a100a102a6f3a5faf930c378",
+      "bytes": 51780
+    },
+    {
+      "source_path": "fablestead-rebuild/project.godot",
+      "git_blob": "272b9f479388b1a007fc1db978511175eaa98483",
+      "bytes": 718
+    },
+    {
+      "source_path": "fablestead-rebuild/sim/world_sim.gd",
+      "git_blob": "ddf9d2adbea5ec273b4fc7e2b637259a00a78fc2",
+      "bytes": 33821
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/charter_progression_test.gd",
+      "git_blob": "19dd80d4cb66a6a3d0a9cab30db54a60a5ad6f32",
+      "bytes": 2524
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/charter_progression_test.gd.uid",
+      "git_blob": "124256a9d237aea07f932e2f3afdfb0f7df1ac32",
+      "bytes": 20
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/recovery_save_test.gd",
+      "git_blob": "e0529e76a112fd7a17cd8b3e4324f90f491b9c9e",
+      "bytes": 5672
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/recovery_save_test.gd.uid",
+      "git_blob": "69e0cc4eb8dee66d577296deb2a5b0652c5d51d4",
+      "bytes": 20
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/recovery_ui_test.gd",
+      "git_blob": "e7aa99622682d2dd17da723ee611ae24cb65caf0",
+      "bytes": 3024
+    },
+    {
+      "source_path": "fablestead-rebuild/tests/recovery_ui_test.gd.uid",
+      "git_blob": "fe8c79177d515f4dae11c23544d917749e1ab452",
+      "bytes": 20
+    }
+  ]
+}
