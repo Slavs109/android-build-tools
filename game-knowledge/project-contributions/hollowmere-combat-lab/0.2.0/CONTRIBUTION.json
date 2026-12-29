@@ -1,0 +1,154 @@
+{
+  "project": "Slavs109/Hollowmere",
+  "branch": "combat-lab",
+  "commit": "a74795fff516e51c407ca9c8404e2c70405fadd5",
+  "canonical_url": "https://github.com/Slavs109/Hollowmere/tree/a74795fff516e51c407ca9c8404e2c70405fadd5",
+  "author": "Slavs109 Studio original code and adaptations",
+  "license": "Project-specific original source retained under existing project terms; licensed KayKit native GLBs remain in authorized project with ASSET-SOURCE-RECEIPT and credits. No third-party models copied into central contribution.",
+  "scope": "0.2.0 one-duel camera, controls, animations, original mesh details, VFX and five nonmusical original procedural cues. No new dependencies.",
+  "cue_provenance": "Original Hollowmere fx/sfx.gd subset adapted; recovered-review source SHA256 a41e66bd21b8ee41e9b0ad4413af159093e7509e4941be5c35fcb8d698dbcac3.",
+  "verification": "26+46 source, 26+46 compiled APK, 4020 art source. Actual desktop frame evidence; Android pending. SHA256 08c24cc07580dfc5b53260c987879d2b826914a9b26e409cae972cb31a6c3fff.",
+  "sources": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1204,
+      "sha256": "a3dfe5fc9a4612aa0b5616adb7a8dc3d749e53a02c9bb819ab3678fcba1e2ed1",
+      "git_sha": "edba7904d19525d335d7a713f27e1b57a0288a1e",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/CHANGELOG.md"
+    },
+    {
+      "path": "GAME_DESIGN.md",
+      "bytes": 2041,
+      "sha256": "728ac1030f3202cede5b28dde7a3586586cf6035c53f9aa901bfb86170326aa6",
+      "git_sha": "c54faef50ea73a5ce0b2cb1e875ea978ebf4ccb7",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/GAME_DESIGN.md"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "bytes": 1436,
+      "sha256": "a945adc6f3839e845198f51f6a029c80433051815568f0525d23d36c9eb7b6bc",
+      "git_sha": "d3b6dbc2820a3ea9a4f3065acea60db9603b5999",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/PROJECT_STATE.md"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1725,
+      "sha256": "f480632ab0d09b51150daa0e9a8cce25210987ff2c9a6f51d12659db66a2ecdc",
+      "git_sha": "62b2b5ec4b59c72d77de41ba07254f3e6ebf1a99",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/README.md"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 3174,
+      "sha256": "0e4ab491fa4552426e5973301f6eba6ba988c73749bc80f3f046903bf459b6ad",
+      "git_sha": "85f7980caf947f78bebabccb9680a26491e12504",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/TEST_REPORT.md"
+    },
+    {
+      "path": "art/character_art.gd",
+      "bytes": 24703,
+      "sha256": "580f4ebd5b35274f247112809a5b73675a8a49b8c3e5a3647f5b67affb6349cd",
+      "git_sha": "041f4d662e890fd80066b085c68b62e6b12eaa05",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/art/character_art.gd"
+    },
+    {
+      "path": "art/lab_character_detail.gd",
+      "bytes": 8436,
+      "sha256": "8b325f6ac09accb10d331b3bbba29a63445bd6abb339a7acc3935138036bf876",
+      "git_sha": "6f4a51e423d65f976481e5dc8c317e5b2504e92b",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/art/lab_character_detail.gd"
+    },
+    {
+      "path": "art/lab_character_detail.gd.uid",
+      "bytes": 20,
+      "sha256": "1547e59a90874c9510f2b9881b9014f3f154227504912bd255f670ecbd63e3bd",
+      "git_sha": "81ed190a6fc9fc6f1c250eb79bf1902b5e4a8964",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/art/lab_character_detail.gd.uid"
+    },
+    {
+      "path": "combat_lab.gd",
+      "bytes": 20054,
+      "sha256": "a7655fa1d981a69b907b3b073fa7b03aa26b628e0019dfdccde7fc978fec93fd",
+      "git_sha": "811b7d949dc0484cc0d599f170d8dd62ec4eec0d",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/combat_lab.gd"
+    },
+    {
+      "path": "export_presets.cfg",
+      "bytes": 594,
+      "sha256": "2841a398d90caa64b6d34165887c11b4edb6a11a5066adac7bf9092323b7ccca",
+      "git_sha": "89efca036fedd0ea8063065f9ff575990c5757a6",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/export_presets.cfg"
+    },
+    {
+      "path": "lab_hud.gd",
+      "bytes": 6363,
+      "sha256": "f6bd55e9f64dde7f72ce0e6c6b640af99f8bbc4fa01903c79fe4f140a4529e7b",
+      "git_sha": "e09671f17ce40954c94378e8b176cb8aef5bb819",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/lab_hud.gd"
+    },
+    {
+      "path": "lab_sfx.gd",
+      "bytes": 3757,
+      "sha256": "463277fffffa24e18edf7b041ac15eb5d11532a63da21797ec5eff2f2fac8638",
+      "git_sha": "3f71da0dd6c1cf851c5215ad1ed199b8c138eb96",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/lab_sfx.gd"
+    },
+    {
+      "path": "lab_sfx.gd.uid",
+      "bytes": 20,
+      "sha256": "535de0c9c441eea426287a7df39d2df4c6068516fa82a659b87e0937df284b51",
+      "git_sha": "42cf1828a1749a05a88d6bc83f73589e96bc93b4",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/lab_sfx.gd.uid"
+    },
+    {
+      "path": "project.godot",
+      "bytes": 684,
+      "sha256": "f6f87ebc55904d44f969f9f1a1fe9750c990779abab069b8f0785cdd4f20cae8",
+      "git_sha": "19cfd04441b3260748f50845eb347e52e88bb96d",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/project.godot"
+    },
+    {
+      "path": "tests/capture_duel.gd",
+      "bytes": 3349,
+      "sha256": "cc2e82ccd660268bf3525f75afb05251bd996d706ede754b68b85733dac3ce4a",
+      "git_sha": "66c5df10504dafc556c64abd8a889d61698beaaf",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/tests/capture_duel.gd"
+    },
+    {
+      "path": "tests/duel_test.gd",
+      "bytes": 5927,
+      "sha256": "9bb2315452a00dc156c68f83193194df13ac3dc3c7ea339183ebdd067b70d662",
+      "git_sha": "4e4d478cd9a3c8987cab279082d660bf4fed984c",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/tests/duel_test.gd"
+    },
+    {
+      "path": "tests/fixtures/character_art_baseline.gd",
+      "bytes": 23179,
+      "sha256": "c25fc5be903eae192fb2180245e9251008101b529e9a956cd2c9ea8dc60d556d",
+      "git_sha": "cba20f38b3d79ef9e97e2c5d570430694e224e56",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/tests/fixtures/character_art_baseline.gd"
+    },
+    {
+      "path": "tests/lab_character_art_test.gd",
+      "bytes": 3830,
+      "sha256": "f9f84c15c090be81cf67ef60cac347efe52f6a5db26d712850b7b736b2d059e4",
+      "git_sha": "ba33acd2cd10106be2b7d01c498c0f79ad37264c",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/tests/lab_character_art_test.gd"
+    },
+    {
+      "path": "tests/refinement_test.gd",
+      "bytes": 7246,
+      "sha256": "c6b52c0e2d67d23defa648b7df3c67bba7a7cfffd9de409ae704de9002ccf34d",
+      "git_sha": "432994ab57878fc53b2e1c18c5081e94be4dd6ed",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/tests/refinement_test.gd"
+    },
+    {
+      "path": "tests/refinement_test.gd.uid",
+      "bytes": 20,
+      "sha256": "a184af187c1f3bcef8ed2814d2265516d987baf8205f574c4c09db656c552e49",
+      "git_sha": "29d3282b07e97fd90a5b790cf92b415ab086c9cb",
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/a74795fff516e51c407ca9c8404e2c70405fadd5/tests/refinement_test.gd.uid"
+    }
+  ],
+  "notes": "Exact project-scoped copies of modified original code and reusable tests included below. Baseline fixture references original project code by immutable hash. One canonical source for future editing; Claude and Codex use same game branch, fixture evidence, and studio standard."
+}
