@@ -1,0 +1,125 @@
+{
+  "project": "Slavs109/little-blacksmith",
+  "branch": "fablestead-rebuild",
+  "source_commit": "b572d6fdaeff9d4fb80f0d7c991c1cba5b67d0e4",
+  "source_tree": "88f7c477dfcf04014b6be36f7d8c4870bfda9046",
+  "version": "0.5.0-rebuild",
+  "checks": {
+    "source": 2650,
+    "compiled": 2532,
+    "native_desktop": 856
+  },
+  "signed_apk_sha256": "9cdf2ebb30c3b143a38052b2e74785cb484056f2623210904f86b3f9794892ee",
+  "license": "Original studio systems and cottage art derived from own original asset; loopback-only native QA helper test-only",
+  "status": "development candidate, Android runtime/owner visual approval pending, independent scoped score 72",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/.studio/authoring/native-display/xorg-loopback-only.c",
+      "sha": "07dd777d8e766a1732eaa33ab4b968fe221aef5f"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/.studio/authoring/premium/crop_cottage_tier2.py",
+      "sha": "ca87fb7afab69674cc752b5ed9b0094e6f5db4a8"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/.studio/authoring/native-display/run-native.sh",
+      "sha": "492b1b06d23a3994f371b89f5d3d1f2ee85765f4"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/.studio/authoring/native-display/README.md",
+      "sha": "2a7929656041dcb05d05e70e8718ee8eff892911"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/.studio/authoring/native-display/xorg.conf",
+      "sha": "c727b5a76219e060596612c21a9eb5e34677607e"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/TEST_REPORT.md",
+      "sha": "8fa314299369ab246357b9c86b480267267d40ae"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/assets/lookdev/cottage_tier2_manifest.json",
+      "sha": "e65ec0db00fed96d4231844f0235f4d806582e24"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/CHANGELOG.md",
+      "sha": "004779d946f50d7012288e38ea2e7dcb659dd839"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/PROJECT_STATE.md",
+      "sha": "606d991f5eb451c18471b6219e87dce32070ffe8"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/assets/lookdev/house_tier2.png",
+      "sha": "bf15f28a9bf791b71c77fa734253920aa12f0190"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/export_presets.cfg",
+      "sha": "04a800c904ddf9d34642c1d93fe1153749b4d24f"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/assets/lookdev/house_tier2.png.import",
+      "sha": "ec557bda8017f72f3ee674c572153aecae0bce15"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/docs/ASSET_PROVENANCE.md",
+      "sha": "8bbfed6645e2569694a039811ac7a43b2c5822c6"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/docs/PRODUCTION_REVIEW_0_5.md",
+      "sha": "613ec4ed970492f05bc6f0302c13f7d9c60001eb"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/docs/COUNCIL_POLICY_REVIEW.md",
+      "sha": "0d41e416c2974d0f36a8b2d0447e254404df7f56"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/tests/construction_visual_test.gd.uid",
+      "sha": "9248c1cb4fb0c94435f73b299c391c44dc33153a"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/main.gd",
+      "sha": "6cbcc666975d703fe1053882c6a84be1cf28f3ae"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/tests/construction_visual_test.gd",
+      "sha": "ab477df57f5d0170d3974fae027f2c534f11b68c"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/project.godot",
+      "sha": "98081fc89c8a36e9f10b11d066eacb53f73c4e44"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/sim/world_sim.gd",
+      "sha": "22478f321b6f7778d4c537accdedd93d42f72533"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/tests/council_policy_test.gd.uid",
+      "sha": "ec7c2c431365781c69b02f8797d503b0d8236198"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/tests/council_policy_test.gd",
+      "sha": "a9fbbb34748403a506492ed3f94601b088616294"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/tests/ui_rebuild_test.gd",
+      "sha": "da67951756bef7c0841b7d5cae4f82252bc9b1f3"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/ui/confirm_modal.gd",
+      "sha": "85c63f7c4399b55b9ef2b015a2adf21fd6425c78"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/tests/recovery_ui_test.gd",
+      "sha": "4a5fb4a03f4dc2d2eda9e9600221b79009bd9299"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/ui/confirm_modal.gd.uid",
+      "sha": "192c5853de4316dd873e0ed08ff46e5c11f367dd"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead-rebuild/0.5.0/components/ui/world_view.gd",
+      "sha": "b9fe44728f00eeeb93785d17d8eda99cdf87a956"
+    }
+  ]
+}
