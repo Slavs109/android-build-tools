@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner_direction": "approved revised natural textured art; exact asset and runtime validation still required",
-  "project_review_commit": "7afc3d549243482c3a92fe59652ba641d8fca725",
+  "project_review_commit": "ae52bf900005bb6eff36c4df09dc4fe5d20945b0",
   "species": [
     {
       "species": "dog",
@@ -135,20 +135,20 @@
       "source_slug": "berkshire-pig",
       "source_sha256": "5dc6f82554fc0969a945760c62b5f27d1ca1154ac4df8bd1b9d9c308a1b496f3",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route",
       "tested_tiers": [
         {
           "file": "pig-mobile.glb",
-          "sha256": "8a2e90a30ad21d427ee30c458d035a97a6cbedcb193d79fcf544db8f3ef01ded",
-          "bytes": 2319276
+          "bytes": 2319276,
+          "sha256": "8a2e90a30ad21d427ee30c458d035a97a6cbedcb193d79fcf544db8f3ef01ded"
         },
         {
           "file": "pig-close.glb",
-          "sha256": "f583a1f4c2e215a298598be3f1ead02b30c2926c230134387d3743aee8b106a8",
-          "bytes": 1915256
+          "bytes": 1915256,
+          "sha256": "f583a1f4c2e215a298598be3f1ead02b30c2926c230134387d3743aee8b106a8"
         }
       ],
-      "limits": "adult source morphology, safe idle/walk/trot/alert/sniff"
+      "limits": "Actual native grounded ambient behavior and protected live habitat in expanded debug route. Default unchanged; unsupported feeding/combat/death etc not claimed, Android pending."
     },
     {
       "species": "sheep",
@@ -182,20 +182,20 @@
       "source_slug": "billy-goat",
       "source_sha256": "bc29711dedba3947a948f46cc299938b090c3201ce8a8e5946082a5d10ff2429",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route",
       "tested_tiers": [
         {
           "file": "goat-mobile.glb",
-          "sha256": "f63b2010fcc721ef1abeeaa8a7c4f4c423d485108773f6be94b8127f2764ffa7",
-          "bytes": 3633760
+          "bytes": 3633760,
+          "sha256": "f63b2010fcc721ef1abeeaa8a7c4f4c423d485108773f6be94b8127f2764ffa7"
         },
         {
           "file": "goat-close.glb",
-          "sha256": "0df87350ed0573b3e05b1494e1d8fbe04862ad60ebe195f3124b56972b2364de",
-          "bytes": 2630576
+          "bytes": 2630576,
+          "sha256": "0df87350ed0573b3e05b1494e1d8fbe04862ad60ebe195f3124b56972b2364de"
         }
       ],
-      "limits": "adult male only, safe idle/walk/trot/alert/browse-height"
+      "limits": "Actual native grounded ambient behavior and protected live habitat in expanded debug route. Default unchanged; unsupported feeding/combat/death etc not claimed, Android pending."
     },
     {
       "species": "chicken",
@@ -203,7 +203,7 @@
       "source_slug": "bantam-chicken",
       "source_sha256": "04ee92fcd06e8e7178df253ba96f65608541a6804aed17d61ab67a9faa99653b",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "integrated_debug_route_hen_only",
+      "game_route_status": "integrated_debug_route_hen_and_rooster",
       "tested_tiers": [
         {
           "file": "hen_v5_normal.glb",
@@ -231,7 +231,7 @@
           "bytes": 1850804
         }
       ],
-      "limits": "Hen live in conditional review route; actual rooster sex morphology rig and native clips validated separately, live integration/breeding pending."
+      "limits": "Actual hen and separate male rooster route, native sex morphology, validated breeding scheduler; no lifetime/complete animal population claim."
     },
     {
       "species": "duck",
@@ -239,20 +239,20 @@
       "source_slug": "mallard-duck",
       "source_sha256": "0415b1a016a9198413c677dcc372fa276d8d12dac2bb37dd7147d0d50acbd989",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_ground_only",
+      "game_route_status": "integrated_debug_route_ground_only",
       "tested_tiers": [
         {
-          "file": "duck.glb",
-          "sha256": "5db2fce921c3a9e5d7ed25fce8991780417ba4677e0830c38e8176256986c52b",
-          "bytes": 1056504
+          "file": "duck_normal.glb",
+          "bytes": 1056504,
+          "sha256": "5db2fce921c3a9e5d7ed25fce8991780417ba4677e0830c38e8176256986c52b"
         },
         {
-          "file": "duck.glb",
-          "sha256": "24b06ce20e123883dc1c67b740a81e3a7d477062c49eff93e5a35627df217f38",
-          "bytes": 1726060
+          "file": "duck_high.glb",
+          "bytes": 1726060,
+          "sha256": "24b06ce20e123883dc1c67b740a81e3a7d477062c49eff93e5a35627df217f38"
         }
       ],
-      "limits": "six safe ground clips; no swim/fly; dry habitat only"
+      "limits": "Actual confined land duck and safe native motion in expanded route. No swimming claim."
     },
     {
       "species": "rabbit",
@@ -260,9 +260,15 @@
       "source_slug": "cottontail-rabbit",
       "source_sha256": "a8c59008566740d56f7a4e30be1603aefd2219d2e4125fd8476f7d96339e78e3",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "rabbit-distance-v1.glb",
+          "bytes": 3313416,
+          "sha256": "5d4ffd071a58fbdbff0c0be9b1625729db1fb5fceeb28fcaf25356da3ffbb4c2"
+        }
+      ],
+      "limits": "Actual native in-place airborne hop and 25 joints; world planar air/landing controller required before roaming."
     },
     {
       "species": "wolf",
@@ -291,9 +297,20 @@
       "source_slug": "grizzly-bear",
       "source_sha256": "a1f61dac1def8eb02f841e7ec752aa9935945abdecf1c8989f8b9e5bf690415f",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "bear-candidate.glb",
+          "bytes": 981460,
+          "sha256": "f62e1a04e7ef15d44548b09a2fc8a8fe7e7844050a2d1d15b2c8433aff8a3b6c"
+        },
+        {
+          "file": "bear-candidate.glb",
+          "bytes": 4438080,
+          "sha256": "de7525c3f80eb4839539ee43cf7d1391245766a2f0761c328961f45738c879a6"
+        }
+      ],
+      "limits": "Distinct grizzly anatomy, safe idle/walk/alert, 14419/0 native; actual matched desktop camera +4.23% primitives. No combat or running."
     },
     {
       "species": "deer",
@@ -301,20 +318,20 @@
       "source_slug": "black-tailed-deer",
       "source_sha256": "944800f0a5398ae95050ab6ad757b1828577044ec4814f0360ade7ddf41a9b3c",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route",
       "tested_tiers": [
         {
           "file": "deer-mobile.glb",
-          "sha256": "f66482aa2fb0cc5cc9f589035dfcb5477d11fefad194c4315df700df228c60d7",
-          "bytes": 3774680
+          "bytes": 3774680,
+          "sha256": "f66482aa2fb0cc5cc9f589035dfcb5477d11fefad194c4315df700df228c60d7"
         },
         {
           "file": "deer-close.glb",
-          "sha256": "a7cb7c11de42fa03e450460c1fa23ad5e217916837aa6140e44fd043d64bde30",
-          "bytes": 2704884
+          "bytes": 2704884,
+          "sha256": "a7cb7c11de42fa03e450460c1fa23ad5e217916837aa6140e44fd043d64bde30"
         }
       ],
-      "limits": "male adult buck, idle/walk/trot/alert and browse-height only, actual placement candidate not actor"
+      "limits": "Actual native grounded ambient behavior and protected live habitat in expanded debug route. Default unchanged; unsupported feeding/combat/death etc not claimed, Android pending."
     },
     {
       "species": "elk",
@@ -322,20 +339,20 @@
       "source_slug": "elk-bull",
       "source_sha256": "5ccbd676b46be693401116379e64568ac13d6c86e425235e2ee0a3b2efe23803",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route",
       "tested_tiers": [
         {
           "file": "elk-mobile.glb",
-          "sha256": "9e68ca95d886a52e3c2b90c9dfdfc1cdc7a1001eff19a45ce746753d0f71b403",
-          "bytes": 3587484
+          "bytes": 3587484,
+          "sha256": "9e68ca95d886a52e3c2b90c9dfdfc1cdc7a1001eff19a45ce746753d0f71b403"
         },
         {
           "file": "elk-close.glb",
-          "sha256": "e2f1762f13e9651383422853f97b89f909b2a85551918b2bd910abf47ffa7b50",
-          "bytes": 2567516
+          "bytes": 2567516,
+          "sha256": "e2f1762f13e9651383422853f97b89f909b2a85551918b2bd910abf47ffa7b50"
         }
       ],
-      "limits": "adult male only, safe idle/walk/trot/alert/browse-height"
+      "limits": "Actual native grounded ambient behavior and protected live habitat in expanded debug route. Default unchanged; unsupported feeding/combat/death etc not claimed, Android pending."
     },
     {
       "species": "fox",
@@ -364,20 +381,20 @@
       "source_slug": "wild-boar",
       "source_sha256": "7b0a5b2a02b54ff356dad8936289fb12259dd20697e3e1ba8626032f0f5b40a1",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "staged_rigged_motion_verified",
+      "game_route_status": "integrated_debug_route",
       "tested_tiers": [
         {
           "file": "boar-mobile.glb",
-          "sha256": "1eefdcf0b70bca3bfda4b0f021d95827a36f5169982b594bdf8f34e222d4f6d1",
-          "bytes": 3842224
+          "bytes": 3842224,
+          "sha256": "1eefdcf0b70bca3bfda4b0f021d95827a36f5169982b594bdf8f34e222d4f6d1"
         },
         {
           "file": "boar-close.glb",
-          "sha256": "b9a2b004277754fa5b115f3a1f18a5079cfed2a1829b295399d5bcdc0981c5fa",
-          "bytes": 2812016
+          "bytes": 2812016,
+          "sha256": "b9a2b004277754fa5b115f3a1f18a5079cfed2a1829b295399d5bcdc0981c5fa"
         }
       ],
-      "limits": "adult tusked male, safe idle/walk/trot/alert/sniff"
+      "limits": "Actual native grounded ambient behavior and protected live habitat in expanded debug route. Default unchanged; unsupported feeding/combat/death etc not claimed, Android pending."
     },
     {
       "species": "mountain lion",
@@ -385,9 +402,15 @@
       "source_slug": "mountain-lion",
       "source_sha256": "acc6f3c49195a2cf052c0498edbd48f1f226b80315461332127e2ed7559f8e6c",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "lion-distance-v3.glb",
+          "bytes": 2590816,
+          "sha256": "37b9c11eebebb69c9d056a0cb90fd10f93fbeee580e76d92e226b58dc7d106b3"
+        }
+      ],
+      "limits": "Actual 28-joint mountain lion, six clips and normal tier 2800 tris; no attack or sprint."
     },
     {
       "species": "squirrel",
@@ -405,9 +428,20 @@
       "source_slug": "raccoon",
       "source_sha256": "8a33205d31c5afa7bdc016ea6679041479725e1cf3fb2fb4d463a42065102d10",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "raccoon-candidate.glb",
+          "bytes": 965448,
+          "sha256": "52aa5a38a43d96e0a92650fd6869b3df731ed202154785a1966396c6587b0072"
+        },
+        {
+          "file": "raccoon-candidate.glb",
+          "bytes": 3411372,
+          "sha256": "3d1747bcc165027ade795891e74d457636c47af600fb707ee5d4256f451bc2c2"
+        }
+      ],
+      "limits": "24 joints, five native clips; actual natural gait and source face, low contrast on plaza, no climbing/feeding/swim."
     },
     {
       "species": "bison",
@@ -467,9 +501,20 @@
       "source_slug": "barn-owl",
       "source_sha256": "d8cb600b65b0be40eb93d50de0fe4c3f68ba2460c5008db63b8e831a12863aa2",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_perched_only",
+      "tested_tiers": [
+        {
+          "file": "owl.glb",
+          "bytes": 2891100,
+          "sha256": "78462fb7f075a36bd60efa013a8df8d7db540d355453d96b8e1151695867842b"
+        },
+        {
+          "file": "owl.glb",
+          "bytes": 4028668,
+          "sha256": "649a1e00c987f6bd5ad6ddca8675ccd18f7fe32416c5a628597ea4d7d71d2abf"
+        }
+      ],
+      "limits": "Actual native perched head/idle/alert, talon contact, artificial source support cleaned; no flight or ground locomotion."
     },
     {
       "species": "raven",
@@ -521,11 +566,11 @@
       "tested_tiers": [
         {
           "file": "trout-normal.glb",
-          "sha256": "38edb47c33fa7cbef091fc46224ca8a00284fb6bb2df805564d2cc1b55a95c9c",
-          "bytes": 495744
+          "bytes": 495744,
+          "sha256": "38edb47c33fa7cbef091fc46224ca8a00284fb6bb2df805564d2cc1b55a95c9c"
         }
       ],
-      "limits": "Physical freshwater habitat and three true 3D swimming trout, combined 86,680 native checks and original 173,360 checks, no fishing or Android."
+      "limits": "Three true aquatic trout inside physical pond, actual native motion, modal pause and own save namespace, no fishing or Android."
     },
     {
       "species": "frog",
@@ -533,9 +578,9 @@
       "source_slug": "frog",
       "source_sha256": "14496656613f5ffcf6929ca5e6adfa837188e59a1f928daec19f2048bfca00d9",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
+      "game_route_status": "rig_work_in_progress",
       "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "limits": "Actual 21-joint native and Jolt hop proof, source fused platform rejected; corrected topology retest underway. No live world spawn or swim."
     },
     {
       "species": "turtle",
@@ -564,9 +609,20 @@
       "source_slug": "crocodile",
       "source_sha256": "afc3a4479606ea308f99cb89a6f6fcabc4f35e97de5145abe55a953c38dfc5dc",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "crocodile.glb",
+          "bytes": 1286704,
+          "sha256": "3cd9c43313e334d43fb4d1aacd12cdebfc767daa3c6312940e28e91d17a42fbe"
+        },
+        {
+          "file": "crocodile.glb",
+          "bytes": 3406404,
+          "sha256": "e2ae608435a88b76fb845279461f69648cda2b6009073f3cae25c7dbe8038557"
+        }
+      ],
+      "limits": "Exact welded V2 normal, idle/slow walk/alert, native toe/jaw/tail test; no swim/attack/world spawn."
     },
     {
       "species": "dragon",
@@ -615,9 +671,20 @@
       "source_slug": "wolf-spider",
       "source_sha256": "6565bbd3f7b9f75f5985eefe9ef426d4e17ccb9451cdc58b0eafa61cb9f74499",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "giant-spider.glb",
+          "bytes": 1208584,
+          "sha256": "2c96012afb0acde2ced799e2e2611fa7f8dae325a7602374a78744bc2c0208e8"
+        },
+        {
+          "file": "giant-spider.glb",
+          "bytes": 3182712,
+          "sha256": "6e4bcac657bd1ab0be142749a3538013bd8d65803c89c46341b45387f16162f8"
+        }
+      ],
+      "limits": "Original eight-leg fantasy variant based on exact CC0 wolf spider, actual native walk/alert; no combat or world spawn."
     },
     {
       "species": "magical stag",
@@ -625,9 +692,20 @@
       "source_slug": "white-tailed-deer-buck",
       "source_sha256": "3e74a1cefcafcd00cfd7b157515e3115a69a88b992e375b41855c135c4181dd1",
       "source_license": "CC0-1.0, explicit exact page table + license section; static model and texture rights",
-      "game_route_status": "not_rigged_or_missing_exact_source",
-      "tested_tiers": [],
-      "limits": "No verified game-ready rig or live behavior; do not claim completed."
+      "game_route_status": "staged_rigged_motion_verified",
+      "tested_tiers": [
+        {
+          "file": "stag-mobile.glb",
+          "bytes": 4023032,
+          "sha256": "23b4b5578e5782e97665b3f80f02639a8a4aa7331ba42842ff5c829b23504144"
+        },
+        {
+          "file": "stag-close.glb",
+          "bytes": 3604792,
+          "sha256": "062fceda4e2908a4b9aa7d5822e2343c5fdf7dab4760b8debb2bcd0e85c41c46"
+        }
+      ],
+      "limits": "Original antler/crystal/bronze geometry on deer base; no magic ability or world spawn."
     },
     {
       "species": "wyvern",
