@@ -1,0 +1,108 @@
+{
+  "status": "standalone internal prototype; no campaign/production release",
+  "sources": [
+    {
+      "path": "actor.gd",
+      "sha256": "3081c893a60867572236bcf843026b413daeae1e6bd1c4825988d9faf8fdd84b",
+      "bytes": 4660,
+      "source": "Slavs109/Hollowmere ebed87 exact copy"
+    },
+    {
+      "path": "gameplay_rules.gd",
+      "sha256": "c82d0e2f8633aacd6b7d5098515df8d9a28b4805aed1a91964e30f299edbea9f",
+      "bytes": 5028,
+      "source": "Slavs109/Hollowmere ebed87 exact copy"
+    },
+    {
+      "path": "combat_styles.gd",
+      "sha256": "066d0836ee6813a109a5874b6b1ae6a8b127823e987c70a976ae90d55c0c7686",
+      "bytes": 6214,
+      "source": "Slavs109/Hollowmere ebed87 exact copy"
+    },
+    {
+      "path": "framework/health.gd",
+      "sha256": "b618f20a4012845b1336aa6d9f2ef48da71209857a475a923b15215146d02a43",
+      "bytes": 1408,
+      "source": "Slavs109/Hollowmere ebed87 exact copy"
+    },
+    {
+      "path": "framework/cooldown.gd",
+      "sha256": "0b2cc51d2c75dddb7637fa9599c02f4b9bca8b49e39a8e9ce6334daa97e227e5",
+      "bytes": 399,
+      "source": "Slavs109/Hollowmere ebed87 exact copy"
+    },
+    {
+      "path": "art/character_art.gd",
+      "sha256": "c25fc5be903eae192fb2180245e9251008101b529e9a956cd2c9ea8dc60d556d",
+      "bytes": 23179,
+      "source": "Slavs109/Hollowmere ebed87 exact copy"
+    },
+    {
+      "path": "assets/characters/Knight.glb",
+      "sha256": "e964ff0bc2425617e27024aee9955e7df4fe202323ba304f23b439804145be17",
+      "bytes": 843428,
+      "source": "Slavs109/Hollowmere ebed87 exact copy",
+      "provenance": {
+        "path": "assets/characters/Knight.glb",
+        "bytes": 843428,
+        "git_blob_sha1": "1f4922580d502623cadf3952b4fbb78d9236c26f",
+        "migration_source": "game-assets/medieval-demo/characters/Knight.glb",
+        "migration_exact": true,
+        "source_status": "derived_pipeline",
+        "license": "CC0-1.0",
+        "source_evidence": "Character processed by the original checked-in Blender pipeline; official source filename and CC0 license confirmed; transformed binary is not byte-identical.",
+        "upstream": [
+          {
+            "name": "KayKit-Character-Pack-Adventures-1.0",
+            "path": "addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb",
+            "sha": "717b56ca2b5ff5392679774725201ba03a3eefab",
+            "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+            "match": "source_filename_not_byte_identical"
+          }
+        ]
+      }
+    },
+    {
+      "path": "assets/characters/Skeleton_Warrior.glb",
+      "sha256": "6ee3ca906569d6c77b4c9347181fe880fe977d7fbee37e1d9a04c036e11b9fba",
+      "bytes": 933536,
+      "source": "Slavs109/Hollowmere ebed87 exact copy",
+      "provenance": {
+        "path": "assets/characters/Skeleton_Warrior.glb",
+        "bytes": 933536,
+        "git_blob_sha1": "0949ca93de96a56d381fa1e5943b6f9e9a5b87b3",
+        "migration_source": "game-assets/medieval-demo/characters/Skeleton_Warrior.glb",
+        "migration_exact": true,
+        "source_status": "derived_pipeline",
+        "license": "CC0-1.0",
+        "source_evidence": "Character processed by the original checked-in Blender pipeline; official source filename and CC0 license confirmed; transformed binary is not byte-identical.",
+        "upstream": [
+          {
+            "name": "KayKit-Character-Pack-Skeletons-1.0",
+            "path": "addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Warrior.glb",
+            "sha": "769e85c9e4cee8d1bd0952ddb3e9d26293144581",
+            "commit": "15b62b9bad122f72926c10fb14d622c73819fa54",
+            "match": "source_filename_not_byte_identical"
+          }
+        ]
+      }
+    },
+    {
+      "path": "icon.png",
+      "sha256": "21cf795cfb14e7ec8b9185cf82790544ab7f251de457f16d09bfba58193531f1",
+      "bytes": 89084,
+      "source": "Slavs109/Hollowmere ebed87 exact copy",
+      "provenance": {
+        "path": "icon.png",
+        "bytes": 89084,
+        "git_blob_sha1": "16ff0855eb94bb6aeb7ad4977a8de9b9b2570b62",
+        "migration_source": null,
+        "migration_exact": false,
+        "source_status": "studio_original_verified",
+        "license": "Original project-owned artwork, no third-party assets",
+        "source_evidence": "Original Hollowmere crest drawn using project-owned procedural vector shapes and authored palette in studio/render_icon.py, rendered at 432x432. PNG SHA-256 21cf795cfb14e7ec8b9185cf82790544ab7f251de457f16d09bfba58193531f1. Replaces legacy undocumented cropped icon; same app name and package ID.",
+        "upstream": []
+      }
+    }
+  ]
+}

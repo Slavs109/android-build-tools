@@ -1,0 +1,316 @@
+{
+  "status": "owner_approved_small_internal_prototype_not_production_release",
+  "project": "Slavs109/Hollowmere",
+  "branch": "combat-lab",
+  "commit": "815360fdc4e274d5556a5a8c21860145648325ee",
+  "canonical_url": "https://github.com/Slavs109/Hollowmere/tree/815360fdc4e274d5556a5a8c21860145648325ee",
+  "prior_full_review": "ebed87e45d83a648e5e28aaff67f236b1de2dbbb",
+  "scope": "One knight vs one skeleton, fixed training arena, actual input/attack/dodge/telegraph/damage/victory/defeat/reset. No campaign, wildlife, progression.",
+  "sources": [
+    {
+      "path": ".gitignore",
+      "sha256": "9bac7258c0a9f5cadaadf4cd5595b0baa4abbad0b040524fc584dba020e0450c",
+      "git_blob": "6036035a6209ef83cc0cbaff43ea936e0058826b",
+      "bytes": 52,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/.gitignore"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "b61a2c128807bdea89d5f0af22b18dea47c3f48605f2a5408e4cb8b596905349",
+      "git_blob": "ea8d9db4bbe62dbfdcf2e79317732c7891e29073",
+      "bytes": 904,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/AGENTS.md"
+    },
+    {
+      "path": "ASSET-SOURCE-RECEIPT.json",
+      "sha256": "29ae90d54b108fceb761bae92a8b7f51baa4569c79a003e5ca2ffd67ad5a3cd2",
+      "git_blob": "bef46fee7b78e0414d1e3cf18702056abaf4126e",
+      "bytes": 4617,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/ASSET-SOURCE-RECEIPT.json"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "593cccb280fb2bb8ce1770546443bde5c5fcc37c2e992e18599837a8f12a9b1c",
+      "git_blob": "8856374b88f559b7114e85aeabc830babb3c9164",
+      "bytes": 417,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/CHANGELOG.md"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "7587b43e8c21d44204d187c3c5093c233735adb772312343b02ab122df0e37d6",
+      "git_blob": "8418f043f302fbb3031c27848f12b42a64b5c12f",
+      "bytes": 258,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/CLAUDE.md"
+    },
+    {
+      "path": "GAME_DESIGN.md",
+      "sha256": "413fed69a5fbc7efe45bccf24e9cb5bd1cb712acadef885ad6c034a8431a5085",
+      "git_blob": "aeb180104da65664a52f811f8b8ebf019bec8df1",
+      "bytes": 1157,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/GAME_DESIGN.md"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "sha256": "66492f89dff9482b6819035b2c238fc2c5756239bbccfad6e9b6f492da0efc2b",
+      "git_blob": "faea65bd461b7d6ebc4e38828a184f36f98de8c4",
+      "bytes": 1660,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/PROJECT_STATE.md"
+    },
+    {
+      "path": "README.md",
+      "sha256": "fc2d9d80ffcb39ba10cff6916221b58d5a9dd3e183fd789423503ea63d8732f9",
+      "git_blob": "c351278a7760958f83b77459c4cac91bca8b9cf5",
+      "bytes": 1351,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/README.md"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "sha256": "3479ad7d755b44f8848d59829d338383a37e2d21aa2d6bd1795941af95f60f46",
+      "git_blob": "881d6f887e1dd90ba93ce487a615da10cf2ae432",
+      "bytes": 2444,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/TEST_REPORT.md"
+    },
+    {
+      "path": "actor.gd",
+      "sha256": "3081c893a60867572236bcf843026b413daeae1e6bd1c4825988d9faf8fdd84b",
+      "git_blob": "ed73878e98ce098e1332a365bbe8906f8c196632",
+      "bytes": 4660,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/actor.gd"
+    },
+    {
+      "path": "actor.gd.uid",
+      "sha256": "1f6de5d1796a0871b5f66b5c0734b451068ee1b951ff97daa160dd7ae4b405f4",
+      "git_blob": "e6528861fca6899f82ff9d3cbf5ba3ae2006ae0d",
+      "bytes": 19,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/actor.gd.uid"
+    },
+    {
+      "path": "art/character_art.gd",
+      "sha256": "c25fc5be903eae192fb2180245e9251008101b529e9a956cd2c9ea8dc60d556d",
+      "git_blob": "cba20f38b3d79ef9e97e2c5d570430694e224e56",
+      "bytes": 23179,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/art/character_art.gd"
+    },
+    {
+      "path": "art/character_art.gd.uid",
+      "sha256": "04528297b33dc4929562abb29185752b0029a2b80c788d2900337f54e1fbba9b",
+      "git_blob": "833fab0cd56e008d6d078fd787e188735e60ee06",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/art/character_art.gd.uid"
+    },
+    {
+      "path": "assets/CREDITS.txt",
+      "sha256": "d994429870b95a7ad0ab44e793fa80dd02c96462c7f9c0c239f1d4696039cedf",
+      "git_blob": "8812bc5d07ba945300425fe95fd9d8247cec5163",
+      "bytes": 620,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/assets/CREDITS.txt"
+    },
+    {
+      "path": "assets/characters/Knight.glb",
+      "sha256": "e964ff0bc2425617e27024aee9955e7df4fe202323ba304f23b439804145be17",
+      "git_blob": "1f4922580d502623cadf3952b4fbb78d9236c26f",
+      "bytes": 843428,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/assets/characters/Knight.glb"
+    },
+    {
+      "path": "assets/characters/Knight.glb.import",
+      "sha256": "7e419c59c6b590503ec4cd45fb918a387db48991c55a083a5a2aeb8187282630",
+      "git_blob": "4d70eba988361e386e9adfca0ddf6d8532987173",
+      "bytes": 1203,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/assets/characters/Knight.glb.import"
+    },
+    {
+      "path": "assets/characters/Skeleton_Warrior.glb",
+      "sha256": "6ee3ca906569d6c77b4c9347181fe880fe977d7fbee37e1d9a04c036e11b9fba",
+      "git_blob": "0949ca93de96a56d381fa1e5943b6f9e9a5b87b3",
+      "bytes": 933536,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/assets/characters/Skeleton_Warrior.glb"
+    },
+    {
+      "path": "assets/characters/Skeleton_Warrior.glb.import",
+      "sha256": "ae89ad6c08d2f3fd5da059ef8c59971dd7a0e2410e713072ff0f0ff907c57f76",
+      "git_blob": "a3a1e8d7535e3088545facf2aac87c54977b2515",
+      "bytes": 1232,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/assets/characters/Skeleton_Warrior.glb.import"
+    },
+    {
+      "path": "combat_lab.gd",
+      "sha256": "c4b48e647ba16685dbcf4756aa3ffd3e7605c524aaa2861c322d7bf8c4388eb3",
+      "git_blob": "d09b4c3f2cfc8227a19a9609dd6b370bedb9477e",
+      "bytes": 13054,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/combat_lab.gd"
+    },
+    {
+      "path": "combat_lab.gd.uid",
+      "sha256": "1e2bf086ee9c21e1d17a33be9a93a1afac2cc5bb22d01e19aaeecdfe5dd85b66",
+      "git_blob": "b9c0c4b9ab9bd050dc0a3ec047b42bbfe1ed6bec",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/combat_lab.gd.uid"
+    },
+    {
+      "path": "combat_styles.gd",
+      "sha256": "066d0836ee6813a109a5874b6b1ae6a8b127823e987c70a976ae90d55c0c7686",
+      "git_blob": "2abf37bba3893113c7727a4bbfc8186fe9b8441d",
+      "bytes": 6214,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/combat_styles.gd"
+    },
+    {
+      "path": "combat_styles.gd.uid",
+      "sha256": "cbad4f81145881e71eb4e5fbc44b1c958f3c538e0ec304b041ea5b23a0b5c547",
+      "git_blob": "9c67b91fb826537e89020bb2f80207b60e580ca8",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/combat_styles.gd.uid"
+    },
+    {
+      "path": "export_presets.cfg",
+      "sha256": "bd9fbd3fa0f292046e61ea2b5181abb2a69184b8bee6ada8bcb6f6ff6abb9a02",
+      "git_blob": "46c8b033e523066708655c1934f8da93e8943207",
+      "bytes": 594,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/export_presets.cfg"
+    },
+    {
+      "path": "framework/cooldown.gd",
+      "sha256": "0b2cc51d2c75dddb7637fa9599c02f4b9bca8b49e39a8e9ce6334daa97e227e5",
+      "git_blob": "1128b543bdbb3eebb634b056317032096e3dec21",
+      "bytes": 399,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/framework/cooldown.gd"
+    },
+    {
+      "path": "framework/cooldown.gd.uid",
+      "sha256": "9454c623d6323fdbed88c55e32e0f3d8b744e0172655d73c0bd994fb38d450c2",
+      "git_blob": "fe7a3328e8981ff76ab93cd24e8ee03392dd08e1",
+      "bytes": 19,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/framework/cooldown.gd.uid"
+    },
+    {
+      "path": "framework/health.gd",
+      "sha256": "b618f20a4012845b1336aa6d9f2ef48da71209857a475a923b15215146d02a43",
+      "git_blob": "a035f9832a0ce62413e8b2756b47f0a90b24463a",
+      "bytes": 1408,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/framework/health.gd"
+    },
+    {
+      "path": "framework/health.gd.uid",
+      "sha256": "d0487c22dd74107f569f22e9c26da3927b16480d979a9b78a9d03d59db1fb95e",
+      "git_blob": "28faefdc51301d18d971dca6de674fdf7e9642af",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/framework/health.gd.uid"
+    },
+    {
+      "path": "gameplay_rules.gd",
+      "sha256": "c82d0e2f8633aacd6b7d5098515df8d9a28b4805aed1a91964e30f299edbea9f",
+      "git_blob": "ab7cc30af61bb6de831427feb9383cddd412a918",
+      "bytes": 5028,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/gameplay_rules.gd"
+    },
+    {
+      "path": "gameplay_rules.gd.uid",
+      "sha256": "58cf63da0414404af42f3139d1e2ac2b65f4dabaf2653b327c9d0da072414d0e",
+      "git_blob": "4bf11951a8776aabae4fe837fdf7fb8046d085ef",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/gameplay_rules.gd.uid"
+    },
+    {
+      "path": "icon.png",
+      "sha256": "21cf795cfb14e7ec8b9185cf82790544ab7f251de457f16d09bfba58193531f1",
+      "git_blob": "16ff0855eb94bb6aeb7ad4977a8de9b9b2570b62",
+      "bytes": 89084,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/icon.png"
+    },
+    {
+      "path": "icon.png.import",
+      "sha256": "1bb022cd90cb839b3fc680417d5dce09dd5f59590e37c6404e29b332938a098e",
+      "git_blob": "8e246b5759cae1f4d1c3386b038ffaab43d44db0",
+      "bytes": 1021,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/icon.png.import"
+    },
+    {
+      "path": "lab_hud.gd",
+      "sha256": "a2c1476a2535047c757a7e91082aed8708b22e62f2d731c10041eb17cb316aaa",
+      "git_blob": "d509ccec56e6506b802a0a286e07135c4cb01057",
+      "bytes": 5402,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/lab_hud.gd"
+    },
+    {
+      "path": "lab_hud.gd.uid",
+      "sha256": "2ceba8f548af6b35a98b965b87e25500dc8396c4cfee8e2c2f2ce1511d4d4ba8",
+      "git_blob": "bf2cad2c05232fb13e9808a2242ec69752c97273",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/lab_hud.gd.uid"
+    },
+    {
+      "path": "main.tscn",
+      "sha256": "bed1d9f922a219f32e73272711496e0361e0ea5b46907a8de543c840e9b3a7cf",
+      "git_blob": "f14590a5d76d9546b4dd5942b9dcea78c8e8601f",
+      "bytes": 162,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/main.tscn"
+    },
+    {
+      "path": "project.godot",
+      "sha256": "d222a982293020217527fdc19949a569d50e0d160765010ce441c39f92b34435",
+      "git_blob": "6c14966e850dc27c4e5a80a550ff6b977ff1dda2",
+      "bytes": 684,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/project.godot"
+    },
+    {
+      "path": "tests/capture_duel.gd",
+      "sha256": "c0c99a27a656fb79b2c243c3d23584841e096731855239b2cafe88d54e4c6139",
+      "git_blob": "5763e1d44b7962692869cccbe546c6117f54055b",
+      "bytes": 2543,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/tests/capture_duel.gd"
+    },
+    {
+      "path": "tests/capture_duel.gd.uid",
+      "sha256": "5702a5349b4ba7ece897a0caa2bd06bebc87302773f2ea7f34f89cbe8e3301a4",
+      "git_blob": "7c852528e94119254707d18338cd27e6a9ea1068",
+      "bytes": 20,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/tests/capture_duel.gd.uid"
+    },
+    {
+      "path": "tests/duel_test.gd",
+      "sha256": "5ee60335eb54254ff0864280dc7ef8a700b680599eb582aced509bf7f8a6eb18",
+      "git_blob": "d2a30ae339e2be0a2960b9381e22848d4d5adda2",
+      "bytes": 5616,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/tests/duel_test.gd"
+    },
+    {
+      "path": "tests/duel_test.gd.uid",
+      "sha256": "ebff157107e4c93c99175a5d42746c36aec240ca484443ad774b3f96030a6d4b",
+      "git_blob": "60bec5cda61163c6fbaea736d565444c9a0d1072",
+      "bytes": 19,
+      "immutable_source": "https://github.com/Slavs109/Hollowmere/blob/815360fdc4e274d5556a5a8c21860145648325ee/tests/duel_test.gd.uid"
+    }
+  ],
+  "reuse": "Exact original CC0 processed Knight and Skeleton_Warrior assets plus existing actor health cooldown combat rules and character-art modules; no duplicate binary copies required because canonical original immutable source and provenance verified.",
+  "shared_contribution": "Reusable original combat prototype scripts and exact tests recorded as project-scoped copies; not generalized production modules. No secrets, original full-game branch untouched.",
+  "apk": {
+    "version_name": "0.1.0",
+    "version_code": 1,
+    "package": "com.slavs109.hollowmere.combatlab",
+    "bytes": 27254978,
+    "sha256": "e2e46a3a4de768679deae40041751d91a760e0c93848384a76702b9051fea881",
+    "signing_certificate_sha256": "097fa5daa9212be8a28364ea95577debf284afb11c2e967ed5644641da55026d",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "declared_permissions": [],
+    "native_android_verified": false
+  },
+  "evidence": {
+    "source_tests": 25,
+    "source_failures": 0,
+    "compiled_signed_payload_tests": 25,
+    "compiled_failures": 0,
+    "matched_actual_screenshot_count": 4,
+    "desktop_renderer_draw_range": [
+      91,
+      99
+    ],
+    "desktop_renderer_primitive_range": [
+      19461,
+      19545
+    ],
+    "no_public_release": true
+  },
+  "claude_codex": "Identical source, test fixtures, narrow prototype scope and version/signing contract. Preserve signer and increment versionCode, owner feedback before extending scope."
+}
