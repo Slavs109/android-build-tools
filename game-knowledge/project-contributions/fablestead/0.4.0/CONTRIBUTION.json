@@ -1,0 +1,56 @@
+{
+  "project": "Fablestead",
+  "version": "0.4.0-prototype",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_commit": "23ec45f2d8679cf80cd17943858f020f76cbe437",
+  "source_branch": "fablestead-prototype",
+  "standard_commit": "c1edcb25672cb47a956dc6f71576950ceb77ed63",
+  "status": "project-scoped tested original native art-direction/UI patterns, not generic drop-in modules",
+  "validation": {
+    "source_checks": 18321,
+    "packaged_checks": 18172,
+    "ordinary_rendered_checks": 200,
+    "terrain_rendered_checks": 168,
+    "standards_checks": 32,
+    "android_native": "pending"
+  },
+  "notes": "Original native code, no private artwork or extraction references. Existing 17 draft props remain owner-only, public geometry fallback. Retain stage gate, review matching frame and actual mobile performance before release.",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/.studio/run-checks.sh",
+      "git_blob_sha": "d1a119d5758fad16943157338556002e80103790"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/docs/ART_BIBLE.md",
+      "git_blob_sha": "aee70aa0ffe90d682721e6de4ec064a45a8b2164"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/docs/ART_DIRECTION_REVIEW_0_3.md",
+      "git_blob_sha": "64fd1c5a503a41e4806faed608be3f087db26dd9"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/docs/ASSET_PASSPORTS.json",
+      "git_blob_sha": "5a3a62aec6a4a3f184044ef7c673c76927ab892b"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/main.gd",
+      "git_blob_sha": "58ec83d76d96a3a1f76ee40f6084e1bad95a274a"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/tests/environment_lookdev_test.gd",
+      "git_blob_sha": "5f5006f434a5522f16f53dc7cc5bee070745ed09"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/tests/terrain_assets_pilot_test.gd",
+      "git_blob_sha": "52846b9b8295087d14990805a6c033af768b75a4"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/tests/ui_paper_pilot_test.gd",
+      "git_blob_sha": "59dd83df4db0630d83ae07e225f0220a97cd57ad"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.4.0/components/ui/village_view.gd",
+      "git_blob_sha": "2b3f72f030d2283568dac72f552348bd2c800f53"
+    }
+  ]
+}
