@@ -1,6 +1,6 @@
 # MakeHuman / MPFB2 humanoid production route
 
-Status (2026-12-28): **registered, executable pilot preflight added; generation blocked in current environment**. These entries already existed in both studio catalogs. No APK or existing production character is changed.
+Status (2026-12-28): **registered; executed one successful desktop generation and Godot import pilot; visual and mobile approval pending**. These entries already existed in both studio catalogs. No APK or existing production character is changed.
 
 ## Tool selection
 
@@ -34,3 +34,7 @@ The script intentionally fails closed on missing/mismatched add-on and existing 
 - Upstream pinned README and extension manifest inspected through GitHub; manifest identifies version 2.0.18, Blender >= 4.2 and optional local MakeHuman networking.
 - Blender 4.3.2 available. Python compilation passed. Actual headless preflight returned exit 1 and `ready: false` because no MPFB add-on is installed/enabled. Direct upstream Git connection failed TLS certificate validation; do not disable verification. No real MPFB generation, outfit, render, retarget, Godot import or mobile performance result exists from this pilot.
 - Next: on a trusted Blender host install the reviewed version from verified upstream with valid TLS/package checks; enable it, create one cleared preset, run the pilot, adapt and review one character. Use same script and evidence for both Claude and Codex. No bulk changes before approval.
+
+
+## Successful follow-up pilot — 2026-12-28
+The certificate issue was resolved using the workspace's trusted CA bundle (TLS verification remained enabled). Checked out the exact pinned MPFB source, built its Blender extension package and installed it into an isolated local Blender 4.3.2 user directory; preflight returned ready=true. Downloaded official CC0 system assets, reviewed their pack metadata and upstream asset license, generated a dressed MPFB preset and actually ran the shared pilot runner successfully. The [Sprite Studio source and pilot evidence](https://github.com/Slavs109/Sprite-studio/tree/94b41c42189af3665c37d8d555f7edc7463b4be7/assets/3d/mpfb-ranger-pilot) contains reproducible scripts, preset, logs and provenance. The user-facing review archive and actual render were saved separately; binaries are not yet in GitHub. 22 modular meshes, 53-joint MPFB donor rig, 39,178 triangles, three original pilot clips; GLB imported into isolated Godot 4.8 and all three clips played/seeked in a headless smoke test. CPU Cycles render inspected. Current sample is not canonical 43-joint retargeted, exceeds existing citizen triangle baseline, and requires wardrobe/deformation review, actual gameplay/mobile validation and exact owner art approval before bulk production. Prior blocker evidence above is historical, not current. No existing assets or game releases changed.
