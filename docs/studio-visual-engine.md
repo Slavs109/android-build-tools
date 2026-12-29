@@ -1,0 +1,18 @@
+# Studio visual engine and reference fidelity
+
+Extends art-animation-preproduction.md and premium-visual-foundation.md. Applies to compatible projects; preserve existing owner approvals, scope, branch restrictions and release gates.
+
+## Reference fidelity and character production
+Extract approved reference characteristics into a versioned specification: silhouette, head/body ratios, anatomy, face, hair, armor, palette, materials and detail. Compare actual model renders at matching angles and gameplay camera; record deviations and independent review. Do not substitute generated concept images for actual model evidence. Use licensed base meshes and existing assets first; where needed use sculpting, retopology, UVs, baking, PBR texturing, rigging, skinning and engine integration. Support distinct body shapes, ages, facial structures, posture and intentional male/female anatomy without relying on hairstyle alone. Develop modular sculpted hair/hair cards, fabric folds, layered armor, straps, embroidery, weapons and optimized secondary motion.
+
+## Motion and interactions
+Evaluate licensed motion capture and video-to-animation resources (Mixamo, MediaPipe, FreeMoCap, Video2Rig, MotionBricks, Blender and Godot AnimationTree); verify existence, license, privacy, maintenance and compatibility before adoption. Clean and retarget motion to canonical rigs. Add class/species-specific posture, timing and personality through reusable variants. Standardize interaction sockets, alignment, hand targets, object states and animation events for doors, sitting, sleeping, eating, mining, farming, smithing, fishing, climbing, carrying and mounting where applicable. Review the 12 animation principles, adapted to approved style: squash/stretch, anticipation, staging, straight-ahead/pose-to-pose, follow-through/overlap, slow in/out, arcs, secondary action, timing, exaggeration, solid form and appeal.
+
+## Environment and rendering
+Reuse modular architecture, interiors, furniture, vegetation, terrain, roads, bridges, ruins, water, weather and storytelling props with consistent scale and materials. Establish reusable daylight, night, weather/fog and interior presets with lighting, shadows, exposure, grading and measured low/medium/high/ultra profiles where supported. Provide mobile fallbacks.
+
+## Technical gates and visual defect backlog
+Require zero unresolved missing required textures, unweighted deforming vertices, invalid bones, broken required clips, missing required sockets, major clipping, severe foot sliding, missing provenance or budget violations. Automate deterministic checks where possible; document manual motion/art review where automation is insufficient. Maintain prioritized defect ledger with asset/version, evidence, owner, corrective action, before/after renders, regression results and status. Fix verified defects before scaling; follow three-attempt escalation.
+
+## Studio showcase
+Prefer extending existing Sprite-studio and shared Godot test gym rather than creating competing repositories. Plan a verified Android showcase APK with actual character viewer/customization, animation preview, combat arena, village, creatures, object interactions, weather/lighting controls and performance diagnostics. Pilot one approved character and scene first, then expand. Keep diagnostics out of production game builds unless explicitly appropriate. Use existing signed APK, emulator, quality and owner approval gates. Share reusable original source, assets and tests subject to licensing. Claude and Codex follow identical requirements. No paid services or unapproved migrations. This standard defines planned deliverables, not evidence of implementation.
