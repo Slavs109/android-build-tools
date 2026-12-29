@@ -1,0 +1,159 @@
+{
+  "project": "Slavs109/little-blacksmith",
+  "branch": "fablestead-rebuild",
+  "version": "0.6.0-rebuild",
+  "source_parent": "b572d6fdaeff9d4fb80f0d7c991c1cba5b67d0e4",
+  "apk_sha256": "817c2fe9484df4b811b75d95ad35d7d93e7523e8ebe6fda502bf480a25366b14",
+  "source_checks": 11772,
+  "compiled_checks": 11650,
+  "native_desktop_checks": 19150,
+  "android_install_verified": false,
+  "production_release": false,
+  "components": [
+    {
+      "path": ".studio/authoring/anim/profession_pilot/README.md",
+      "size": 3339,
+      "sha": "239e924c9ee13ad23bbcb4b49084b4580db91af4",
+      "mode": "100644"
+    },
+    {
+      "path": ".studio/authoring/anim/profession_pilot/pack_miner.py",
+      "size": 3721,
+      "sha": "5b64041965d23f3b2e6f827bf1bd838d3ccd971f",
+      "mode": "100644"
+    },
+    {
+      "path": ".studio/authoring/anim/profession_pilot/refine_miner_tool.py",
+      "size": 1057,
+      "sha": "dc3c1c425e255835373f34040a7e0e7e34c05377",
+      "mode": "100644"
+    },
+    {
+      "path": ".studio/authoring/anim/profession_pilot/render_miner.py",
+      "size": 3504,
+      "sha": "1a32efc04086f49afda263c0c42168ad3308b446",
+      "mode": "100644"
+    },
+    {
+      "path": ".studio/authoring/anim/profession_pilot/run-native.sh",
+      "size": 2507,
+      "sha": "9144c2f0b3c4b911065c75b035f58ac0e9dbafb3",
+      "mode": "100644"
+    },
+    {
+      "path": ".studio/authoring/native-display/run-native.sh",
+      "size": 2675,
+      "sha": "6aa78fe6928e732249d9857ed3e2abdaa2be7369",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_atlas.json",
+      "size": 2397,
+      "sha": "e72ce4f42923ec175365864aa2aa9ddebc9dc7bb",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_idle.png",
+      "size": 301612,
+      "sha": "685444199263ce19cd72e350dd2e3220a5ab456f",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_idle.png.import",
+      "size": 1079,
+      "sha": "27a5b8732bde1a33cb021259a7b34849e3466170",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_walk.png",
+      "size": 308271,
+      "sha": "d630101f51ed385e3d02cb8c60a72181ed887efa",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_walk.png.import",
+      "size": 1080,
+      "sha": "7580566e20cd0f283c0a411b1191cf9a079d87c1",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_work.png",
+      "size": 310992,
+      "sha": "ceb64f45c0d08f95c2b20287ee46c65669de85ee",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/lookdev/animated/profession_pilot/miner_work.png.import",
+      "size": 1080,
+      "sha": "5f8658dc1fc3163a0ef7ad7ecf21a28a889b6b9a",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ASSET_PROVENANCE.md",
+      "size": 3805,
+      "sha": "b8483429c369d4ec2c3e24d977179da0c73d682e",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ECONOMY_LEDGER_REVIEW.md",
+      "size": 6327,
+      "sha": "06a2e61920d607f1dc44582c11b4cc6315f30043",
+      "mode": "100644"
+    },
+    {
+      "path": "main.gd",
+      "size": 74368,
+      "sha": "58987c335dc8a20b8a84f2fdb849cc6120e4b5ed",
+      "mode": "100644"
+    },
+    {
+      "path": "sim/world_sim.gd",
+      "size": 55709,
+      "sha": "806c2aa36f1eb6388c1eac6772b8b6456e0dadee",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/economy_ledger_test.gd",
+      "size": 12459,
+      "sha": "c8862a3f3c78b532feb23e58c074dfd8ee396c1d",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/economy_ledger_test.gd.uid",
+      "size": 20,
+      "sha": "9ff6cc77b448ee0c18e514f00ff4351309fe1e5f",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/profession_visual_test.gd",
+      "size": 10728,
+      "sha": "1bf4bf75d584dd3a08048a81c71f3a2b3de10b4a",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/profession_visual_test.gd.uid",
+      "size": 20,
+      "sha": "e70e6bc0508d94321dc129f44bbba61033e40188",
+      "mode": "100644"
+    },
+    {
+      "path": "ui/world_view.gd",
+      "size": 78604,
+      "sha": "a4ba8209b9fcd34296dc87197231bf27c067e5bc",
+      "mode": "100644"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "size": 13105,
+      "sha": "29af0b623e5e011e0f87a62b179040836543f375",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/PROFESSION_VISUAL_REVIEW.md",
+      "size": 1411,
+      "sha": "f8e2ec3f78068c9fe414701bb126e84f8ce2278c",
+      "mode": "100644"
+    }
+  ],
+  "license": "See source docs/ASSET_PROVENANCE.md; original studio assets and provenance preserved. Studio project-specific reusable contribution; not a universal drop-in."
+}
