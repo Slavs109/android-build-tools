@@ -90,3 +90,7 @@ Use [the shared 3D authoring guide](docs/studio-3d-ai-authoring.md) and the exis
 
 ## MakeHuman / MPFB2 humanoid asset route
 For compatible approved humanoid work, consult [the shared MakeHuman and MPFB2 route](docs/studio-humanoid-pipeline.md). Reuse existing Sprite Studio 43-joint citizens and shared clips first; evaluate MPFB2 for missing human morphology and modular outfits, with standalone MakeHuman as an offline fallback. Run `scripts/humanoid-pilot.py` in Blender for a single clothed staging sample, preserve the canonical rig and art, separately verify licenses, retarget and inspect animation/wardrobe, measure Godot/mobile performance and obtain owner sample approval before scaling. Same script, preflight and evidence for Codex and Claude; no install, generation success or production adoption implied. Keep authoring tools out of APKs.
+
+
+## Mandatory independent AI gameplay testing
+For every meaningful game build, follow [AI playtesting standard](docs/ai-playtesting-standard.md). Run applicable player-persona, engine regression, installed APK, visual and performance tests; record reproducible evidence and fix confirmed in-scope defects before release. Claude and Codex use the same role definitions and evidence, with scripted fallback when AI runtimes are unavailable. Candidate tools require verified source, license, security and compatibility before adoption. Preserve existing stage approvals and release gates; never equate automated gameplay with human enjoyment.
