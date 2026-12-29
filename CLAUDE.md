@@ -110,3 +110,7 @@ Follow [studio visual engine](docs/studio-visual-engine.md): measure actual mode
 
 ## First-build acceleration and continuous standards improvement
 Follow [first-build acceleration](docs/first-build-acceleration.md). Bootstrap from verified shared modules, use visual DNA and animation grammar, asset sourcing, semantic environments, VFX/audio/UI libraries, early profiling, selective comparative review, shared learning and evidence-backed dashboards. When the owner asks “what else” in studio improvement discussions, propose new actionable improvements and commit them to shared standards without waiting for a separate Add. Preserve existing approvals and distinguish documented requirements from implemented systems.
+
+
+## Executable asset pipeline and creative tooling
+Follow [executable asset pipeline](docs/executable-asset-pipeline.md) and [creative tooling and artwork CI](docs/creative-tooling-and-art-ci.md). Require versioned asset passports, incremental export/import and render evidence, pinned dependencies, motion stress tests, character recipes, creative tool validation, scene reuse, visual feedback criteria, capability registry and artwork CI. Pilot actual working tools before scaling; preserve approvals and report evidence and blockers. When asked what else, commit actionable new standards without separate approval.
