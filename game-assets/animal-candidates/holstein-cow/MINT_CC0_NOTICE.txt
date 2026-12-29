@@ -1,0 +1,6 @@
+Original female Holstein Cow by Mint free CC0 listing:
+https://mint.gg/free-3d-models/holstein-cow
+Original static SHA256 b6939616929023b30fde4c5cdfb7a71ca03f413a3a9e1acd76908032fc18729d.
+Recovered original Studio V5 anatomical rig/animation on CC0 source; retained source PBR with muted ear tag color and roughness.
+Prior exact mobile SHA 78d728aeb19233b75f4c2e21d3d955dc51114b66d6e3f298fa66dec0d3a38f5f; high c893c8df783b34fe25bee9fa9cc841ef6432575a361a97b13846ff1afad77bfd. New output hash and fresh validation required.
+Female adult only; no bull, ground grazing, trot or unrestricted feeding claim.

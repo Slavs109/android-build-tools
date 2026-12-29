@@ -1,0 +1,70 @@
+{
+  "alert": {
+    "frames": 61,
+    "duration": 2.0,
+    "raw_floor_min": 2.8693116771449922e-09,
+    "raw_floor_max": 2.8693116771449922e-09
+  },
+  "drink": {
+    "frames": 95,
+    "duration": 3.1333333333333333,
+    "raw_floor_min": -0.004286606330424547,
+    "raw_floor_max": 5.416713122485817e-08
+  },
+  "graze": {
+    "frames": 113,
+    "duration": 3.7333333333333334,
+    "raw_floor_min": -0.00450835470110178,
+    "raw_floor_max": 6.626437709655875e-08
+  },
+  "idle": {
+    "frames": 97,
+    "duration": 3.2,
+    "raw_floor_min": 2.8693116771449922e-09,
+    "raw_floor_max": 2.8693116771449922e-09
+  },
+  "stand_rest": {
+    "frames": 121,
+    "duration": 4.0,
+    "raw_floor_min": 2.8693116771449922e-09,
+    "raw_floor_max": 2.8693116771449922e-09
+  },
+  "tail_swish": {
+    "frames": 73,
+    "duration": 2.4,
+    "raw_floor_min": 2.8693116771449922e-09,
+    "raw_floor_max": 2.8693116771449922e-09
+  },
+  "trot": {
+    "frames": 28,
+    "duration": 0.9,
+    "raw_floor_min": 0.0007164351991377771,
+    "raw_floor_max": 0.0014614603715017438
+  },
+  "walk": {
+    "frames": 46,
+    "duration": 1.5,
+    "raw_floor_min": -0.02615838125348091,
+    "raw_floor_max": 0.00032167843892239034
+  },
+  "_asset": {
+    "source_triangles": 19482,
+    "triangles": 14000,
+    "vertices": 7004,
+    "bones": 29,
+    "unweighted": 0,
+    "clips": [
+      "alert",
+      "drink",
+      "graze",
+      "idle",
+      "stand_rest",
+      "tail_swish",
+      "trot",
+      "walk"
+    ],
+    "female_only": true,
+    "nominal_walk_mps": 0.5098039215686274,
+    "nominal_trot_mps": 0.9292929292929293
+  }
+}

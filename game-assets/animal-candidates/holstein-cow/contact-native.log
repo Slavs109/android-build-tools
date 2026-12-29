@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NATIVE_CONTACT mobile graze muzzle_min=0.35793018341064 max_hoof_drift=0.00635581230745
+NATIVE_CONTACT mobile drink muzzle_min=0.43332254886627 max_hoof_drift=0.00560406828299
+NATIVE_CONTACT high graze muzzle_min=0.35122334957123 max_hoof_drift=0.00613153493032
+NATIVE_CONTACT high drink muzzle_min=0.42538812756538 max_hoof_drift=0.00554267736152
+COW_V5_NATIVE_CONTACT checks=724 failures=0
