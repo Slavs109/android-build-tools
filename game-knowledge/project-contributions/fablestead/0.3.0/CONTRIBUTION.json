@@ -1,0 +1,59 @@
+{
+  "project": "Fablestead",
+  "version": "0.3.0-prototype",
+  "source_repository": "Slavs109/little-blacksmith",
+  "source_commit": "5d9afaf748e1e0f589a540315b37378096cdad4b",
+  "source_branch": "fablestead-prototype",
+  "standards_commit": "c1edcb25672cb47a956dc6f71576950ceb77ed63",
+  "status": "project-scoped original reusable native presentation and QA examples; not certified generic drop-in modules",
+  "validation": {
+    "source_checks": 18186,
+    "packaged_checks": 18072,
+    "rendered_motion_checks": 245,
+    "standards_checks": 32,
+    "android_native": "pending"
+  },
+  "notes": "No artwork included; sample fixture synthetic. Approved 2D paper-craft. Requires source-project scene and fixtures; presentation routing is not simulation collision. Preserve stage approval and rights. Both providers use same core checks.",
+  "components": [
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/.studio/check-adoption.py",
+      "git_blob_sha": "eeb16a0eb92bcc2c452f18fdd884c7bec28c80d2"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/.studio/resource-profile.json",
+      "git_blob_sha": "cdc8a26fe66bea99422dd920ee45cd104a49cde8"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/.studio/run-checks.sh",
+      "git_blob_sha": "9f756104434c5546b1e39eee49dc011e4175be6d"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/docs/ART_BIBLE.md",
+      "git_blob_sha": "7666c78921a67ad584b965840e6d07e43b11ed1d"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/docs/ASSET_PASSPORTS.json",
+      "git_blob_sha": "1394da34533bbedb270ebe10021df907c4137ab5"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/tests/fixtures/v02-slot.json",
+      "git_blob_sha": "a4fb146a3f24b410ccc9bce6358722969f1586d8"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/tests/persona_test.gd",
+      "git_blob_sha": "4ff0c36c42fc514f312971d866f179228d7680be"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/tests/v02_upgrade_pilot_test.gd",
+      "git_blob_sha": "f301e0828210f223a3c020e5d5dbab81447ef89d"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/tests/village_motion_pilot_test.gd",
+      "git_blob_sha": "bf255f6cd07287a03f33e3928eab6c1a1fa7c755"
+    },
+    {
+      "path": "game-knowledge/project-contributions/fablestead/0.3.0/components/ui/village_view.gd",
+      "git_blob_sha": "412b163a82125c617897f318fe34bd400caaa478"
+    }
+  ]
+}
