@@ -49,7 +49,7 @@ function handler(req,res){
  res.setHeader('Content-Security-Policy',"default-src 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data: blob:; connect-src 'self' blob: data:; base-uri 'none'")
  const host=req.studioHost||'127.0.0.1:'+port
  if(req.headers.host!==host||['cross-site','same-site'].includes(req.headers['sec-fetch-site']))return res.writeHead(403).end()
- if(req.method!=='GET'&&!((u==='/actions'||(u==='/phone'&&!req.phoneIP))&&req.method==='POST'&&req.headers.origin===(req.phoneIP?'https://':'http://')+host&&req.headers['sec-fetch-site']==='same-origin'&&req.headers['content-type']==='application/json'))return res.writeHead(403).end()
+ if(req.method!=='GET'&&!((u==='/actions'||(u==='/phone'&&!req.phoneIP))&&req.method==='POST'&&req.headers.origin==='http://'+host&&(req.headers['sec-fetch-site']==='same-origin'||(req.phoneIP&&!req.headers['sec-fetch-site']))&&req.headers['content-type']==='application/json'))return res.writeHead(403).end()
  try{
  if(u==='/phone')return phone.settings(req,res)
  if(u==='/health')return res.writeHead(200,{'Content-Type':'application/json'}).end(JSON.stringify({pid:process.pid}))

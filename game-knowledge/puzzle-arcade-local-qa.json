@@ -1,13 +1,13 @@
 {
     "source":  "Slavs109/Sodoku",
     "branch":  "puzzle-arcade",
-    "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487",
+    "revision":  "d58f16872781a77561bf7c41bd26d447ada18261",
     "version":  "2.0.1 debug",
     "owner":  "Slavs109 studio, AI-assisted work, Git author recorded in source commits",
     "license":  "Studio internal use. No separate redistribution grant.",
     "canonical":  "Project scoped references to avoid diverging Android activity, manifest and browser fixture copies. Preserve local Git history until authorized push.",
     "dependencies":  "Java 17, Android API 35, Gradle 8.9, Node, Playwright Chromium",
-    "verification":  "Debug assembly and lint (three warnings), 102 Node, Java LAN and 8 browser suites passed. Not release approved.",
+    "verification":  "Superseded fa60299 crashed during window creation. d58f168 passed debug assembly, lint with three warnings, 103 Node tests, Java LAN, eight browser groups and three isolated Maestro flows on Studio_API35. Not release approved.",
     "files":  [
                   {
                       "file":  "app/src/main/AndroidManifest.xml",
@@ -16,13 +16,13 @@
                   },
                   {
                       "file":  "app/src/main/java/com/example/sudoku/MainActivity.java",
-                      "sha256":  "BF8A9603E80D96E4B9C3C8910FAD3C2194ACD01AEE1D437B74AC96AFC0A1B747",
-                      "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487"
+                      "sha256":  "DE804F6F71FE816A609BDFF35C372578143066A37F5B39967B078A9AC30C90D6",
+                      "revision":  "d58f16872781a77561bf7c41bd26d447ada18261"
                   },
                   {
                       "file":  "tests/android-shell.test.cjs",
-                      "sha256":  "F511688A484DF36B067BC8E28B2CA01CB80EBB29C5CB2D2DAB52C376886C26B0",
-                      "revision":  "fa60299782754c523ab7c0e958cdd5aa29997487"
+                      "sha256":  "2A70EFC72A6D7A13C1F5123AE50E1FF537DAB23DD85A1B0ED1863EF13EBFC65F",
+                      "revision":  "d58f16872781a77561bf7c41bd26d447ada18261"
                   },
                   {
                       "file":  "tests/browser/board-premium.cjs",

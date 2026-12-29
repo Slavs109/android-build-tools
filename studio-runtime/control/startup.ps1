@@ -20,7 +20,7 @@ Expand-Archive -LiteralPath $archive -DestinationPath $stage
 Copy-Item "$stage\studio-runtime\control" $target -Recurse
 Copy-Item "$stage\studio-runtime\targets.json" $target
 Set-Content "$target\revision.txt" -Value $Revision -Encoding ascii
-foreach($name in 'server.cjs','service.cjs','actions.cjs','inventory.cjs'){
+foreach($name in 'server.cjs','service.cjs','actions.cjs','inventory.cjs','monitor.cjs','phone.cjs','app.js','actions.js','lab/lab.js'){
  & $node --check "$target\$name"
  if($LASTEXITCODE){throw "Check $name"}
 }

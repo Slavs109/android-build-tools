@@ -5,10 +5,10 @@ const root=path.resolve(process.env.STUDIO_ROOT||'C:/GameStudio')
 const at=(...p)=>path.join(root,...p)
 const queue=at('Logs','development-tasks.json')
 const repo=at('Repositories','Sodoku')
-const branch='puzzle-arcade', commit='d58f16872781a77561bf7c41bd26d447ada18261'
+const branch='puzzle-arcade', commit='8ad0a8e14d22f2401b114bd66792147d64d25cb2'
 // Local approval includes exact checkout line endings. Change these only after code review.
 const namesHash='163616f175715030a3890c204385950a14ea9a5e4075c14c2faee6338bef1f80'
-const contentHash='59f0bec4b90f27008ec7a9c741e9178c8337fa92c21c0c3eb93b05caa3f59ed2'
+const contentHash='8dbaf3aefa9efbafd5f4f212f87b44ff947d4467642172a742e2d7f472af3f55'
 const nonce=crypto.randomBytes(32).toString('hex')
 const git='C:/Program Files/Git/cmd/git.exe'
 const now=()=>new Date().toISOString()
@@ -100,7 +100,7 @@ async function run(job){
   message='Local job failed. Review Logs/'+id+'.log and its evidence.'
   if(action==='android'){
    const launcher=at('Tools','gradle-8.9','lib','gradle-launcher-8.9.jar')
-   await execute(path.join(env.JAVA_HOME,'bin','java.exe'),['-cp',launcher,'org.gradle.launcher.GradleMain','--offline','--max-workers=2','testDebugUnitTest','lintDebug','assembleDebug'],dir,env,log)
+   await execute(path.join(env.JAVA_HOME,'bin','java.exe'),['-cp',launcher,'org.gradle.launcher.GradleMain','--offline','--no-daemon','--max-workers=2','testDebugUnitTest','lintDebug','assembleDebug'],dir,env,log)
    const apk=path.join(dir,'app/build/outputs/apk/debug/PuzzleArcade-2.0.1-preview.apk')
    fs.copyFileSync(apk,at('Builds',id+'-debug-preview.apk'),fs.constants.COPYFILE_EXCL)
   }

@@ -46,7 +46,8 @@ async function refresh(){
  }
  }catch{el('updated').textContent='Refresh failed · data may be stale'}
 }
-refresh();setInterval(refresh,20000)async function pairing(){
+refresh();setInterval(refresh,20000)
+async function pairing(){
  if(location.hostname!=='127.0.0.1')return
  const target=el('pair')
  try{

@@ -1,3 +1,4 @@
+import {sha256} from '@noble/hashes/sha256'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
@@ -24,7 +25,7 @@ function store(key,method,arg){
   })
 }
 async function digest(bytes){
-  return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('')
+  return Array.from(crypto.subtle?new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)):sha256(new Uint8Array(bytes)),n=>n.toString(16).padStart(2,'0')).join('')
 }
 async function historyList(){
   const records=await store('reviews','getAll')

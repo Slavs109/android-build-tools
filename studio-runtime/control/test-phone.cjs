@@ -5,7 +5,7 @@ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'phone-test-'))
 const unit=path.join(dir,'phone.cjs')
 fs.writeFileSync(unit,fs.readFileSync(path.join(__dirname,'phone.cjs'),'utf8').replace('listen(4181','listen(0'))
 const cp=require('node:child_process')
-cp.execFile=(...args)=>args.at(-1)(null,JSON.stringify({BackendState:'Running',Self:{Online:true,UserID:1,DNSName:'test.example.'},
+cp.execFile=(...args)=>args.at(-1)(null,JSON.stringify({BackendState:'Running',Self:{Online:true,UserID:1,DNSName:'test.example.',TailscaleIPs:['100.66.0.3']},
  Peer:{a:{ID:'phone',OS:'android',Online:true,UserID:1,TailscaleIPs:['100.66.0.1']},b:{ID:'other',OS:'iOS',Online:true,UserID:2,TailscaleIPs:['100.66.0.2']}}}))
 const phone=require(unit)
 const listener=phone.start((req,res)=>res.end('authorized'))
@@ -18,7 +18,7 @@ function local(body,key){
 }
 function visit(addr,url='/'){
  return new Promise((resolve,reject)=>{
-  const sock=net.connect(listener.address().port,'127.0.0.1',()=>sock.write('PROXY TCP4 '+addr+' 100.66.0.3 43000 443\r\nGET '+url+' HTTP/1.1\r\nHost: test.example\r\nConnection: close\r\n\r\n'))
+  const sock=net.connect(listener.address().port,'127.0.0.1',()=>sock.write('PROXY TCP4 '+addr+' 100.66.0.3 43000 4181\r\nGET '+url+' HTTP/1.1\r\nHost: 100.66.0.3:8080\r\nConnection: close\r\n\r\n'))
   let data='';sock.on('data',c=>data+=c);sock.on('error',reject);sock.on('end',()=>resolve(data))
  })
 }
