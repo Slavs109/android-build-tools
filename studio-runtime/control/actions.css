@@ -1,0 +1,16 @@
+#actions .act-line,#actions .act-head{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+#actions .act-head{justify-content:space-between;margin-bottom:14px}
+#actions .act-head h2{margin:0}
+#actions :is(input,select,button,textarea){font:inherit;font-size:14px;color:#eaf4fc;border:1px solid #42607a;background:#0e1824;min-height:42px;border-radius:9px;padding:9px 12px;max-width:100%}
+#actions input{flex:1 1 275px;min-width:0}
+#actions button{background:#23364a;cursor:pointer;font-weight:600}
+#actions button.act-primary{background:#86e3cb;color:#0c2927;border-color:#86e3cb}
+#actions button:hover{border-color:#aff8e7;filter:brightness(1.09)}
+#actions button:disabled{cursor:wait;opacity:.55}
+#actions :focus-visible{outline:2px solid #edae56;outline-offset:3px}
+#actions small,#actions p{display:block;font-size:13px;color:#acc1d5;margin:9px 0;overflow-wrap:anywhere}
+#actions summary{overflow-wrap:anywhere;margin:8px 0}
+#act-job{padding-bottom:14px;border-bottom:1px solid #293746;margin-bottom:14px;overflow-wrap:anywhere}
+#act-list{max-height:360px;overflow:auto;padding:0 5px}
+#act-message{color:#f6ce91}
+#actions textarea{width:100%;min-height:180px}
