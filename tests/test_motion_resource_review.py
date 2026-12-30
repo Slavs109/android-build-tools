@@ -3,6 +3,8 @@ import json
 import unittest
 from pathlib import Path
 
+from test_standards_review import all_standards
+
 ROOT = Path(__file__).resolve().parents[1]
 IDS = [
     "lemomo-ai/lemo-opuscar",
@@ -43,9 +45,9 @@ class MotionResourceReviewTest(unittest.TestCase):
     def test_both_providers_reference_guidance(self):
         guide = "docs/studio-motion-and-cinematics.md"
         self.assertTrue((ROOT / guide).is_file())
-        for name in ("AGENTS.md", "CLAUDE.md"):
-            self.assertIn(guide, (ROOT / name).read_text())
-            self.assertIn("Reel-inspired rig, cloth, terrain and iterative review workflows", (ROOT / name).read_text())
+        standards = all_standards()
+        self.assertIn("../studio-motion-and-cinematics.md", standards)
+        self.assertIn("Reel-inspired rig, cloth, terrain and iterative review workflows", standards)
         content = (ROOT / guide).read_text()
         self.assertIn("Timestamped gameplay and animation review", content)
         self.assertIn("Model-version prompt and skill audit", content)
@@ -53,8 +55,7 @@ class MotionResourceReviewTest(unittest.TestCase):
         self.assertIn("Quantified animation direction", content)
         self.assertIn("Controlled visual upgrade pass", content)
         self.assertIn("Engine-aware GameDev Agent Skills", content)
-        for name in ("AGENTS.md", "CLAUDE.md"):
-            self.assertIn("Quantified animation, controlled visual polish and game skill routing", (ROOT / name).read_text())
+        self.assertIn("Quantified animation, controlled visual polish and game skill routing", standards)
         for id_ in IDS:
             self.assertIn("https://github.com/" + id_, content)
 
