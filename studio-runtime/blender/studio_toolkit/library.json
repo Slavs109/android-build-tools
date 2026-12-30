@@ -1,0 +1,306 @@
+{
+"source": "Slavs109/Sprite-studio",
+"commit": "07bd1d4068a380720a31b8669abd8567cfef4994",
+"files": {
+"alpaca": [
+"assets/3d/external/quaternius/animals_pack/Alpaca.glb",
+"792a5519086eaa185a6c8041292273f1b43e1534"
+],
+"bull": [
+"assets/3d/external/quaternius/animals_pack/Bull.glb",
+"8f8e87107de3a257cff99566693aa545fe41cbd7"
+],
+"cow": [
+"assets/3d/external/quaternius/animals_pack/Cow.glb",
+"04ea9fa6880c94dfa58e2790e96cc80df7bfe664"
+],
+"deer": [
+"assets/3d/external/quaternius/animals_pack/Deer.glb",
+"0c1a5a5d55ec13ca7899dd3a57256724cd9fca4e"
+],
+"donkey": [
+"assets/3d/external/quaternius/animals_pack/Donkey.glb",
+"b52459dca0873eeff89332e4af8fc03a97a7c83e"
+],
+"fox": [
+"assets/3d/external/quaternius/animals_pack/Fox.glb",
+"4b9e53701955206f394e3ebfd12831d74e0e3d31"
+],
+"horse": [
+"assets/3d/external/quaternius/animals_pack/Horse.glb",
+"c93b598005fd4a6163f12782eeb31b10b6e4bc48"
+],
+"horse_white": [
+"assets/3d/external/quaternius/animals_pack/Horse_White.glb",
+"43a357043f44d585328beeb590813b08c01f8d1b"
+],
+"husky": [
+"assets/3d/external/quaternius/animals_pack/Husky.glb",
+"1e93d4432adbc6ba85bca43f0af4771f9c20e821"
+],
+"shibainu": [
+"assets/3d/external/quaternius/animals_pack/ShibaInu.glb",
+"021a72f7b781bf7a0e62a6000966c253970e5897"
+],
+"stag": [
+"assets/3d/external/quaternius/animals_pack/Stag.glb",
+"18927223c253a8ac497a442c1a419d3c287fb84c"
+],
+"wolf": [
+"assets/3d/external/quaternius/animals_pack/Wolf.glb",
+"c54b02936167a3b0d9a7e8d467432ba4fa788d6b"
+],
+"bag": [
+"assets/3d/external/quaternius/medieval_village_pack/Bag.glb",
+"10c9fa9c47ccc66ff6d774eabe12f5a9eed7f181"
+],
+"bag_open": [
+"assets/3d/external/quaternius/medieval_village_pack/Bag_Open.glb",
+"0c1341295e4d462aa7b059edae872ef546f03668"
+],
+"bags": [
+"assets/3d/external/quaternius/medieval_village_pack/Bags.glb",
+"732c2d22a687ea2dd057a9928047d27427464aa7"
+],
+"barrel": [
+"assets/3d/external/quaternius/medieval_village_pack/Barrel.glb",
+"1457721d6f0782804d5da0946f9f14661c65c66b"
+],
+"bell": [
+"assets/3d/external/quaternius/medieval_village_pack/Bell.glb",
+"58a22101b2a46c7c080642caeb30649f5149279f"
+],
+"bell_tower": [
+"assets/3d/external/quaternius/medieval_village_pack/Bell_Tower.glb",
+"8b3941789f75e5a8e9a960f57b921fe1f7935950"
+],
+"bench_1": [
+"assets/3d/external/quaternius/medieval_village_pack/Bench_1.glb",
+"2ae6b656f39d553bd6fa7471e79dc937650452f4"
+],
+"bench_2": [
+"assets/3d/external/quaternius/medieval_village_pack/Bench_2.glb",
+"cff409648a0fd36a037f23f564aca77986d84819"
+],
+"blacksmith": [
+"assets/3d/external/quaternius/medieval_village_pack/Blacksmith.glb",
+"83917c55b132d8e51e6c2b969911e14c857956a8"
+],
+"bonfire": [
+"assets/3d/external/quaternius/medieval_village_pack/Bonfire.glb",
+"b936e46d0a1b43a16d548fc80bf538e02211320a"
+],
+"bonfire_lit": [
+"assets/3d/external/quaternius/medieval_village_pack/Bonfire_Lit.glb",
+"f1d44c5f2f5edfa18eb1b56e9d55faf9585b9255"
+],
+"cart": [
+"assets/3d/external/quaternius/medieval_village_pack/Cart.glb",
+"b69da9a51ecdcdeb8494f178644734459c06555f"
+],
+"cauldron": [
+"assets/3d/external/quaternius/medieval_village_pack/Cauldron.glb",
+"144156e4beb1b084ee6a17cc9502aa5ee07f0703"
+],
+"crate": [
+"assets/3d/external/quaternius/medieval_village_pack/Crate.glb",
+"1643dc194a7141b2cc7eefbbf3e9a871f8b76cc6"
+],
+"door_round": [
+"assets/3d/external/quaternius/medieval_village_pack/Door_Round.glb",
+"a6011029a794b15c78827f281d5c755f4f7cde16"
+],
+"door_straight": [
+"assets/3d/external/quaternius/medieval_village_pack/Door_Straight.glb",
+"4e16d7eaf834fb5235ce61c05e13198fa80cffab"
+],
+"fence": [
+"assets/3d/external/quaternius/medieval_village_pack/Fence.glb",
+"562e389e169379e55e8a8419646a98a4a2b5af0c"
+],
+"gazebo": [
+"assets/3d/external/quaternius/medieval_village_pack/Gazebo.glb",
+"7d96b269fe1ece33607361c9691ef2453ea56c13"
+],
+"hay": [
+"assets/3d/external/quaternius/medieval_village_pack/Hay.glb",
+"f6b0f88222c411fc8369254eb25ca884d4e8090f"
+],
+"house_1": [
+"assets/3d/external/quaternius/medieval_village_pack/House_1.glb",
+"b2733641f276a98615436b998d8f0d1c5e68a441"
+],
+"house_2": [
+"assets/3d/external/quaternius/medieval_village_pack/House_2.glb",
+"daaa54f0be323aa63a3d1b54843a2327130c3e8c"
+],
+"house_3": [
+"assets/3d/external/quaternius/medieval_village_pack/House_3.glb",
+"8beb250ade5125a93f9ce2e3a3c6bb3abfe3efec"
+],
+"house_4": [
+"assets/3d/external/quaternius/medieval_village_pack/House_4.glb",
+"74e71b5fd358ef9933e298b4ae6f89d86963505b"
+],
+"inn": [
+"assets/3d/external/quaternius/medieval_village_pack/Inn.glb",
+"773f9184c4c80f20ec37de300b3f7e4106754e83"
+],
+"marketstand_1": [
+"assets/3d/external/quaternius/medieval_village_pack/MarketStand_1.glb",
+"3894530a8476c5411cb685278eafcaedd90e1249"
+],
+"marketstand_2": [
+"assets/3d/external/quaternius/medieval_village_pack/MarketStand_2.glb",
+"049e04ad14ee535ce134a3e41bccf6e20da79cfa"
+],
+"mill": [
+"assets/3d/external/quaternius/medieval_village_pack/Mill.glb",
+"bf421e0d3493f6192971a90b25e91969f27c14de"
+],
+"package_1": [
+"assets/3d/external/quaternius/medieval_village_pack/Package_1.glb",
+"ada9cafe5a17ec4e89d4875c2953fb8c19fd1993"
+],
+"package_2": [
+"assets/3d/external/quaternius/medieval_village_pack/Package_2.glb",
+"a57fb458bdfb5920d758f8f6ea424b36aa6b9dd4"
+],
+"path_square": [
+"assets/3d/external/quaternius/medieval_village_pack/Path_Square.glb",
+"71c67d8443cf992069310ba7a50b055bbb2f6d82"
+],
+"path_straight": [
+"assets/3d/external/quaternius/medieval_village_pack/Path_Straight.glb",
+"1fb0e9e5048b770536a7c572fcd7524731acfdd0"
+],
+"rock_1": [
+"assets/3d/external/quaternius/medieval_village_pack/Rock_1.glb",
+"dabf12c84199053cc76e597324ab810bc91bec66"
+],
+"rock_2": [
+"assets/3d/external/quaternius/medieval_village_pack/Rock_2.glb",
+"7bda2442cfcef859faeef2c17f232ca931a85555"
+],
+"rock_3": [
+"assets/3d/external/quaternius/medieval_village_pack/Rock_3.glb",
+"7a5be72fc8c88cbe0f8ed4e100023faa6bc61e7e"
+],
+"sawmill": [
+"assets/3d/external/quaternius/medieval_village_pack/Sawmill.glb",
+"61bb00a510792562bcad524ab874f8dcd6542b86"
+],
+"sawmill_saw": [
+"assets/3d/external/quaternius/medieval_village_pack/Sawmill_saw.glb",
+"c7b8450b5446027c8a578528533a3bba41bd2175"
+],
+"smoke": [
+"assets/3d/external/quaternius/medieval_village_pack/Smoke.glb",
+"c7fd8f5e1e3a20af9f5b70b6f943b9dc41d83308"
+],
+"stable": [
+"assets/3d/external/quaternius/medieval_village_pack/Stable.glb",
+"0a5d8cf36222f8a579bb44c9402a8f8df1b50da6"
+],
+"stairs": [
+"assets/3d/external/quaternius/medieval_village_pack/Stairs.glb",
+"67ec6739a5f048e1986d01eafa3e2030b2e53535"
+],
+"well": [
+"assets/3d/external/quaternius/medieval_village_pack/Well.glb",
+"80996c09cdb0680e5f62b62535cdb8bbebba700b"
+],
+"window_1": [
+"assets/3d/external/quaternius/medieval_village_pack/Window_1.glb",
+"7321b0c34b803b8762ad7c91a02cf69b6002f608"
+],
+"window_2": [
+"assets/3d/external/quaternius/medieval_village_pack/Window_2.glb",
+"1633ad743e31019db4a9e1dc20072461b9eee3bf"
+],
+"window_3": [
+"assets/3d/external/quaternius/medieval_village_pack/Window_3.glb",
+"e89b4b8b54db8c356201cbd7fe860dcc672f9424"
+],
+"window_4": [
+"assets/3d/external/quaternius/medieval_village_pack/Window_4.glb",
+"197cace1d0cf0f099981a1fa9e8a39e1e2e2d306"
+],
+"chicken": [
+"assets/3d/hollowmere/animals/chicken.glb",
+"625fde236f1d5880818958d98ce6c8f3719baf65"
+],
+"dog": [
+"assets/3d/hollowmere/animals/dog.glb",
+"9b2665546ada7a0bf0d20328526f65e04ac9b233"
+],
+"sheep": [
+"assets/3d/hollowmere/animals/sheep.glb",
+"f453dcca08f69a39c5712b6e701d5ed155f3bf85"
+],
+"banner_patterna_red": [
+"assets/3d/hollowmere/props/banner_patternA_red.glb",
+"e7185427cdfadf0c560b162bd5147acba99d8174"
+],
+"chest": [
+"assets/3d/hollowmere/props/chest.glb",
+"534c76a794d4b531a91619871845e92e3ca6e432"
+],
+"coin": [
+"assets/3d/hollowmere/props/coin.glb",
+"f7cdef3c8bf9d08b6a5c644b049a0bb7e98cd8af"
+],
+"keg": [
+"assets/3d/hollowmere/props/keg.glb",
+"47a84fa90788c644a022c2394fe16c2b4e912706"
+],
+"table_medium_tablecloth": [
+"assets/3d/hollowmere/props/table_medium_tablecloth.glb",
+"82101b7616647a5c5a95db7b0e0052c05a0d56c3"
+],
+"torch_lit": [
+"assets/3d/hollowmere/props/torch_lit.glb",
+"7976a030114d40da7e46ca719f35d973d9d9f55c"
+],
+"farmer_studio": [
+"assets/3d/hollowmere/studio_pilot/Farmer-Studio.glb",
+"9c15ede083bab8e6f2d0600a831e2634508b1154"
+],
+"farmhouse_close": [
+"assets/3d/hollowmere/studio_pilot/Farmhouse-close.glb",
+"081f55343e13669aeebad46e0223570091a9df4a"
+],
+"farmhouse_standard": [
+"assets/3d/hollowmere/studio_pilot/Farmhouse-standard.glb",
+"1cdb941b52b9909606c7029fdc5370829f2fa199"
+],
+"knight_studio": [
+"assets/3d/hollowmere/studio_pilot/Knight-Studio.glb",
+"3967fa9073c225a2ee38aeb556b23a97799781e6"
+],
+"mature_oak_close": [
+"assets/3d/hollowmere/studio_pilot/Mature-Oak-close.glb",
+"e24fd1033bd0e01da8162b0fd4ccac286aef273f"
+],
+"mature_oak_standard": [
+"assets/3d/hollowmere/studio_pilot/Mature-Oak-standard.glb",
+"df4b9a169bc05bc555ea708b061081f4c879b131"
+],
+"undead_studio": [
+"assets/3d/hollowmere/studio_pilot/Undead-Studio.glb",
+"99020436690794833f88aff2c34036d09ad1115e"
+],
+"duskknight": [
+"assets/3d/modular-knight/DuskKnight.glb",
+"7e1c87c363778f689d3d9d866f43a2d6a6492bfe"
+],
+"modularknightv4": [
+"assets/3d/modular-knight/v4/ModularKnightV4.glb.gz",
+"9c11303212e6ec4f5a3174b781750f1831bf3a70"
+],
+"equipment": [
+"assets/3d/modular-knight/v4/equipment.json",
+"032b2af709e066703883d1e48c2b9e3c52e29a95"
+]
+}
+}

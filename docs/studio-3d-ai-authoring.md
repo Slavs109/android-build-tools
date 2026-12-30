@@ -8,6 +8,8 @@ Source: [Nick Saraev's reel](https://www.instagram.com/reel/DhLyfruh3X5/), revie
 | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | [75fbf01](https://github.com/microsoft/TRELLIS.2/tree/75fbf0183001ed9876c8dbb35de6b68552ee08bd) | P1 image-to-3D textured GLB and PBR authoring. Code MIT; review model weights, dependencies and output rights. Upstream specifies >=24 GB NVIDIA VRAM and a compatible CUDA environment; no Android inference. Preserve previous TRELLIS as a separate candidate. |
 | [VGGT](https://github.com/facebookresearch/vggt) | [a288dd0](https://github.com/facebookresearch/vggt/tree/a288dd0f14786c93483e45524328726ab7b1b4ce) | P2 camera, depth, point maps and point-cloud/scene reference from images. Custom VGGT License v1; original VGGT-1B checkpoint non-commercial. Separate gated VGGT-1B-Commercial checkpoint is offered under commercial-use terms with restrictions. Inspect exact terms and seek authorized access before using it for releases. It is not a game-ready textured mesh generator. |
 
+**2026-12-29:** the studio now has its own tested [live Blender connection](blender-live.md). Use it wherever this guide mentions Blender MCP; the package in the table was reviewed again and not installed.
+
 ## Shared authoring sequence
 
 1. Start with approved art bible and measurable project budgets; inventory the studio library first. Use only original or individually rights-cleared reference images/photos; retain provenance, source hashes, tool and model revisions, applicable licenses and generation settings. Do not upload private files to remote demos or download gated weights automatically.
