@@ -3,7 +3,7 @@ import bpy, json, os, shutil, struct, subprocess, tempfile
 from pathlib import Path
 from .core import bsdf, triangles, uv_unwrap
 
-__all__ = ["game_objects", "lod", "bake_atlas", "export_glb", "read_glb", "godot_check"]
+__all__ = ["game_objects", "lod", "bake_atlas", "export_glb", "export_apart", "read_glb", "godot_check"]
 SET = {"Studio set"}
 
 
@@ -194,6 +194,51 @@ def export_glb(objects, path, animations=True):
     if rigs and (not out["joints"] or (animations and bpy.data.actions and not out["clips"])):
         raise RuntimeError(f"The skeleton or its clips did not reach the file: {out}")
     return {"file": str(path), **out}
+
+
+HELPER = """
+import bpy, json, sys
+sys.path.insert(0, sys.argv[-3])
+import studio_toolkit as tk
+for o in list(bpy.data.objects):
+    bpy.data.objects.remove(o)
+job = json.load(open(sys.argv[-1]))
+with bpy.data.libraries.load(sys.argv[-2]) as (a, b):
+    b.objects, b.actions = list(job["objects"]), a.actions      # not the bone display shapes that come along
+picked = list(b.objects)
+for o in picked:
+    bpy.context.scene.collection.objects.link(o)
+    o.hide_viewport = o.hide_render = False
+bpy.context.scene.render.fps = job["fps"]
+bpy.context.view_layer.update()
+json.dump(tk.export_glb(picked, job["path"], job["animations"]), open(sys.argv[-1] + ".done", "w"))
+"""
+
+
+def export_apart(objects, path, animations=True):
+    """Generator: export in a second, unseen Blender so the visible one stays usable. `r = yield from export_apart(...)`"""
+    from .rigging import clips
+    rigs = [o for o in objects if o.type == "ARMATURE"]
+    acts = {bpy.data.actions[n] for r in rigs for n in clips(r)} if animations else set()
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as t:
+        blend, job, code, done = (Path(t, n) for n in ("part.blend", "job.json", "helper.py", "job.json.done"))
+        bpy.data.libraries.write(str(blend), {*objects, *acts}, fake_user=True)
+        job.write_text(json.dumps({"objects": [o.name for o in objects], "path": str(path), "animations": animations, "fps": bpy.context.scene.render.fps}))
+        code.write_text(HELPER)
+        with open(Path(t, "log.txt"), "w") as log:
+            p = subprocess.Popen([bpy.app.binary_path, "-b", "--factory-startup", "--python-exit-code", "1", "--python", str(code), "--",
+                                  str(Path(__file__).resolve().parents[1]), str(blend), str(job)], stdout=log, stderr=log, stdin=subprocess.DEVNULL,
+                                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+            try:
+                while p.poll() is None:
+                    yield 0.3
+            finally:
+                if p.poll() is None:       # the job was stopped
+                    p.kill()
+                    p.wait()
+        if p.returncode or not done.exists():
+            raise RuntimeError("Export failed: " + Path(t, "log.txt").read_text(errors="replace")[-400:])
+        return json.loads(done.read_text())
 
 
 def read_glb(path):

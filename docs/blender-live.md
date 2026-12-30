@@ -59,7 +59,7 @@ Stage order: reference, blockout, proportions, detail, clothing and equipment, s
 | Light and camera | `three_point_light`, `backdrop`, `camera` |
 | Game files | `lod`, `export_glb`, `read_glb`, `godot_check` |
 
-Characters come from the approved modular knight set. `library.json` pins Sprite-studio files to one commit and checks each hash. The trees, rocks and grass are simple stand-ins, not approved hero art. Bake before exporting: procedural materials are lost in GLB otherwise.
+Characters come from the approved modular knight set. `library.json` pins Sprite-studio files to one commit and checks each hash. The trees, rocks and grass are simple stand-ins, not approved hero art. Exports run in a second, unseen Blender (`export_apart`) so the window stays usable. Bake before exporting: procedural materials are lost in GLB otherwise.
 
 ## Security
 - Listens on 127.0.0.1 only and needs a new random key each time Blender opens. The key is in `Cache/blender/session.json`, readable by programs running as the owner, so this keeps out stray connections, not malware already on the computer.

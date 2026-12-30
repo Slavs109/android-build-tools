@@ -106,7 +106,10 @@ def rigged():
         return [f(p[i] for p in P) for i in range(3) for f in (min, max)]
     far = max(abs(x - y) for x, y in zip(box(show), box([b]))); assert far < .002, far
     rig.hide_set(True)
-    p = Path(tempfile.mkdtemp(), "k.glb"); r = tk.export_glb([b, rig], p)
+    p = Path(tempfile.mkdtemp(), "k.glb"); g = tk.export_apart([b, rig], p)
+    while True:
+        try: time.sleep(next(g))
+        except StopIteration as e: r = e.value; break
     assert r["joints"] == 41 and r["clips"] == 2 and r["draw_calls"] == 1, r
     g = tk.godot_check(p); print("GODOT", g); assert "skipped" in g or (g["bones"] == 41 and g["clips"] == 2)
 

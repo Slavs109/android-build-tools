@@ -159,7 +159,7 @@ def run(live, tk, final=True, game_ready=True):
             yield "Exporting" + (tag.replace("-", " ") or " full detail")
             if tag:
                 o = tk.lod([baked], (.5 if tag == "-lod1" else .22,))[0]
-            r = tk.export_glb([o, rig], live.folder("exports") / f"DuskKnightRefined{tag}.glb", animations=not tag)
+            r = yield from tk.export_apart([o, rig], live.folder("exports") / f"DuskKnightRefined{tag}.glb", animations=not tag)
             out["glb" + tag] = {k: r[k] for k in ("kb", "triangles", "draw_calls", "textures", "joints", "clips")}
             if tag:
                 bpy.data.objects.remove(o)

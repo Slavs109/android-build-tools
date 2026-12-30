@@ -218,7 +218,7 @@ def start(name, params=None, agent="owner"):
     importlib.reload(studio_toolkit)
     space = {"__name__": "studio_recipe", "__file__": str(path)}
     exec(compile(path.read_text(encoding="utf8"), str(path), "exec"), space)
-    S.project = space.get("PROJECT", name)
+    S.project = space.get("PROJECT", name) or S.project
     S.checks = len(list(folder("checkpoints").glob("*.blend")))
     S.job = {"recipe": name, "agent": agent, "state": "running", "stage": "Starting", "stages": [], "files": [],
              "result": None, "error": None, "started": time.time()}
@@ -311,14 +311,8 @@ def control(action, value=None):
     elif action == "materials":
         shade("MATERIAL")
     elif action == "export":
-        if str(HERE) not in sys.path:
-            sys.path.insert(0, str(HERE))
-        import studio_toolkit as tk
-        objs = tk.game_objects()
-        if not objs:
-            raise Refused("Nothing to export.")
-        p = folder("exports") / f"{S.project}.glb"
-        return tk.export_glb(objs, p)
+        start("export_game_ready", agent=S.owner or "owner")
+        return status()
     else:
         raise Refused("Unknown control.")
     return {"ok": True}
