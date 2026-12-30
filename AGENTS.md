@@ -238,3 +238,9 @@ All current and future studio games, regardless of engine, genre, repository or 
 
 ## Live Blender asset development
 For 3D art, use the `studio-blender` MCP server and [live Blender guide](docs/blender-live.md) so the owner can watch in a visible window. Reuse library assets, `studio_toolkit` and existing recipes first. Put a whole job in one recipe and make one `blender_run` call; look at a render only at milestones. Save checkpoints, get owner approval at major art milestones and before changing approved art direction, and release the scene when finished. Never bypass its agent lock, send it unreviewed code or replace approved characters with generic models. Same procedure for Claude and Codex. It supersedes the earlier candidate Blender MCP package, which is reviewed there and not installed.
+
+
+## Reusable character assets only
+Create no single-character assets. Before modeling, identify two distinct compatible characters and the shared rig or attachment contract. Build each body, outfit, hair piece, weapon, material and animation as an independently reusable module. Individual looks are presets of shared modules. Never fuse new equipment into a body. Reuse existing licensed modules first. Bind and visually check the same module on both characters in idle, walk and attack poses. Record both IDs, fit, clipping, deformation, license and evidence before promotion. A renamed copy, LOD or color variant does not count. Reject single-use work and redesign it for reuse.
+
+For the 41-joint Knight Classes workflow follow [shared export instructions](docs/shared-humanoid.md). Require one animation library per compatible rig family. Never infer a visual pass from structural tests.
