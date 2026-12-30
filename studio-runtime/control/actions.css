@@ -14,3 +14,15 @@
 #act-list{max-height:360px;overflow:auto;padding:0 5px}
 #act-message{color:#f6ce91}
 #actions textarea{width:100%;min-height:180px}
+#agents .ag-line,#agents .ag-head{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+#agents .ag-head{justify-content:space-between}
+#agents h3{font-size:14px;margin:18px 0 6px}
+#agents :is(input,select,button){font:inherit;font-size:14px;color:#eaf4fc;border:1px solid #42607a;background:#0e1824;min-height:42px;border-radius:9px;padding:9px 12px;max-width:100%}
+#agents input{flex:1 1 240px;min-width:0}
+#agents button{background:#23364a;cursor:pointer;font-weight:600}
+#agents button:disabled{opacity:.5;cursor:default}
+#agents :focus-visible{outline:2px solid #edae56;outline-offset:3px}
+#agents :is(.row,summary,small){overflow-wrap:anywhere}
+#agents small{display:block;color:#acc1d5;margin:8px 0}
+#agents details{margin-top:14px}
+#ag-events{max-height:340px;overflow:auto}

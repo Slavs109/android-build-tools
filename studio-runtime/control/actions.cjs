@@ -3,7 +3,7 @@ const fs=require('node:fs'), path=require('node:path'), crypto=require('node:cry
 const {execFileSync,spawn}=require('node:child_process')
 const root=path.resolve(process.env.STUDIO_ROOT||'C:/GameStudio')
 const at=(...p)=>path.join(root,...p)
-const queue=at('Logs','development-tasks.json')
+const S=require('./agents/store.cjs')
 const repo=at('Repositories','Sodoku')
 const branch='puzzle-arcade', commit='8ad0a8e14d22f2401b114bd66792147d64d25cb2'
 // Local approval includes exact checkout line endings. Change these only after code review.
@@ -12,18 +12,11 @@ const contentHash='8dbaf3aefa9efbafd5f4f212f87b44ff947d4467642172a742e2d7f472af3
 const nonce=crypto.randomBytes(32).toString('hex')
 const git='C:/Program Files/Git/cmd/git.exe'
 const now=()=>new Date().toISOString()
-const agents=['Codex','Claude']
+const agents=['Codex','Claude','Any']
 const stages=['Queued','Working','Blocked','Review','Done']
 let current=null,last=null
 
-function readQueue(){
- return fs.existsSync(queue)?JSON.parse(fs.readFileSync(queue,'utf8').replace(/^\uFEFF/,'')):[]
-}
-function writeJson(file,data){
- const tmp=file+'.'+crypto.randomUUID()
- fs.writeFileSync(tmp,JSON.stringify(data,null,2),{flag:'wx'})
- fs.renameSync(tmp,file)
-}
+const readQueue=S.readTasks,writeJson=S.write
 function projects(){
  return fs.readdirSync(at('Repositories'),{withFileTypes:true})
   .filter(d=>d.isDirectory()&&/^[\w.-]+$/.test(d.name)&&fs.existsSync(at('Repositories',d.name,'.git')))
@@ -34,18 +27,20 @@ function state(){
 }
 const exact=(x,fields)=>Object.keys(x).sort().join(' ')===fields && Object.keys(x).length===fields.split(' ').length
 const safeText=s=>typeof s==='string'&&s.trim()&&s.length<=600&&!/[\x00-\x1f]|gh[pousr]_|github_pat_|sk-[\w-]{12,}|bearer\s|(?:password|secret|token)\s*[:=]/i.test(s)
-function task(data){
- const tasks=readQueue()
+function task(data,remote){return S.update(tasks=>change(tasks,data,remote))}
+function change(tasks,data,remote){
  if(!agents.includes(data.agent))return false
  if(data.action==='create'&&exact(data,'action agent project title')&&projects().includes(data.project)&&safeText(data.title)){
   tasks.unshift({id:crypto.randomUUID(),title:data.title.trim(),project:data.project,agent:data.agent,stage:'Queued',updated:now(),version:1,history:[]})
+ }else if(data.action==='assign'&&!remote&&exact(data,'accept action agent priority project role title')&&projects().includes(data.project)&&safeText(data.title)&&safeText(data.accept)&&(data.role===''||/^[a-z-]{3,40}$/.test(data.role))&&[1,3,5,7].includes(data.priority)){
+  // Starts an agent on this computer, so it is accepted from this computer only.
+  tasks.unshift(require('./agents/dispatcher.cjs').create({...data,auto:true}))
  }else if(data.action==='update'&&exact(data,'action agent id note stage version')&&stages.includes(data.stage)){
   const item=tasks.find(t=>t.id===data.id)
   if(!item||item.version!==data.version||!(safeText(data.note)||(data.note===''&&['Queued','Working'].includes(data.stage))))return false
-  item.history.push({agent:item.agent,stage:item.stage,updated:item.updated,note:item.note||''})
-  Object.assign(item,{agent:data.agent,stage:data.stage,updated:now(),version:item.version+1,note:data.note.trim()})
+  if(item.auto&&remote&&data.stage==='Queued')return false
+  S.owner(item,{agent:data.agent,stage:data.stage},data.note.trim())
  }else return false
- writeJson(queue,tasks)
  return true
 }
 
@@ -144,7 +139,9 @@ function handle(req,res,url){
     current={date,id,action,branch,commit,project:'Sodoku',status:'running'}
     reply(202,{id})
     setImmediate(run,current)
-   }else if(task(data))reply(200,{saved:true})
+   }else if(data.action==='mode'&&exact(data,'action mode')&&S.modes.includes(data.mode)){
+    S.setMode(data.mode,req.phoneIP?'phone':'dashboard');S.event('control','Mode set to '+data.mode);reply(200,{saved:true})
+   }else if(task(data,!!req.phoneIP))reply(200,{saved:true})
    else reply(400,{error:'Invalid or stale request. Refresh and check task details. Omit credentials.'})
   }catch{reply(503,{error:'Local task storage unavailable.'})}
  })

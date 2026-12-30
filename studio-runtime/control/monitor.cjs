@@ -46,4 +46,8 @@ try{
   }
  }
 }catch{summary.device='unavailable'}
+if(process.platform==='win32')try{
+ const out=execFileSync('powershell.exe',['-NoProfile','-NonInteractive','-Command',"((Get-Counter '\\GPU Engine(*engtype_3D)\\Utilization Percentage' -ErrorAction Stop).CounterSamples | Measure-Object CookedValue -Sum).Sum"],{windowsHide:true,timeout:20000,encoding:'utf8',stdio:['ignore','pipe','ignore']})
+ const n=parseFloat(out);if(Number.isFinite(n))summary.gpu=Math.min(100,Math.round(n))
+}catch{}
 write('checkpoint.json',summary)

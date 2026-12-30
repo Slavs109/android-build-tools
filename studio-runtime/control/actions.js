@@ -16,7 +16,7 @@
  <input name="title" maxlength="600" required aria-label="Task description" placeholder="Describe the change and how to verify it">
  <button class="act-primary">Queue task</button></div>
  </form>
- <small>Shared locally with Codex and Claude. Copy a handoff into an authorized session to start work. No automatic AI calls. Keep credentials out.</small>
+ <small>Tasks queued here wait for a person to start them. Use Assign to an agent above for automatic work. Keep credentials out.</small>
  <div id="act-message" role="status"></div><div id="act-list"></div>`
  const get=id=>panel.querySelector('#act-'+id)
  const form=get('form'),notice=get('message'),list=get('list')

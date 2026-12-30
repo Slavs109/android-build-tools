@@ -12,7 +12,7 @@ async function refresh(){
  try{
  const s=await (await fetch('/state')).json()
  for(const id of ['repos','targets','inventory','runs','shots','apks','stats'])el(id).replaceChildren()
- el('stats').textContent=[s.device.join(', ')||'Emulator offline', (s.cpu??'—')+'% CPU',s.ram+' GB available RAM',s.disk+' GB free disk',s.health?.state||'Manual session'].join('   ·   ')
+ el('stats').textContent=[s.device.join(', ')||'Emulator offline', (s.cpu??'—')+'% CPU',(s.checkpoint?.gpu??'—')+'% GPU',s.ram+' GB available RAM',s.disk+' GB free disk',s.health?.state||'Manual session'].join('   ·   ')
  for(const p of s.repos){
  row('repos',p.name,p.branch+' / '+p.head.slice(0,8))
  for(const action of ['android','qa','godot']){

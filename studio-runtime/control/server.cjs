@@ -1,6 +1,6 @@
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http=require('node:http')
 const {execFileSync}=require('node:child_process')
-const root=process.env.STUDIO_ROOT||'C:/GameStudio',port=4180
+const root=process.env.STUDIO_ROOT||'C:/GameStudio',port=Number(process.env.STUDIO_PORT)||4180
 const at=(...parts)=>path.join(root,...parts)
 const read=f=>{try{const b=fs.readFileSync(f);return b.toString(b[0]===255?'utf16le':'utf8').replace(/^\uFEFF/,'')}catch{return ''}}
 const json=f=>{try{return JSON.parse(read(f))}catch{return null}}
@@ -16,6 +16,16 @@ for(const f of json(at('Assets','Gallery-sources.json'))||[]){
  }catch{}
 }
 const actions=require('./actions.cjs')
+const S=require('./agents/store.cjs')
+let team,teamAt=0
+function agents(){ // reported values only; missing data stays missing
+ if(Date.now()-teamAt<4000)return team
+ const commits=fs.readdirSync(at('Repositories')).filter(n=>fs.existsSync(at('Repositories',n,'.git'))).flatMap(n=>run('git',['-C',at('Repositories',n),'log','--branches','-4','--format=%h%x09%cI%x09%S%x09%s']).split('\n').filter(l=>l.includes('\t')).map(l=>{const [hash,date,ref,title]=l.split('\t');return {project:n,hash,date,ref:ref.replace('refs/heads/',''),title}})).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,10)
+ team={state:json(at('Logs','agents.json')),control:S.control(),events:S.events(40),commits,
+  approvals:S.readTasks().filter(t=>t.needs==='owner'||(t.stage==='Blocked')).map(t=>({id:t.id,title:t.title,project:t.project,note:t.note}))}
+ teamAt=Date.now()
+ return team
+}
 let cache,stamp=0,files=new Map(),cpu=os.cpus()
 function snapshot(){
  if(Date.now()-stamp<7000)return cache
@@ -54,9 +64,10 @@ function handler(req,res){
  if(u==='/phone')return phone.settings(req,res)
  if(u==='/health')return res.writeHead(200,{'Content-Type':'application/json'}).end(JSON.stringify({pid:process.pid}))
  if(u==='/actions'&&actions.handle(req,res,u))return
+ if(u==='/agents')return res.writeHead(200,{'Content-Type':'application/json'}).end(JSON.stringify(agents()))
  if(u==='/gallery')return res.writeHead(200,{'Content-Type':'application/json'}).end(JSON.stringify([...gallery.keys()]))
  if(u==='/state')return res.writeHead(200,{'Content-Type':'application/json'}).end(JSON.stringify(snapshot()))
- const staticFiles={'/actions.js':'actions.js','/actions.css':'actions.css','/':'index.html','/app.js':'app.js','/style.css':'style.css','/lab/':'lab/index.html','/lab/lab.css':'lab/lab.css','/lab/lab.js':'lab/lab.js','/lab/army-models.js':'lab/army-models.js'}
+ const staticFiles={'/agents.js':'agents.js','/actions.js':'actions.js','/actions.css':'actions.css','/':'index.html','/app.js':'app.js','/style.css':'style.css','/lab/':'lab/index.html','/lab/lab.css':'lab/lab.css','/lab/lab.js':'lab/lab.js','/lab/army-models.js':'lab/army-models.js'}
  const file=u.startsWith('/gallery/')?gallery.get(u.slice(9)):Object.hasOwn(staticFiles,u)?path.join(__dirname,staticFiles[u]):files.get(u)
  if(!file||!fs.lstatSync(file).isFile())return res.writeHead(404).end()
  const ext=path.extname(file).slice(1).toLowerCase()
@@ -65,4 +76,4 @@ function handler(req,res){
  fs.createReadStream(file).on('error',()=>res.destroy()).pipe(res)
  }catch{res.writeHead(503).end()}
 }
-http.createServer(handler).listen(port,'127.0.0.1',()=>phone.start(handler))
+http.createServer(handler).listen(port,'127.0.0.1',()=>{if(port===4180)phone.start(handler)}) // a test copy never opens the phone link

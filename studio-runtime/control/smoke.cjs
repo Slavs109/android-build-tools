@@ -1,6 +1,6 @@
 const {chromium}=require('playwright-core')
 const assert=require('node:assert/strict')
-const url='http://127.0.0.1:4180'
+const url='http://127.0.0.1:'+(process.env.STUDIO_PORT||4180)
 async function test(){
  const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']})
  try{
@@ -12,6 +12,9 @@ async function test(){
  await page.locator('#repos .row').first().waitFor()
  await page.locator('#pair h2').waitFor()
  await page.locator('#act-form button:enabled').waitFor()
+ await page.locator('#ag-events > *').first().waitFor()
+ assert.ok(await page.locator('#ag-mode').textContent())
+ if(process.env.SMOKE_SHOTS)for(const width of [1280,390]){await page.setViewportSize({width,height:1100});await page.screenshot({path:process.env.SMOKE_SHOTS+'/dashboard-'+width+'.png'})}
  const actions=await (await page.request.get(url+'/actions')).json()
  assert.equal(await page.locator('[data-job="check"]').isDisabled(),!!actions.current)
  assert.equal((await page.request.post(url+'/actions',{data:{action:'check'}})).status(),403)

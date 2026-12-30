@@ -19,7 +19,7 @@ Do not attach a host runner to a game repository. studio.yml.example is an inact
 ## Local background work and mobile access
 Use startup.ps1 -Revision <full reviewed tools commit> from an ordinary user account for first installation. This copies a Git archive to LocalAppData/Slavs109/control and creates a per-user Startup shortcut. It does not run before sign-in or wake the machine. An existing installation is never overwritten by the installer. Review updates and compare deployed files before activation. Removing the shortcut disables future starts.
 
-service.cjs checks the local process every 30 seconds, retries crashes with backoff and stops after four rapid exits. Inventory refresh runs every 30 minutes and fetches only fixed remote refs without checkout, merge or execution. monitor.cjs records memory, emulator state, latest jobs and task versions in Logs/checkpoint.json every two minutes. Automatic screenshots target only the foreground disposable test package during a studio device run. Logs/development-tasks.json carries owner-controlled Codex and Claude handoffs, stage history and evidence. No unattended model calls. Read checkpoints, run IDs and source revision before repeating work.
+service.cjs checks the local process every 30 seconds, retries crashes with backoff and stops after four rapid exits. Inventory refresh runs every 30 minutes and fetches only fixed remote refs without checkout, merge or execution. monitor.cjs records memory, emulator state, latest jobs and task versions in Logs/checkpoint.json every two minutes. Automatic screenshots target only the foreground disposable test package during a studio device run. Logs/development-tasks.json carries owner-controlled Codex and Claude handoffs, stage history and evidence. Automatic model calls happen only for tasks marked automatic while the mode is running. Read checkpoints, run IDs and source revision before repeating work.
 
 The dashboard exposes local source verification, offline Android debug builds and project QA for the reviewed Sodoku commit only. Each run verifies the tracked path list, branch, revision and exact byte hashes before executing an isolated copy. Upgrades require review and repinning. No arbitrary shell commands or remote code submission. Build artifacts are internal previews. Queue assignments prepare work for an authorized assistant session.
 
@@ -29,3 +29,20 @@ Test with node test-phone.cjs, node smoke.cjs and node lab/test.cjs using LAB_GA
 
 ## Recovery fixtures
 Run node recovery-test.cjs from this folder on Windows. It creates a disposable local Git origin, tests fast-forward and divergent branches, simulates a failed Gradle daemon using a private subprocess PATH and injects missed health probes in memory. The live supervisor and actual Gradle process are untouched. Review the fourth-exit stop before restarting a repeatedly failing worker.
+
+## Agent supervisor
+agents/dispatcher.cjs assigns queued tasks marked automatic to signed-in Codex and Claude CLIs. Gemini CLI, OpenCode and Ollama have adapters and are used once installed and signed in; those three are untested against the real programs. The mode is paused until the owner starts it.
+
+    C:\GameStudio\studio start | pause | resume | stop | status | events | providers
+    C:\GameStudio\studio add "what to change" --project Sodoku --accept "done when" --agent Any --paths app/src --priority 3
+    C:\GameStudio\studio retry ID | accept ID | block ID
+
+- Each task gets a worktree in Worktrees/<project>/<task> and a branch studio/task-<id>. Whatever the agent leaves is committed there, including after a limit, crash or stop. Another agent continues from that commit using Logs/handoffs/<task>.md.
+- An agent other than the author reviews the change. Only a PASS is merged, and only into the local studio/integration branch. The supervisor itself never pushes, releases, signs or touches main.
+- One task per project unless both declare separate --paths. Interactive sessions: set your task to Working, or work in your own worktree.
+- Limits come from the provider: Codex through its app-server, Claude from its run events. A limited agent returns after its reported reset. studio-config.json sets the reserve, concurrency, memory and processor floors, schedule {"from":"20:00","to":"08:00"}, per-project verify commands and local jobs. Paid overage ends the run.
+- Three failures stop a task for the owner. Two in a row by one agent pass it to the other.
+- Agents run project tests, so they can execute code as this user. Codex uses its workspace sandbox. Claude is limited by an allowed tool list, which is not a sandbox. Only queue work for trusted repositories.
+- State: Logs/development-tasks.json, studio-control.json, agents.json, agent-events.jsonl and agent-runs/. Tests: node agents/test-agents.cjs (about a minute, no model calls).
+
+startup.ps1 -Revision <commit> -Update installs a release beside the running one, keeps the phone approval and registers the per-user sign-in task "Slavs109 Studio". An older service keeps the dashboard port until it ends; the new one takes over within a minute.
