@@ -58,3 +58,6 @@ Store the original app signing key as the secrets `KEYSTORE_BASE64`, `KEYSTORE_P
 ## Writing Maestro flows
 
 Put one flow per feature in `.maestro/`, each starting with `launchApp` (with `clearState: true` unless it tests persistence). Match on visible text or accessibility labels; for WebView apps the HTML `aria-label` becomes the accessibility label. Use `takeScreenshot` at the important screens; the images land in the diagnostics. Flows in subfolders are not run automatically, so a `device-script` can run them at the right moment, for example after an update or with airplane mode on.
+
+## Studio rules
+`AGENTS.md` holds the short rules every session loads, and `CLAUDE.md` only points to it. Details are in `docs/standards`, opened when a task needs them. To give a game the same rules, run `python3 scripts/sync-standards.py PATH_TO_GAME` to preview, then add `--apply`. Add `--drop-copies` to remove old pasted sections that match the shared text.

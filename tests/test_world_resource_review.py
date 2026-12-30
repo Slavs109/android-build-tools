@@ -3,6 +3,8 @@ import json
 import unittest
 from pathlib import Path
 
+from test_standards_review import all_standards
+
 ROOT = Path(__file__).resolve().parents[1]
 IDS = [
     "jrouwe/JoltPhysics",
@@ -46,5 +48,4 @@ class WorldResourceReviewTest(unittest.TestCase):
                 self.assertEqual(a[0]["status"], b[0]["status"])
                 self.assertFalse(b[0]["android_verified"])
                 self.assertIn(url, guide)
-        for name in ("AGENTS.md", "CLAUDE.md"):
-            self.assertIn("docs/studio-world-building-resources.md", (ROOT / name).read_text())
+        self.assertIn("../studio-world-building-resources.md", all_standards())

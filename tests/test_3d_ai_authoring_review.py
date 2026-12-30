@@ -3,6 +3,8 @@ import json
 import unittest
 from pathlib import Path
 
+from test_standards_review import all_standards
+
 ROOT = Path(__file__).resolve().parents[1]
 IDS = ("ahujasid/mcp-for-blender", "microsoft/TRELLIS.2", "facebookresearch/vggt")
 
@@ -33,8 +35,7 @@ class AI3DAuthoringReviewTest(unittest.TestCase):
         self.assertIn("non-commercial", guide)
         self.assertIn("24 GB", guide)
         self.assertIn("DISABLE_TELEMETRY=true", guide)
-        for provider in ("AGENTS.md", "CLAUDE.md"):
-            self.assertIn("docs/studio-3d-ai-authoring.md", (ROOT / provider).read_text())
+        self.assertIn("../studio-3d-ai-authoring.md", all_standards())
 
     def test_desktop_scope_and_allowlists(self):
         routes = json.loads((ROOT / "studio-runtime/resource-routes.json").read_text())

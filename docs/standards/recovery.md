@@ -1,0 +1,19 @@
+# Failures, blockers and handoffs
+
+Read when a build, test or repair fails twice, a blocker appears, or work passes to another assistant. The core rules in AGENTS.md always apply. Bare paths such as `scripts/` and `templates/` are in Slavs109/android-build-tools.
+
+## Failure recovery escalation
+After repeated failures, inspect full logs, verify upstream version-specific documentation, reproduce minimally, compare known-good configurations, and try alternative compatible build paths. Record hypotheses and evidence; retain quality gates. Apply equally to Claude Code and ChatGPT/Codex. CI alone cannot repair code; report when no active agent is running.
+
+## Mandatory error-to-APK closure
+Every build, test, lint, runtime, export, signing, CI or release error and failed report must be triaged, tracked and addressed, including errors emitted by otherwise passing jobs. Investigate root causes, implement fixes, add regression coverage where applicable and rerun affected gates until a verified signed APK is produced and available for download. Do not treat a passing exit code as proof that logged errors are resolved. Document evidence for any false positive; never suppress real errors or bypass failed gates. Escalate repeated failures to alternative compatible approaches without waiting for user approval. Only stop for a genuine access, resource, safety or material decision blocker; report the exact blocker and outstanding work. Respect explicitly authorized test deferrals and label such APKs as internal previews, not production-verified releases. CI cannot independently repair code without an active agent; scheduled monitoring must report failures and recovery truthfully. Apply identically to Claude Code and ChatGPT/Codex.
+
+## Mandatory cross-assistant escalation
+When Codex/ChatGPT or Claude Code cannot resolve a development problem, seek a second opinion from the other assistant through an authorized available integration or runtime. Escalate earlier for difficult blockers and no later than three unsuccessful attempts. Share a sanitized handoff containing repository, branch, commit, goal, exact errors, relevant code, attempted fixes, test results and constraints. Ask for materially different diagnoses and repair strategies; independently validate suggestions, implement safe fixes and retest through the APK gates. Record handoffs and outcomes in shared project state. If direct cross-assistant access is unavailable, create a ready-to-run handoff in project state and report that limitation; continue independent alternatives rather than waiting unnecessarily. Never claim the other assistant was consulted unless an actual response was received. Apply symmetrically to Claude and Codex.
+
+
+### User-assisted cross-agent handoff
+If direct access to the other assistant is unavailable and its help would materially advance a blocker, proactively notify the user without waiting for a status request. Provide a complete copy-ready prompt for the other assistant containing repository, branch, commit, relevant files, exact errors, attempted fixes, test evidence, desired outcome, shared standards and instructions to return findings or commit safe fixes. Sanitize secrets. Explain why help is needed and what response to bring back. Continue independent actionable work where possible; do not request routine handoffs unnecessarily.
+
+## Agent recovery and studio dashboard
+Checkpoint at verified commits, track task attempts and failures, detect stalls, resume from durable state and avoid repeating failed approaches. Respect bounded retries and existing escalation rules. Maintain a studio dashboard or machine-readable status snapshot across repositories showing actual build status, tasks, bugs, screenshots, releases, agent activity and quality evidence; distinguish unknown or stale data from verified results. Never invent progress percentages.
