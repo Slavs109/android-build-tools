@@ -236,6 +236,8 @@ jobs:
             badging="$("$aapt" dump badging "$apk")"
             pkg="$(sed -n "s/^package: name='\([^']*\)'.*/\1/p" <<< "$badging")"
             activity="$(sed -n "s/^launchable-activity: name='\([^']*\)'.*/\1/p" <<< "$badging")"
+            # aapt does not list a launcher that is declared as an activity-alias (Godot 4.8 and later), so read it from the manifest.
+            [[ -n "$activity" ]] || activity="$("$aapt" dump xmltree "$apk" AndroidManifest.xml | awk -F'"' '/E: (activity|activity-alias|service|receiver|provider) /{a=/E: activity/; n=""} a&&n==""&&/A: android:name\(/{n=$2} a&&/"android.intent.category.LAUNCHER"/{print n; exit}')"
             [[ -n "$pkg" && -n "$activity" ]] || { note "$name has no launcher activity"; continue; }
             adb uninstall "$pkg" >/dev/null 2>&1
             # Update over the last release, the way users get it.
